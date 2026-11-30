@@ -980,6 +980,20 @@
     "added": "2026-10-17"
   },
   {
+    "id": "attal-agriculture-06",
+    "theme": "agriculture",
+    "title": "Soutien aux petites retenues d'eau agricoles",
+    "description": "Le plan eau soutient les ouvrages de retenue d'eau de petite taille et intégrés au paysage, pour que les agriculteurs disposent de réserves pendant les sécheresses.",
+    "source_type": "officiel",
+    "source_title": "Retenues d'eau agricoles : le plan d'Attal (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+    "source_date": "2026-08-10",
+    "source_page": null,
+    "precision": "orientation_generale",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "attal-logement-03",
     "theme": "logement",
     "title": "Statut du bailleur privé et accession des locataires HLM à la propriété",
@@ -1256,6 +1270,25 @@
     "precision": "chiffre",
     "last_verified": "2026-10-16",
     "added": "2026-10-17"
+  },
+  {
+    "id": "attal-institutions-07",
+    "theme": "institutions",
+    "title": "Réduire à 350 députés et 200 sénateurs",
+    "description": "Baisse du nombre de parlementaires de 577 à 350 députés et de 348 à 200 sénateurs, dans le cadre de la réforme institutionnelle qu'il veut soumettre aux Français après l'élection.",
+    "source_type": "officiel",
+    "source_title": "Réduire les députés à 350 et les sénateurs à 200 (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+    "source_date": "2026-08-02",
+    "source_page": null,
+    "precision": "chiffre",
+    "cost": {
+      "label": "Économie annoncée : plusieurs centaines de millions d'euros par an",
+      "source_label": "Site de campagne de Gabriel Attal",
+      "source_url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes"
+    },
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
   },
   {
     "id": "attal-europe-04",
@@ -1570,6 +1603,20 @@
     "added": "2026-11-16"
   },
   {
+    "id": "attal-securite-09",
+    "theme": "securite",
+    "title": "Responsabilité des deux parents pour les actes des mineurs",
+    "description": "Faire évoluer le cadre constitutionnel pour que les deux parents puissent être tenus responsables des actes de leurs enfants mineurs, des dispositions en ce sens ayant été en partie censurées par le Conseil constitutionnel.",
+    "source_type": "officiel",
+    "source_title": "Responsabilité des deux parents pour les actes des mineurs (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
+    "source_date": "2026-06-15",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "attal-international-08",
     "theme": "international",
     "title": "Dôme de fer européen contre missiles et drones, avec une coalition de pays volontaires",
@@ -1612,6 +1659,20 @@
     "added": "2026-11-23"
   },
   {
+    "id": "attal-emploi-07",
+    "theme": "emploi",
+    "title": "Diviser par deux les accidents du travail en dix ans",
+    "description": "Objectif chiffré de réduction de moitié du nombre d'accidents du travail en dix ans.",
+    "source_type": "officiel",
+    "source_title": "Diviser par deux les accidents du travail en dix ans (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail",
+    "source_date": "2026-04-30",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "attal-education-13",
     "theme": "education",
     "title": "25 % du temps scolaire en 4e et 3e pour des enseignements différenciés",
@@ -1624,5 +1685,19 @@
     "precision": "chiffre",
     "last_verified": "2026-11-23",
     "added": "2026-11-23"
+  },
+  {
+    "id": "attal-education-14",
+    "theme": "education",
+    "title": "Recruter des professeurs venus du secteur privé",
+    "description": "Ouvrir le recrutement des professeurs aux professionnels du privé, avec reprise de leur ancienneté pour qu'ils ne débutent pas au bas de la grille salariale.",
+    "source_type": "officiel",
+    "source_title": "Recruter des professeurs venus du privé (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/mesures/recruter-professeurs-secteur-prive",
+    "source_date": "2026-10-10",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
   }
 ]

@@ -426,6 +426,20 @@
     "added": "2026-10-17"
   },
   {
+    "id": "dupont-aignan-ecologie-05",
+    "theme": "ecologie",
+    "title": "Dissoudre l'Office français de la biodiversité",
+    "description": "Dissolution de l'Office français de la biodiversité (OFB), ses fonctionnaires étant rattachés directement aux préfectures ; la mesure est présentée avec l'allègement des normes applicables aux maires.",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+    "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+    "source_date": "2026-02-16",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "dupont-aignan-agriculture-01",
     "theme": "agriculture",
     "title": "Sortie de la PAC et politique agricole nationale",
@@ -1020,6 +1034,34 @@
     "added": "2026-10-17"
   },
   {
+    "id": "dupont-aignan-institutions-07",
+    "theme": "institutions",
+    "title": "Interdire les fusions forcées d'intercommunalités et rendre la compétence « eau » aux communes",
+    "description": "Interdiction des fusions forcées d'intercommunalités (accord des conseils municipaux requis), liberté de choix d'appartenance pour les communes et annulation du transfert obligatoire de la compétence « eau » aux intercommunalités.",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+    "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+    "source_date": "2026-02-16",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "dupont-aignan-institutions-08",
+    "theme": "institutions",
+    "title": "Renforcer l'autorité et le statut des maires et élus municipaux",
+    "description": "Renforcement du statut des maires et élus municipaux : indemnités, pouvoirs de police, protection fonctionnelle en cas de menaces et d'agressions.",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+    "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+    "source_date": "2026-02-16",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "dupont-aignan-europe-01",
     "theme": "europe",
     "title": "Sortie de l'Union européenne",
@@ -1591,6 +1633,20 @@
     "added": "2026-11-02"
   },
   {
+    "id": "dupont-aignan-services_publics-05",
+    "theme": "services_publics",
+    "title": "Revaloriser les dotations des communes de moins de 5 000 habitants",
+    "description": "Revalorisation des dotations de fonctionnement des communes de moins de 5 000 habitants, avec un effort concentré sur celles de moins de 1 000 habitants ; financement par une partie de la suppression des frais de fonctionnement des conseils régionaux.",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+    "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+    "source_date": "2026-02-16",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "dupont-aignan-economie-07",
     "theme": "economie",
     "title": "Porter le SMIC à 1 600 euros net en baissant les cotisations salariales",
@@ -1642,6 +1698,20 @@
     "added": "2026-11-16"
   },
   {
+    "id": "dupont-aignan-economie-10",
+    "theme": "economie",
+    "title": "Augmenter la TASCOM et rétablir l'autorisation des surfaces commerciales de plus de 1 000 m²",
+    "description": "Hausse de la taxe sur les grandes surfaces commerciales (TASCOM), son produit alimentant un fonds d'aide à l'installation de commerces de proximité en zone rurale ; rétablissement de l'autorisation pour la création de surfaces commerciales supérieures à 1 000 m².",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+    "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+    "source_date": "2026-02-16",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "dupont-aignan-culture-05",
     "theme": "culture",
     "title": "Remplacer le pass Culture par un « ticket découverte culturelle » pour les 14-18 ans",
@@ -1654,6 +1724,20 @@
     "precision": "precis",
     "last_verified": "2026-11-16",
     "added": "2026-11-16"
+  },
+  {
+    "id": "dupont-aignan-culture-06",
+    "theme": "culture",
+    "title": "Fonds de sauvegarde du patrimoine rural avec déduction fiscale de 66 %",
+    "description": "Création d'un fonds de sauvegarde du patrimoine rural ouvrant une déduction fiscale de 66 %, dans la limite de 7 500 €, pour les dons aux communes de moins de 1 000 habitants, notamment pour restaurer de petites églises.",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+    "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+    "source_date": "2026-02-16",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
   },
   {
     "id": "dupont-aignan-agriculture-07",

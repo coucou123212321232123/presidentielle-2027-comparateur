@@ -619,11 +619,7 @@
     "source_date": null,
     "source_page": null,
     "precision": "chiffre",
-    "indicator": {
-      "key": "service_national",
-      "value": "volontaire"
-    },
-    "last_verified": "2026-10-15",
+    "last_verified": "2026-11-30",
     "added": "2026-10-15"
   },
   {
@@ -769,6 +765,20 @@
     "precision": "orientation_generale",
     "last_verified": "2026-10-15",
     "added": "2026-10-15"
+  },
+  {
+    "id": "philippe-services_publics-04",
+    "theme": "services_publics",
+    "title": "Créer le programme « le service public à la maison »",
+    "description": "Nouveau programme destiné aux personnes seules ou âgées, présenté comme allant plus loin que les maisons France services lancées lorsqu'il était Premier ministre.",
+    "source_type": "officiel",
+    "source_title": "Avec Édouard 2027 – À Toulouse, Édouard Philippe défend un service public plus simple et plus proche",
+    "source_url": "https://www.edouardphilippe.fr/actualites/a-toulouse-edouard-philippe-defend-un-service-public-plus-simple-et-plus-proche",
+    "source_date": "2026-11-14",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
   },
   {
     "id": "philippe-famille-01",
@@ -1021,6 +1031,34 @@
     "precision": "precis",
     "last_verified": "2026-10-16",
     "added": "2026-10-17"
+  },
+  {
+    "id": "philippe-sante-05",
+    "theme": "sante",
+    "title": "Obligation de solidarité : une semaine par an pour chaque médecin en zone sous-dotée",
+    "description": "Chaque médecin consacrerait au moins une semaine par an à des consultations ou des gardes dans les zones qui manquent de soignants, près de son lieu d'exercice, généralistes et spécialistes, hospitaliers et libéraux confondus (près de 250 000 médecins selon la page). Une obligation non respectée serait suivie d'une sanction. En cas d'échec de la négociation d'un an sur la répartition, l'installation dans les zones bien dotées serait conditionnée au départ d'un confrère.",
+    "source_type": "officiel",
+    "source_title": "Avec Édouard 2027 – Le programme : Santé (mise à jour du 26 novembre 2026)",
+    "source_url": "https://www.edouardphilippe.fr/programme/sante",
+    "source_date": "2026-11-26",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "philippe-sante-06",
+    "theme": "sante",
+    "title": "Vaccination obligatoire contre la grippe (soignants, Ehpad) et les papillomavirus",
+    "description": "Nouvelles vaccinations obligatoires : contre la grippe pour les soignants et les résidents d'Ehpad, contre les papillomavirus pour les filles comme pour les garçons. La page précise que le consentement aux soins n'est pas remis en cause pour les résidents et que les modalités de l'obligation HPV seront fixées avec les autorités de santé.",
+    "source_type": "officiel",
+    "source_title": "Avec Édouard 2027 – Le programme : Santé (mise à jour du 26 novembre 2026)",
+    "source_url": "https://www.edouardphilippe.fr/programme/sante",
+    "source_date": "2026-11-26",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
   },
   {
     "id": "philippe-education-05",
@@ -1347,6 +1385,24 @@
     "precision": "chiffre",
     "last_verified": "2026-11-16",
     "added": "2026-11-16"
+  },
+  {
+    "id": "philippe-international-05",
+    "theme": "international",
+    "title": "Rétablir un service national obligatoire et universel, avec options militaire ou civiles",
+    "description": "Rétablissement d'un service national obligatoire et universel, distinct d'un service militaire : chaque jeune choisirait entre une option militaire et plusieurs options civiles, pour une classe d'âge de 600 000 jeunes par an selon la page, avec 250 000 réservistes.",
+    "source_type": "officiel",
+    "source_title": "Avec Édouard 2027 – Le programme : Défense",
+    "source_url": "https://www.edouardphilippe.fr/programme/defense",
+    "source_date": "2026-11-18",
+    "source_page": null,
+    "precision": "chiffre",
+    "indicator": {
+      "key": "service_national",
+      "value": "obligatoire"
+    },
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
   },
   {
     "id": "philippe-logement-03",

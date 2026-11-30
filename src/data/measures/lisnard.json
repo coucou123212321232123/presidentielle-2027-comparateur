@@ -905,6 +905,20 @@
     "added": "2026-10-17"
   },
   {
+    "id": "lisnard-securite-07",
+    "theme": "securite",
+    "title": "Créer un délit de pillage",
+    "description": "David Lisnard compte créer un délit de pillage afin de réprimer les phénomènes collectifs liés aux émeutes tout en respectant le principe d'individualité de la peine, et d'harmoniser les condamnations.",
+    "source_type": "declaration",
+    "source_title": "Nouvelle Énergie – Sécurité, immigration… David Lisnard révèle son programme présidentiel au Figaro Magazine",
+    "source_url": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
+    "source_date": "2026-11-27",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "lisnard-immigration-01",
     "theme": "immigration",
     "title": "Diviser par huit la délivrance de titres de séjour",

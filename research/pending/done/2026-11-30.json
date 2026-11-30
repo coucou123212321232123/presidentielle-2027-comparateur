@@ -1,0 +1,638 @@
+{
+  "date": "2026-11-30",
+  "routine": "candidats",
+  "status": "publie",
+  "signalements": "Aucune issue ouverte avec le label signalement.",
+  "journal": {
+    "arthaud": "Changements : pages d'accueil (réunions, vidéos BFMTV, actualités du portail LO) sans proposition nouvelle ; brochure PDF inchangée en contenu ajouté. Recherche web : aucune actualité postérieure au 23/11 ; résultats génériques ou sources interdites (elyseescope, votons-2027) ignorées. Rien retenu.",
+    "attal": "Lu 5 pages /programme/mesures/* nouvelles (350 députés, accidents du travail, professeurs du privé, deux parents, retenues d'eau) ; 5 autres vérifiées déjà couvertes (200 000 professionnels petite enfance, semaine 4 jours, boîtier E85, investissements chinois, Schengen, commande publique, prisons). Recherche web : candidature déjà actée (22/05/2026), rien de postérieur au 23/11. 5 mesures proposées.",
+    "bertrand": "Seule page nouvelle : repost nousfrance.fr d'un article du Figaro (réunion du 30/10 à huis clos, 24 groupes de travail) : aucune candidature déclarée, aucune proposition. Recherche web : LCP (27/08) annonce une déclaration « à la fin de l'année » ; rien de postérieur au 23/11. Statut inchangé, rien retenu.",
+    "dupont-aignan": "Pages dupontaignan.fr/debout-la-france.fr : éléments d'actualité et pages projet existantes (sécurité, défense, IA...), déjà couvertes par les mesures existantes. Pages d'articles « plan immobilier » (24/11) et « 25 mesures pour les communes » (27/11) ouvertes : ni détail ni montant dans le texte (renvoi vers vidéo/page programme). RTL 27/11 non ouvert (statut déjà déclaré). Recherche web : candidature (08/03/2025) déjà connue, rien de nouveau. Rien retenu.",
+    "glucksmann": "Seule page nouvelle : glucks2027.fr/meeting/partage/ (page d'événement), non ouverte. Recherche web : candidature (23/08/2026) et primaire déjà connues, aucun programme publié après le 23/11. Rien retenu.",
+    "le-pen": "Lu : 3 pages marinelepen.com (réforme des retraites présentée le 17/11, plan logement du 19/11, nominations du 27/11) ; pages « matériel de campagne » ignorées (tracts). Retenu : abrogation de la réforme 2023 au 1er janvier 2028, nouveau critère de l'âge du premier emploi stable, nominations de Steeve Briois et Andréa Kotarac comme coordinateurs de pôle. Non traité (deferred) : détails capitalisation, logement. Recherche web : rien de nouveau depuis le 23/11 (résultats antérieurs : candidature du 7 juillet).",
+    "lisnard": "Lu : changes (pages d'accueil/actualités du site Nouvelle Énergie) puis 2 pages : récapitulatif du Grand Oral BFMTV-Le Figaro (22/11) et entretien Figaro Magazine (27/11). Retenu : âge légal 65 ans / 43,5 années avec 3 points de cotisation vers la capitalisation (nouveau, contraste avec retraites-02), délit de pillage. Effectifs publics (720 000 postes) déjà couvert par services_publics-07 ; code pénal des mineurs déjà couvert par securite-01. Recherche web : rien de nouveau depuis le 23/11 (annonce de candidature, mars 2026).",
+    "melenchon": "Seul changement : page actualités LFI (titres : PJL logement, Milee, marche du 28/11, meeting Le Havre du 5/12) : bruit/agenda, aucune proposition nouvelle ; programme L'Avenir en commun déjà enregistré. Recherche web : rien de nouveau depuis le 23/11. Aucune proposition.",
+    "philippe": "Lu : pages programme/santé (mise à jour du 26/11), programme/defense, page Toulouse (service public). Retenu : obligation de solidarité des médecins, vaccinations obligatoires, programme « service public à la maison », service national obligatoire et universel. Plan narcotrafic Horizons déjà couvert (securite-03, securite-07, outre_mer-04). Recherche web : rien de nouveau depuis le 23/11.",
+    "retailleau": "Aucun changement détecté (changes vide). Recherche web : rien de nouveau depuis le 23/11 (résultats de février-avril 2026). Aucune proposition.",
+    "roussel": "Aucune page modifiée ; 12 pages nouvelles pcf.fr (plan climat Empreinte 2050 actualisé, vote utile, séminaire campagne) non ouvertes faute de passage annonçant une proposition. Recherche web : candidature officialisée le 6 septembre 2026 (déjà connue), rien de nouveau depuis le 23 novembre. Aucune proposition.",
+    "ruffin": "Seul changement : article de blog sur Coty (licenciements), sans proposition de programme. Recherche web : candidature conditionnée à l'absence de primaire (déjà connue), rien de postérieur au 23 novembre. Aucune proposition.",
+    "tondelier": "Nouveau Carnet de doctrine « Défendre et étendre l'État de droit » (épisode 54) et épisode 55 « État-providence climatique » annoncés sur la page d'accueil ; pages journal-de-campagne non ouvertes dans cette passe (mesures éventuelles à vérifier). Recherche web : rien de postérieur au 23 novembre (derniers résultats septembre 2026). Aucune proposition.",
+    "villepin": "Pages Big Bang et écogaullisme et explorateur des 258 propositions modifiés le 28/11 ; les passages ajoutés (niches fiscales, déficit <3 % 2031, bascule CSG, fonds national, neuf impôts, taxe carbone redistribuée) correspondent à des mesures déjà présentes (villepin-fiscalite-01/02/03, economie-01/02, ecologie-01). Recherche web : non candidat officiel, 300 signatures annoncées, rien de postérieur au 23 novembre. Aucune proposition.",
+    "zemmour": "Les PDF tracts ont changé sans passage ajouté exploitable ; la page parti-reconquete.fr ajoute des publications (suppression CSG revenus d'activité, peines planchers, Arcom, référendum immigration) déjà couvertes par zemmour-fiscalite-01, securite-02, services_publics-01, immigration-03. Sélection à l'université : publication tronquée, vidéo YouTube non confirmée, non retenue. Recherche web : candidature officialisée le 10 novembre 2026 sur TF1 (avant le 23 novembre, statut déjà connu a priori). Aucune proposition.",
+    "nouvelles_candidatures": "Une recherche web (sondages et candidats déclarés) : aucune nouvelle candidature déclarée depuis le 23 novembre 2026 et testée en sondage national de premier tour n'apparaît ; les noms cités (Polony, Zemmour) figurent déjà dans meta.other_declared ou sont des candidats suivis. Aucune proposition new_candidate."
+  },
+  "proposals": [
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-institutions-07",
+        "theme": "institutions",
+        "title": "Réduire à 350 députés et 200 sénateurs",
+        "description": "Baisse du nombre de parlementaires de 577 à 350 députés et de 348 à 200 sénateurs, dans le cadre de la réforme institutionnelle qu'il veut soumettre aux Français après l'élection.",
+        "source_type": "officiel",
+        "source_title": "Réduire les députés à 350 et les sénateurs à 200 (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+        "source_date": "2026-08-02",
+        "source_page": null,
+        "precision": "chiffre",
+        "cost": {
+          "label": "Économie annoncée : plusieurs centaines de millions d'euros par an",
+          "source_label": "Site de campagne de Gabriel Attal",
+          "source_url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/trois-cent-cinquante-deputes",
+          "excerpt": "baisse du nombre de parlementaires « de 577 députés à 350 et de 348 sénateurs à 200 »"
+        }
+      ],
+      "reason": "Mesure absente des 111 mesures existantes ; page de campagne apparue dans les pages nouvelles.",
+      "decision": "acceptee",
+      "motif": "Page de campagne ouverte (datée 2 août 2026, annonce dans le JDD) : chiffres 577→350 et 348→200, économie « plusieurs centaines de millions d'euros » par an et cadre de la réforme institutionnelle conformes ; id libre, pas de doublon."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-emploi-07",
+        "theme": "emploi",
+        "title": "Diviser par deux les accidents du travail en dix ans",
+        "description": "Objectif chiffré de réduction de moitié du nombre d'accidents du travail en dix ans.",
+        "source_type": "officiel",
+        "source_title": "Diviser par deux les accidents du travail en dix ans (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail",
+        "source_date": "2026-04-30",
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/diviser-par-deux-accidents-du-travail",
+          "excerpt": "diviser par deux le nombre d'accidents du travail en dix ans"
+        }
+      ],
+      "reason": "Mesure absente de attal-emploi-*.",
+      "decision": "acceptee",
+      "motif": "Page de campagne ouverte (datée 30 avril 2026) : objectif « diviser par deux le nombre d'accidents du travail en dix ans » conforme ; aucun doublon dans attal-emploi-*."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-education-14",
+        "theme": "education",
+        "title": "Recruter des professeurs venus du secteur privé",
+        "description": "Ouvrir le recrutement des professeurs aux professionnels du privé, avec reprise de leur ancienneté pour qu'ils ne débutent pas au bas de la grille salariale.",
+        "source_type": "officiel",
+        "source_title": "Recruter des professeurs venus du privé (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/mesures/recruter-professeurs-secteur-prive",
+        "source_date": "2026-10-10",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/recruter-professeurs-secteur-prive",
+          "excerpt": "reprenant leur ancienneté pour qu'ils ne débutent pas tout en bas de la grille salariale"
+        }
+      ],
+      "reason": "Mesure absente des mesures éducation existantes.",
+      "decision": "acceptee",
+      "motif": "Page de campagne ouverte (datée 10 octobre 2026, meeting de Lyon) : ouverture aux professionnels du privé et reprise d'ancienneté conformes ; pas de doublon avec education-01 à 13."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-securite-09",
+        "theme": "securite",
+        "title": "Responsabilité des deux parents pour les actes des mineurs",
+        "description": "Faire évoluer le cadre constitutionnel pour que les deux parents puissent être tenus responsables des actes de leurs enfants mineurs, des dispositions en ce sens ayant été en partie censurées par le Conseil constitutionnel.",
+        "source_type": "officiel",
+        "source_title": "Responsabilité des deux parents pour les actes des mineurs (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
+        "source_date": "2026-06-15",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/responsabilite-deux-parents-mineurs",
+          "excerpt": "Le Conseil constitutionnel a censuré une partie de ces dispositions"
+        }
+      ],
+      "reason": "Complète attal-securite-03 (mention générale de la responsabilité des parents) par la mesure dédiée.",
+      "decision": "acceptee",
+      "motif": "Page de campagne ouverte (datée 15 juin 2026) : responsabilité des deux parents, censure partielle par le Conseil constitutionnel et évolution du cadre constitutionnel conformes ; complète securite-03 sans le dupliquer."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-agriculture-06",
+        "theme": "agriculture",
+        "title": "Soutien aux petites retenues d'eau agricoles",
+        "description": "Le plan eau soutient les ouvrages de retenue d'eau de petite taille et intégrés au paysage, pour que les agriculteurs disposent de réserves pendant les sécheresses.",
+        "source_type": "officiel",
+        "source_title": "Retenues d'eau agricoles : le plan d'Attal (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+        "source_date": "2026-08-10",
+        "source_page": null,
+        "precision": "orientation_generale"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/retenues-d-eau-agricoles",
+          "excerpt": "soutient les ouvrages petits et intégrés au paysage"
+        }
+      ],
+      "reason": "Retenues d'eau absentes de attal-ecologie-02 et des mesures agriculture.",
+      "decision": "acceptee",
+      "motif": "Page de campagne ouverte (datée 10 août 2026) : soutien aux « ouvrages petits et intégrés au paysage » conforme ; pas d'indicateur stockage_eau (valeur non littérale), conforme au choix proposé."
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "add_measure",
+      "data": {
+        "id": "le-pen-retraites-05",
+        "theme": "retraites",
+        "title": "Abroger la réforme des retraites de 2023 au 1er janvier 2028",
+        "description": "Marine Le Pen a annoncé l'abrogation de la réforme des retraites d'Emmanuel Macron au 1er janvier 2028, dans le cadre d'une réforme déployée progressivement jusqu'en 2032.",
+        "source_type": "officiel",
+        "source_title": "Site de campagne de Marine Le Pen – Marine Le Pen présente sa réforme pour réparer le système de retraites",
+        "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "source_date": "2026-11-17",
+        "source_page": null,
+        "precision": "precis",
+        "indicator": {
+          "key": "abrogation_2023",
+          "value": "abrogation"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+          "excerpt": "a annoncé l'abrogation de la réforme d'Emmanuel Macron au 1er janvier 2028"
+        }
+      ],
+      "reason": "Page officielle du site de campagne ; formulation littérale de l'abrogation. Aucune mesure existante ne porte l'indicateur abrogation_2023 pour ce candidat.",
+      "decision": "acceptee",
+      "motif": "Page officielle marinelepen.com ouverte : « a annoncé l'abrogation de la réforme d'Emmanuel Macron au 1er janvier 2028 », réforme déployée jusqu'en 2032 ; indicateur abrogation_2023 littéral et libre pour ce candidat. La page est datée du 24 novembre 2026 (le 17 novembre est la date de la présentation) : source_date corrigée.",
+      "corrections": {
+        "source_date": "2026-11-24"
+      }
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "add_measure",
+      "data": {
+        "id": "le-pen-retraites-06",
+        "theme": "retraites",
+        "title": "Ajouter l'âge du premier emploi stable aux critères de calcul de la retraite",
+        "description": "Un troisième critère s'ajoute : l'âge du premier emploi stable (six mois à plein temps, apprentissage et alternance compris). La réforme prévoit aussi qu'un trimestre soit validé après un mi-temps sur trois mois, au moins 160 trimestres pour liquider la retraite et une décote de 2,5 % par trimestre manquant, limitée à 50 %.",
+        "source_type": "officiel",
+        "source_title": "Site de campagne de Marine Le Pen – Marine Le Pen présente sa réforme pour réparer le système de retraites",
+        "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+        "source_date": "2026-11-17",
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+          "excerpt": "un troisième critère s'ajoute : l'âge du premier emploi stable"
+        },
+        {
+          "url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+          "excerpt": "La décote est de 2,5% par trimestre manquant, dans la limite de 50%"
+        }
+      ],
+      "reason": "Nouvelle mesure détaillée de la réforme du 17/11, source officielle. Pas d'indicateur (âge légal non énoncé tel quel) ; retraites-01 (indicateur age_legal 62) à rapprocher lors du contrôle de contradiction.",
+      "decision": "acceptee",
+      "motif": "Même page officielle : critère du premier emploi stable (six mois à plein temps, apprentissage et alternance compris), trimestre après un mi-temps sur trois mois, 160 trimestres, décote 2,5 % limitée à 50 % conformes ; pas d'âge légal énoncé, donc pas de contradiction avec retraites-01. source_date corrigée sur la date de la page (24 novembre 2026).",
+      "corrections": {
+        "source_date": "2026-11-24"
+      }
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "update_candidate",
+      "data": {
+        "key_people_add": [
+          {
+            "name": "Steeve Briois",
+            "role": "Coordinateur du pôle collectivités territoriales"
+          }
+        ],
+        "key_people_update": [
+          {
+            "name": "Andrea Kotarac",
+            "role": "Porte-parole de campagne, coordinateur du pôle environnement"
+          }
+        ]
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-27-novembre-2027",
+          "excerpt": "est nommé coordinateur du pôle thématique collectivités territoriales"
+        },
+        {
+          "url": "https://marinelepen.com/actualites/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-27-novembre-2027",
+          "excerpt": "est nommé coordinateur du pôle thématique environnement"
+        }
+      ],
+      "reason": "Communiqué officiel du directeur de campagne daté du 27 novembre (le titre de la page porte « 2027 » au lieu de 2026, la page est datée par sa première observation du 28/11 et le contenu de ces nominations « à compter de ce jour »).",
+      "decision": "acceptee",
+      "motif": "Communiqué officiel du directeur de campagne ouvert, daté sur la page du 27 novembre 2026 (seul le titre porte « 2027 ») : Steeve Briois coordinateur du pôle collectivités territoriales, Andrea Kotarac porte-parole et coordinateur du pôle environnement ; Briois absent de key_people, Kotarac présent comme simple porte-parole."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-retraites-05",
+        "theme": "retraites",
+        "title": "Âge légal à 65 ans, 43,5 années de cotisation et 3 points vers la capitalisation",
+        "description": "Lors du Grand Oral BFMTV-Le Figaro, David Lisnard a proposé de porter l'âge légal de départ à 65 ans avec 43 années et demie de cotisation, puis d'engager une transition progressive vers un système mixte : sur environ 27 à 28 points de cotisations, 24 resteraient en répartition et 3 iraient à la capitalisation. La réforme doit être détaillée en décembre ou en janvier.",
+        "source_type": "declaration",
+        "source_title": "Nouvelle Énergie – David Lisnard sur BFMTV-Le Figaro : « Je veux faire le ménage au sommet de l'État » (Grand Oral, 22 novembre)",
+        "source_url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+        "source_date": "2026-11-22",
+        "source_page": null,
+        "precision": "chiffre",
+        "indicator": {
+          "key": "age_legal",
+          "value": 65
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/david-lisnard-sur-bfmtv-le-figaro-je-veux-faire-le-menage-au-sommet-de-letat/",
+          "excerpt": "porter l'âge légal de départ à 65 ans, avec 43 années et demie de cotisation"
+        }
+      ],
+      "reason": "Compte rendu publié sur le site officiel de la campagne ; la source primaire est l'émission BFMTV-Le Figaro (non ouverte) : le second agent doit exiger la vidéo ou un second média. Nuance avec lisnard-retraites-02 (pas d'abrogation de 2023, page programme évoquant 65 ans) : à rapprocher.",
+      "decision": "rejetee",
+      "motif": "Rejet à l’arbitrage de la routine (critère 5, lecture stricte) : seule source = compte rendu du mouvement d’une déclaration télévisée, sans vidéo/transcription officielle ni second média indépendant. Reporté : la réforme doit être détaillée en décembre ou janvier.",
+      "corrections": {
+        "source_date": "2026-11-23"
+      }
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-securite-07",
+        "theme": "securite",
+        "title": "Créer un délit de pillage",
+        "description": "David Lisnard compte créer un délit de pillage afin de réprimer les phénomènes collectifs liés aux émeutes tout en respectant le principe d'individualité de la peine, et d'harmoniser les condamnations.",
+        "source_type": "declaration",
+        "source_title": "Nouvelle Énergie – Sécurité, immigration… David Lisnard révèle son programme présidentiel au Figaro Magazine",
+        "source_url": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
+        "source_date": "2026-11-27",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/securite-immigration-david-lisnard-revele-son-programme-presidentiel-au-figaro-magazine/",
+          "excerpt": "je compte créer un délit de pillage"
+        }
+      ],
+      "reason": "Entretien du Figaro Magazine reproduit sur le site officiel de la campagne ; la date 27/11 est celle affichée sur la page. Le second agent peut exiger la source primaire (Figaro Magazine) ou un second média.",
+      "decision": "acceptee",
+      "motif": "Entretien du Figaro Magazine reproduit intégralement en questions-réponses sur le site du mouvement, daté du 27 novembre 2026, ce qui vaut transcription de première main : « je compte créer un délit de pillage », individualité de la peine et harmonisation des condamnations conformes ; pas de doublon dans securite-01 à 06."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-sante-05",
+        "theme": "sante",
+        "title": "Obligation de solidarité : une semaine par an pour chaque médecin en zone sous-dotée",
+        "description": "Chaque médecin consacrerait au moins une semaine par an à des consultations ou des gardes dans les zones qui manquent de soignants, près de son lieu d'exercice, généralistes et spécialistes, hospitaliers et libéraux confondus (près de 250 000 médecins selon la page). Une obligation non respectée serait suivie d'une sanction. En cas d'échec de la négociation d'un an sur la répartition, l'installation dans les zones bien dotées serait conditionnée au départ d'un confrère.",
+        "source_type": "officiel",
+        "source_title": "Avec Édouard 2027 – Le programme : Santé (mise à jour du 26 novembre 2026)",
+        "source_url": "https://www.edouardphilippe.fr/programme/sante",
+        "source_date": "2026-11-26",
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "excerpt": "chaque médecin consacrera au moins une semaine par an à des consultations ou à des gardes"
+        }
+      ],
+      "reason": "Page programme officielle ; absente des mesures existantes (sante-01 à 04).",
+      "decision": "acceptee",
+      "motif": "Page programme ouverte (« Dernière mise à jour le 26 novembre 2026 ») : une semaine par an, tous médecins concernés (près de 250 000), sanction, négociation d'un an et installation conditionnée au départ d'un confrère conformes. Pas d'indicateur installation_medecins, la régulation étant conditionnelle."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-sante-06",
+        "theme": "sante",
+        "title": "Rendre obligatoires la vaccination antigrippale des soignants et résidents d'Ehpad et celle contre les papillomavirus",
+        "description": "Nouvelles vaccinations obligatoires : contre la grippe pour les soignants et les résidents d'Ehpad, contre les papillomavirus pour les filles comme pour les garçons. La page précise que le consentement aux soins n'est pas remis en cause pour les résidents et que les modalités de l'obligation HPV seront fixées avec les autorités de santé.",
+        "source_type": "officiel",
+        "source_title": "Avec Édouard 2027 – Le programme : Santé (mise à jour du 26 novembre 2026)",
+        "source_url": "https://www.edouardphilippe.fr/programme/sante",
+        "source_date": "2026-11-26",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/sante",
+          "excerpt": "De nouvelles vaccinations obligatoires : contre la grippe pour les soignants et les résidents d'Ehpad"
+        }
+      ],
+      "reason": "Page programme officielle, mesure absente des existantes.",
+      "decision": "acceptee",
+      "motif": "Même page programme : grippe pour les soignants et les résidents d'Ehpad, HPV pour les filles et les garçons, consentement aux soins non remis en cause, modalités fixées avec les autorités de santé, tout est conforme. Titre raccourci (environ 80 caractères).",
+      "corrections": {
+        "title": "Vaccination obligatoire contre la grippe (soignants, Ehpad) et les papillomavirus"
+      }
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-services_publics-04",
+        "theme": "services_publics",
+        "title": "Créer le programme « le service public à la maison »",
+        "description": "Nouveau programme destiné aux personnes seules ou âgées, qui irait plus loin que les maisons France services. Il s'accompagne d'un recours à l'intelligence artificielle pour régler les démarches simples et renvoyer des agents publics sur le terrain.",
+        "source_type": "officiel",
+        "source_title": "Avec Édouard 2027 – À Toulouse, Édouard Philippe défend un service public plus simple et plus proche",
+        "source_url": "https://www.edouardphilippe.fr/actualites/a-toulouse-edouard-philippe-defend-un-service-public-plus-simple-et-plus-proche",
+        "source_date": "2026-11-14",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-toulouse-edouard-philippe-defend-un-service-public-plus-simple-et-plus-proche",
+          "excerpt": "Créer le programme « le service public à la maison »"
+        }
+      ],
+      "reason": "Page officielle du site de campagne ; mesure absente des existantes (services_publics-01 à 03).",
+      "decision": "acceptee",
+      "motif": "Page officielle datée du 14 novembre 2026 : programme « le service public à la maison » pour les personnes seules ou âgées, allant plus loin que les maisons France services. Sur la page, l'IA est une proposition distincte (« Moins de paperasse, plus de terrain ») et non un volet du programme, déjà couverte par services_publics-03 : description corrigée.",
+      "corrections": {
+        "description": "Nouveau programme destiné aux personnes seules ou âgées, présenté comme allant plus loin que les maisons France services lancées lorsqu'il était Premier ministre."
+      }
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-international-05",
+        "theme": "international",
+        "title": "Rétablir un service national obligatoire et universel, avec options militaire ou civiles",
+        "description": "Rétablissement d'un service national obligatoire et universel : chaque jeune choisirait entre une option militaire et plusieurs options civiles, pour une classe d'âge d'environ 600 000 jeunes par an, avec 250 000 réservistes.",
+        "source_type": "officiel",
+        "source_title": "Avec Édouard 2027 – Le programme : Défense",
+        "source_url": "https://www.edouardphilippe.fr/programme/defense",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre",
+        "indicator": {
+          "key": "service_national",
+          "value": "obligatoire"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/defense",
+          "excerpt": "Le rétablissement d'un service national obligatoire et universel"
+        }
+      ],
+      "reason": "Programme officiel. Contradiction apparente avec philippe-international-02 (indicateur service_national = volontaire, page non datée) : à arbitrer par le second agent ; indicateur volontairement omis ici car un seul indicateur par candidat. Indicateur service_national proposé à « obligatoire » si la page Défense du programme (plus récente que la page priorités) l’écrit littéralement ; sinon pas d’indicateur.",
+      "decision": "acceptee",
+      "motif": "Page programme/defense ouverte (« Dernière mise à jour le 18 novembre 2026 ») : « rétablir un service national obligatoire et universel », option militaire ou options civiles, « soit 600 000 jeunes par an », 250 000 réservistes. La page priorités (mise à jour du 26 novembre 2026) écrit aussi « Rétablissement du service national obligatoire et universel » et ne mentionne plus le service volontaire. Indicateur service_national « obligatoire » littéral. source_date renseignée ; « environ » retiré.",
+      "corrections": {
+        "source_date": "2026-11-18",
+        "description": "Rétablissement d'un service national obligatoire et universel, distinct d'un service militaire : chaque jeune choisirait entre une option militaire et plusieurs options civiles, pour une classe d'âge de 600 000 jeunes par an selon la page, avec 250 000 réservistes."
+      }
+    },
+    {
+      "candidate": "philippe",
+      "kind": "update_measure",
+      "data": {
+        "id": "philippe-international-02",
+        "indicator": null
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/programme/defense",
+          "excerpt": "(à vérifier : service national obligatoire et universel)"
+        }
+      ],
+      "reason": "Corollaire de philippe-international-05 : un seul indicateur service_national par candidat ; le retirer de -02 seulement si -05 est acceptée avec l’indicateur « obligatoire ». Vérifier aussi si la page programme/defense confirme ou remplace les 50 000 places de service militaire volontaire.",
+      "decision": "acceptee",
+      "motif": "Décidé avec international-05, qui est acceptée avec l'indicateur « obligatoire ». La page source de -02 (priorités, mise à jour du 26 novembre 2026) n'évoque plus le service militaire volontaire ni les 50 000 places : l'indicateur « volontaire » est retiré. Signalement : la description de -02 (50 000 places de service volontaire) n'est plus étayée par sa source et devra être revue lors d'une prochaine mise à jour."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-culture-06",
+        "theme": "culture",
+        "title": "Fonds de sauvegarde du patrimoine rural avec déduction fiscale de 66 %",
+        "description": "Création d'un fonds de sauvegarde du patrimoine rural ouvrant une déduction fiscale de 66 %, dans la limite de 7 500 €, pour les dons aux communes de moins de 1 000 habitants, notamment pour restaurer de petites églises.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+        "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "excerpt": "déduction fiscale de 66%, dans une limite de 7 500 €, pour les dons aux communes"
+        }
+      ],
+      "reason": "Mesure absente des fiches existantes.",
+      "decision": "acceptee",
+      "motif": "Page du projet DLF ouverte : déduction de 66 % dans la limite de 7 500 € pour les dons aux communes de moins de 1 000 habitants, petites églises, conforme ; pas de cost (le plafond n'est pas un coût). La page n'affiche pas de date visible mais sa métadonnée dateModified est le 16 février 2026, date retenue pour les autres mesures issues de cette page (sante-01, sante-02, services_publics-01) : source_date renseignée par cohérence.",
+      "corrections": {
+        "source_date": "2026-02-16"
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-services_publics-05",
+        "theme": "services_publics",
+        "title": "Revaloriser les dotations des communes de moins de 5 000 habitants",
+        "description": "Revalorisation des dotations de fonctionnement des communes de moins de 5 000 habitants, avec un effort concentré sur celles de moins de 1 000 habitants ; financement par une partie de la suppression des frais de fonctionnement des conseils régionaux.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+        "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "excerpt": "Revaloriser les dotations de fonctionnement pour les communes de moins de 5 000 habitants"
+        }
+      ],
+      "reason": "Mesure absente.",
+      "decision": "acceptee",
+      "motif": "Même page : revalorisation des dotations des communes de moins de 5 000 habitants, effort sur celles de moins de 1 000, financement par une partie de la suppression des frais des conseils régionaux, conforme. source_date alignée sur la métadonnée de la page.",
+      "corrections": {
+        "source_date": "2026-02-16"
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-institutions-07",
+        "theme": "institutions",
+        "title": "Interdire les fusions forcées d'intercommunalités et rendre la compétence « eau » aux communes",
+        "description": "Interdiction des fusions forcées d'intercommunalités (accord des conseils municipaux requis), liberté de choix d'appartenance pour les communes et annulation du transfert obligatoire de la compétence « eau » aux intercommunalités.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+        "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "excerpt": "Interdire les fusions forcées d’intercommunalités et exiger l’accord des Conseils municipaux"
+        }
+      ],
+      "reason": "Complète institutions-05 (abrogation NOTRe) par des dispositions distinctes ; à fusionner si le comparateur juge redondant.",
+      "decision": "acceptee",
+      "motif": "Même page : interdiction des fusions forcées avec accord des conseils municipaux, liberté de choix des communes et annulation du transfert obligatoire de la compétence « eau » (dans « Revoir la loi NOTRe »), conforme. Dispositions distinctes d'institutions-05 et compatibles avec elle. source_date alignée.",
+      "corrections": {
+        "source_date": "2026-02-16"
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-institutions-08",
+        "theme": "institutions",
+        "title": "Renforcer l'autorité et le statut des maires et élus municipaux",
+        "description": "Renforcement du statut des maires et élus municipaux : indemnités, pouvoirs de police, protection fonctionnelle en cas de menaces et d'agressions.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+        "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "excerpt": "Renforcer l’autorité et améliorer le statut des maires et des élus municipaux"
+        }
+      ],
+      "reason": "Mesure absente.",
+      "decision": "acceptee",
+      "motif": "Même page : indemnités, pouvoirs de police et protection fonctionnelle, conforme ; aucun doublon. source_date alignée.",
+      "corrections": {
+        "source_date": "2026-02-16"
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-economie-10",
+        "theme": "economie",
+        "title": "Augmenter la TASCOM et rétablir l'autorisation des surfaces commerciales de plus de 1 000 m²",
+        "description": "Hausse de la taxe sur les grandes surfaces commerciales (TASCOM), son produit alimentant un fonds d'aide à l'installation de commerces de proximité en zone rurale ; rétablissement de l'autorisation pour les surfaces commerciales supérieures à 1 000 m².",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+        "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "excerpt": "Augmenter la Taxe sur les grandes surfaces commerciales (TASCOM)"
+        }
+      ],
+      "reason": "Mesure absente.",
+      "decision": "acceptee",
+      "motif": "Même page : hausse de la TASCOM reversée à un fonds pour les commerces de proximité en zone rurale, conforme. La page parle de rétablir l'autorisation « pour la création » de surfaces de plus de 1 000 m² : précision ajoutée à la description. source_date alignée.",
+      "corrections": {
+        "source_date": "2026-02-16",
+        "description": "Hausse de la taxe sur les grandes surfaces commerciales (TASCOM), son produit alimentant un fonds d'aide à l'installation de commerces de proximité en zone rurale ; rétablissement de l'autorisation pour la création de surfaces commerciales supérieures à 1 000 m²."
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-ecologie-05",
+        "theme": "ecologie",
+        "title": "Dissoudre l'Office français de la biodiversité",
+        "description": "Dissolution de l'Office français de la biodiversité (OFB), ses fonctionnaires étant rattachés directement aux préfectures, dans un objectif d'allègement des normes pour les maires.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Équilibre du territoire : 25 mesures pour une égalité entre ruraux et urbains",
+        "source_url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/equilibre-territoire-monde-rural/",
+          "excerpt": "dissoudre l’Office Français de la Biodiversité (OFB"
+        }
+      ],
+      "reason": "Mesure absente.",
+      "decision": "acceptee",
+      "motif": "Même page : dissolution de l'OFB et rattachement de ses fonctionnaires aux préfectures, conforme. La finalité « dans un objectif de » est interprétative : la page associe la mesure, dans la même phrase, à l'allègement des normes pour les maires ; description reformulée. source_date alignée.",
+      "corrections": {
+        "source_date": "2026-02-16",
+        "description": "Dissolution de l'Office français de la biodiversité (OFB), ses fonctionnaires étant rattachés directement aux préfectures ; la mesure est présentée avec l'allègement des normes applicables aux maires."
+      }
+    }
+  ],
+  "deferred": [
+    "dupont-aignan : détail des 25 mesures pour les communes (page debout-la-france.fr/projet/equilibre-territoire-monde-rural/) et du plan immobilier (entretien vidéo du 24/11) à vérifier ; passage RTL 27/11",
+    "attal : valoriser les déchets nucléaires, zéro papier dans les juridictions, réutilisation des eaux usées, économie circulaire, Parcoursup/épreuves terminales du bac, mois d'engagement civique (pages /programme/mesures/* non ouvertes, plafond atteint)",
+    "bertrand : déclaration de candidature annoncée pour fin 2026, à surveiller",
+    "glucksmann : page meeting/partage non examinée",
+    "le-pen : plan logement du 19/11 (foncier de l'État contre logements à loyer modéré, bureaux vides en logements, ambition de 100 000 logements sociaux par an, trois rangs de sous-traitance maximum) ; détails de la capitalisation (fonds géré par la Caisse des dépôts, 12 Md€ par an de cotisations patronales réorientées, 25 Md€ du FRR) ; exemption de cotisations retraite et chômage pour qui a tous ses droits et continue à travailler ; plafond non retenu (limite de 10 propositions).",
+    "philippe : 14 000 médecins formés par an, 20 000 assistants médicaux, 10 000 IPA ; plafonnement des dépassements d'honoraires ; bilan de santé mentale à 6 et 12 ans (cf. sante-04) ; assistant médical IA ; autres pages programme modifiées (securite, justice, immigration, ecole, famille, protection-de-l-enfance) non ouvertes.",
+    "lisnard : réformes éducation (recrutement par chefs d'établissement, fin de la sectorisation), anonymat des parrainages, revalorisation des pensions inférieure à l'inflation ; détail des retraites annoncé pour décembre ou janvier ; présentation du programme présidentiel annoncée le 30/11 à Péronne.",
+    "melenchon / retailleau : rien à traiter.",
+    "Zemmour : sélection à l'université (publication parti-reconquete.fr du 29/11, texte tronqué ; vérifier la source primaire).",
+    "Tondelier : Carnet de doctrine État de droit et épisode 55 (marinetondelier.fr/journal-de-campagne/etat-de-droit, /etat-providence-climatique-salon-des-maires) à lire.",
+    "Roussel : page pcf.fr plan climat Empreinte 2050 actualisé + volet adaptation (nouvelle page 26/11) à lire.",
+    "dupont-aignan : mesures restantes de la page (moratoire fusion volontaire communes/départements, délocalisation d'administrations, ruralité : téléphonie/THD, SNCF, regroupements pédagogiques) non proposées (plafond)",
+    "tondelier : livret « Pour un État-providence climatique » (12 propositions) et carnet « Défendre et étendre l'État de droit » : trouver les PDF",
+    "roussel : plan Empreinte 2050 actualisé (page pcf.fr bloquée)",
+    "zemmour : publication sélection à l'université du 29/11 (URL à identifier)"
+  ],
+  "journal_complement": {
+    "tondelier": "Pages journal de campagne ouvertes (épisodes 54 État de droit, 55 État-providence climatique) : textes courts renvoyant aux carnet/livret sans les détailler ; les 4 mesures nommées (congé climatique, SSA, catastrophes naturelles, environnement non toxique) : congé climatique et caisses SSA déjà couverts ; livret et carnet PDF non ouverts, donc rien proposé. Pas de recherche web (consigne).",
+    "roussel": "Page pcf.fr du plan Empreinte 2050 inaccessible (curl : « Enable JavaScript and cookies to continue »), contenu non confirmé ; rien proposé.",
+    "zemmour": "Seul extrait disponible : texte tronqué de la page d'accueil #actualites (« … »), URL de publication dédiée non identifiée dans changes/zemmour.json ; texte officiel non complet, rien proposé.",
+    "dupont-aignan": "Page debout-la-france.fr/projet/equilibre-territoire-monde-rural/ ouverte en entier (25 mesures). Déjà couvertes : hôpital 45 min, bourse médecine, ARS, Maisons France Services, suppression des régions, NOTRe, ZAN, éolien. 6 mesures nouvelles proposées (plafond) ; date de la page absente, source_date null."
+  },
+  "equite": "Chaque candidat traité (collecte a+b, journal). Écart de volume : Attal (pages programme/mesures datées du site de campagne), Philippe (pages programme Santé/Défense mises à jour 18-26/11), Le Pen (réforme des retraites du 24/11), Dupont-Aignan (page des 25 mesures pour les communes signalée le 27/11) ; aucun ajout pour les autres faute de publication nouvelle exploitable (Tondelier : livrets non ouverts ; Roussel : page pcf.fr protégée ; Zemmour : texte tronqué).",
+  "a_reprendre": [
+    "philippe-international-02 : description (50 000 places de service volontaire) plus étayée par sa source",
+    "le-pen-retraites-02 : capitalisation « volontaire » vs « pilier obligatoire » (page du 24/11)",
+    "lisnard-retraites-02 : à nuancer si la réforme à 65 ans est confirmée"
+  ]
+}

@@ -668,5 +668,33 @@
         "text": "Marine Tondelier, invitée du 20 h de France 2 le 18 novembre 2026 : ajouté"
       }
     ]
+  },
+  {
+    "date": "2026-11-30",
+    "summary": "Candidats : 19 mesures ajoutées, 1 mesure et 1 fiche mises à jour ; 1 proposition écartée.",
+    "accepted": 20,
+    "rejected": 1,
+    "changes": [
+      {
+        "candidate": "attal",
+        "text": "5 mesures ajoutées (nombre de parlementaires, accidents du travail, professeurs venus du privé, responsabilité des parents de mineurs, retenues d'eau agricoles)."
+      },
+      {
+        "candidate": "dupont-aignan",
+        "text": "6 mesures ajoutées issues de la page « Équilibre du territoire et monde rural » (patrimoine rural, dotations des communes, intercommunalités et compétence eau, statut des maires, TASCOM, Office français de la biodiversité)."
+      },
+      {
+        "candidate": "le-pen",
+        "text": "2 mesures ajoutées (abrogation de la réforme des retraites de 2023 au 1er janvier 2028, âge du premier emploi stable dans le calcul de la retraite) ; équipe de campagne mise à jour (nominations du 27 novembre 2026)."
+      },
+      {
+        "candidate": "lisnard",
+        "text": "1 mesure ajoutée (délit de pillage) ; 1 proposition sur les retraites écartée faute de recoupement."
+      },
+      {
+        "candidate": "philippe",
+        "text": "4 mesures ajoutées (obligation de solidarité des médecins, vaccinations obligatoires, « service public à la maison », service national obligatoire et universel) ; indicateur « service national » désormais porté par cette dernière mesure."
+      }
+    ]
   }
 ]

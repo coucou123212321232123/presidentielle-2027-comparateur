@@ -394,6 +394,38 @@
     "added": "2026-10-17"
   },
   {
+    "id": "le-pen-retraites-05",
+    "theme": "retraites",
+    "title": "Abroger la réforme des retraites de 2023 au 1er janvier 2028",
+    "description": "Marine Le Pen a annoncé l'abrogation de la réforme des retraites d'Emmanuel Macron au 1er janvier 2028, dans le cadre d'une réforme déployée progressivement jusqu'en 2032.",
+    "source_type": "officiel",
+    "source_title": "Site de campagne de Marine Le Pen – Marine Le Pen présente sa réforme pour réparer le système de retraites",
+    "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "precis",
+    "indicator": {
+      "key": "abrogation_2023",
+      "value": "abrogation"
+    },
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
+    "id": "le-pen-retraites-06",
+    "theme": "retraites",
+    "title": "Ajouter l'âge du premier emploi stable aux critères de calcul de la retraite",
+    "description": "Un troisième critère s'ajoute : l'âge du premier emploi stable (six mois à plein temps, apprentissage et alternance compris). La réforme prévoit aussi qu'un trimestre soit validé après un mi-temps sur trois mois, au moins 160 trimestres pour liquider la retraite et une décote de 2,5 % par trimestre manquant, limitée à 50 %.",
+    "source_type": "officiel",
+    "source_title": "Site de campagne de Marine Le Pen – Marine Le Pen présente sa réforme pour réparer le système de retraites",
+    "source_url": "https://marinelepen.com/actualites/marine-le-pen-presente-sa-reforme-pour-reparer-le-systeme-de-retraites",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-11-30",
+    "added": "2026-11-30"
+  },
+  {
     "id": "le-pen-energie-01",
     "theme": "energie",
     "title": "Lancer un « plan Marie Curie » de relance du nucléaire",
