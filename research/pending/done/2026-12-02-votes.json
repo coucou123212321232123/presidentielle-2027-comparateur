@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-02",
+  "routine": "votes",
+  "reperage": {
+    "commande": "npm run votes-candidates (après rafraîchissement de l'index par npm run fetch-votes)",
+    "periode": "scrutins postérieurs au 2026-11-24, dernier scrutin indexé : 2026-12-01",
+    "candidats": 0,
+    "ajoutes": [],
+    "ecartes": []
+  },
+  "explications": {
+    "publiees": [],
+    "rejetees": [],
+    "remarque": "Les 118 scrutins de la sélection ont tous une explication. Camps restés vides (l17-8430, l17-8418, l17-4241, l17-959, l17-596, l17-600, l16-2983, l16-2722, l16-2255, l16-1488) : votes individuels de 1 à 7 députés, absence de sources déjà notée lors des recherches précédentes ; pas de nouvelle collecte cette semaine."
+  },
+  "suivi": "research/votes/suivi.json : last_checked 2026-11-24 → 2026-12-01"
+}
