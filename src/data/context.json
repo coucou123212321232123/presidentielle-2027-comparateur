@@ -1,11 +1,11 @@
 {
-  "checked": "2026-11-27",
+  "checked": "2026-12-04",
   "themes": {
     "economie": [
       { "label": "Dette publique", "value": "119,0 % du PIB", "detail": "3 595,5 Md€ fin juin 2026.", "date": "2026-09-29", "source_label": "Insee – Dette trimestrielle de Maastricht, 2e trimestre 2026", "source_url": "https://www.insee.fr/fr/statistiques/9053525" },
       { "label": "PIB (richesse produite en 2025)", "value": "2 991,1 Md€", "detail": "Produit intérieur brut en valeur : 1 % du PIB représente donc environ 30 Md€.", "date": "2026-05-29", "source_label": "Insee Première n° 2105 – Les comptes de la Nation en 2025", "source_url": "https://www.insee.fr/fr/statistiques/8996855" },
       { "label": "Inflation sur un an", "value": "3,4 %", "detail": "Octobre 2026, résultats définitifs ; prix de l'énergie : +24,1 % sur un an.", "date": "2026-11-13", "source_label": "Insee – Indice des prix à la consommation, résultats définitifs, octobre 2026", "source_url": "https://www.insee.fr/fr/statistiques/9131332" },
-      { "label": "SMIC net mensuel", "value": "1 477,93 €", "detail": "Pour 35 heures par semaine, depuis la revalorisation du 1er juin 2026 (montant net estimé).", "date": "2026-06-01", "source_label": "info.gouv.fr – Le SMIC revalorisé le 1er juin 2026", "source_url": "https://www.info.gouv.fr/index.php/actualite/le-smic-revalorise-le-1er-juin-2026" }
+      { "label": "SMIC net mensuel", "value": "1 501,94 €", "detail": "Pour 35 heures par semaine, depuis la revalorisation de 1,6 % du 1er décembre 2026.", "date": "2026-12-01", "source_label": "Service-Public.fr – Quelle revalorisation pour le Smic à compter du 1er décembre ? (26/11/2026)", "source_url": "https://entreprendre.service-public.gouv.fr/actualites/A17008" }
     ],
     "fiscalite": [
       { "label": "Prélèvements obligatoires", "value": "43,6 % du PIB", "detail": "En 2025, après 42,8 % en 2024.", "date": "2026-03-26", "source_label": "Insee – Comptes nationaux des administrations publiques, année 2025", "source_url": "https://www.insee.fr/fr/statistiques/8956575" },
@@ -42,7 +42,7 @@
       { "label": "Enseignants dans le second degré", "value": "485 450", "detail": "Public et privé sous contrat, rentrée 2025.", "date": "2026", "source_label": "DEPP – L'éducation nationale en chiffres, édition 2026", "source_url": "https://www.education.gouv.fr/depp/l-education-nationale-en-chiffres-edition-2026-505326" }
     ],
     "securite": [
-      { "label": "Personnes détenues", "value": "90 937", "detail": "Au 1er octobre 2026, sur 108 587 personnes écrouées au total.", "date": "2026-11-02", "source_label": "Ministère de la Justice – Statistique des établissements et des personnes écrouées en France, 1er octobre 2026", "source_url": "https://www.justice.gouv.fr/sites/default/files/2026-11/statistique_etablissements_personnes_ecrouees_01102026.pdf" }
+      { "label": "Personnes détenues", "value": "91 511", "detail": "Au 1er novembre 2026, sur 109 247 personnes écrouées au total.", "date": "2026-11", "source_label": "Ministère de la Justice – Mesure de l'incarcération, indicateurs clés au 1er novembre 2026", "source_url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf" }
     ],
     "immigration": [
       { "label": "Premiers titres de séjour délivrés", "value": "384 000", "detail": "En 2025, +11,2 % sur un an ; les études restent le premier motif.", "date": "2026", "source_label": "Ministère de l'Intérieur (DGEF) – Les titres de séjour en 2025", "source_url": "https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html" },

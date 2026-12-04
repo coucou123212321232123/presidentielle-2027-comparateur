@@ -696,5 +696,21 @@
         "text": "4 mesures ajoutées (obligation de solidarité des médecins, vaccinations obligatoires, « service public à la maison », service national obligatoire et universel) ; indicateur « service national » désormais porté par cette dernière mesure."
       }
     ]
+  },
+  {
+    "date": "2026-12-04",
+    "summary": "Élection et contexte : 2 chiffres de contexte actualisés, 1 grand entretien ajouté au calendrier ; 1 proposition écartée.",
+    "accepted": 3,
+    "rejected": 1,
+    "changes": [
+      {
+        "candidate": "Chiffres de contexte",
+        "text": "SMIC net mensuel (revalorisation du 1er décembre 2026) et nombre de personnes détenues (au 1er novembre 2026) mis à jour."
+      },
+      {
+        "candidate": "Calendrier électoral",
+        "text": "Grand entretien ajouté : Gabriel Attal, « L'Heure de vérité », France 2, 19 novembre 2026."
+      }
+    ]
   }
 ]

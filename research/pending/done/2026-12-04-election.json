@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-04",
+  "routine": "election-contexte-chiffrages",
+  "results": "Étape R non applicable avant le 2027-04-18.",
+  "changes": [
+    {
+      "id": "context-smic-2026-12",
+      "kind": "update_context",
+      "file": "src/data/context.json",
+      "theme": "economie",
+      "label": "SMIC net mensuel",
+      "data": {
+        "value": "1 501,94 €",
+        "detail": "Pour 35 heures par semaine, depuis la revalorisation de 1,6 % du 1er décembre 2026.",
+        "date": "2026-12-01",
+        "source_label": "Service-Public.fr – Quelle revalorisation pour le Smic à compter du 1er décembre ? (26/11/2026)",
+        "source_url": "https://entreprendre.service-public.gouv.fr/actualites/A17008"
+      },
+      "previous": {
+        "value": "1 477,93 €",
+        "date": "2026-06-01"
+      },
+      "evidence": [
+        {
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17008",
+          "excerpt": "ce qui portera le Smic net mensuel à 1 501,94 €"
+        },
+        {
+          "url": "https://entreprendre.service-public.gouv.fr/actualites/A17008",
+          "excerpt": "Smic mensuel net : 1 501,94 € (contre 1 477,93 €"
+        }
+      ],
+      "reason": "Revalorisation du 1er décembre 2026 (décret n° 2026-1082 du 25 novembre 2026), désormais en vigueur.",
+      "decision": "accepte"
+    },
+    {
+      "id": "context-detenus-2026-11",
+      "kind": "update_context",
+      "file": "src/data/context.json",
+      "theme": "securite",
+      "label": "Personnes détenues",
+      "data": {
+        "value": "91 511",
+        "detail": "Au 1er novembre 2026, sur 109 247 personnes écrouées au total.",
+        "date": "2026-11",
+        "source_label": "Ministère de la Justice – Mesure de l'incarcération, indicateurs clés au 1er novembre 2026",
+        "source_url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+      },
+      "previous": {
+        "value": "90 937",
+        "detail": "Au 1er octobre 2026"
+      },
+      "evidence": [
+        {
+          "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+          "excerpt": "Détenus 91 511 85 373 (Répartition des écroués, au 1er novembre 2026)"
+        },
+        {
+          "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf",
+          "excerpt": "2026 109 247 91 511 (Évolution des effectifs, Écroués / Détenus)"
+        }
+      ],
+      "reason": "Chiffre mensuel plus récent publié par le ministère de la Justice (DAP).",
+      "decision": "accepte"
+    },
+    {
+      "id": "interview-2026-11-19-attal",
+      "kind": "add_interview",
+      "file": "src/data/calendar.json",
+      "list": "interviews",
+      "data": {
+        "date": "2026-11-19",
+        "candidate": "attal",
+        "programme": "L'Heure de vérité",
+        "channels": [
+          "France 2"
+        ],
+        "kind": "speciale",
+        "source_label": "France Télévisions – communiqué « L'heure de vérité présenté par Caroline Roux »",
+        "source_url": "https://www.francetvpro.fr/contenu-de-presse/79288412"
+      },
+      "evidence": [
+        {
+          "url": "https://www.francetvpro.fr/contenu-de-presse/79288412",
+          "excerpt": "est le prochain invité de L'heure de Vérité"
+        },
+        {
+          "url": "https://www.francetvpro.fr/contenu-de-presse/79288412",
+          "excerpt": "Jeudi 19 novembre à 20.40"
+        }
+      ],
+      "reason": "Émission de première partie de soirée consacrée à un candidat, annoncée par France Télévisions ; thèmes non retenus (absents de la source officielle).",
+      "decision": "accepte"
+    },
+    {
+      "id": "interview-2026-11-25-lisnard",
+      "kind": "add_interview",
+      "file": "src/data/calendar.json",
+      "list": "interviews",
+      "data": {
+        "date": "2026-11-25",
+        "candidate": "lisnard",
+        "programme": "France 2027 – L'invité du 20 h",
+        "channels": [
+          "France 2"
+        ],
+        "kind": "jt",
+        "source_label": "Ozap – audiences du « 20 heures » de France 2 avec David Lisnard (25/11/2026)",
+        "source_url": "https://www.ozap.com/actu/audiences-access-la-presence-de-david-lisnard-a-t-elle-booste-les-audiences-du-20-heures-de-jean-baptiste-marteau-sur-france-2/658046"
+      },
+      "evidence": [
+        {
+          "url": "https://www.ozap.com/actu/audiences-access-la-presence-de-david-lisnard-a-t-elle-booste-les-audiences-du-20-heures-de-jean-baptiste-marteau-sur-france-2/658046",
+          "excerpt": "David Lisnard invité du \"20 heures\" de France 2."
+        },
+        {
+          "url": "https://stephanelarue.com/?p=227183",
+          "excerpt": "David Lisnard est l'invité de « France 2027 – L'invité du 20h » mercredi 25 novembre 2026"
+        }
+      ],
+      "reason": "Invité du journal de 20 h de France 2 ; deux médias indépendants (pas de communiqué France Télévisions trouvé).",
+      "decision": "rejete",
+      "motif": "Critère 5 : un seul média identifiable ouvert (Ozap) ; le second (stephanelarue.com) est un site personnel, page Morandini inaccessible (403), pas de communiqué France Télévisions trouvé. À reprendre la semaine prochaine."
+    }
+  ],
+  "hatvp": {
+    "result": "aucun changement",
+    "detail": "liste.csv téléchargée le 2026-12-04 : 9 candidats avec page (attal, bertrand, dupont-aignan, glucksmann, le-pen, lisnard, philippe, retailleau, ruffin), mêmes identifiants ; 9 fiches HTTP 200. Aucune page pour arthaud, melenchon, roussel, tondelier, villepin, zemmour. Type « president » : seulement Emmanuel Macron (2022)."
+  },
+  "parrainages": {
+    "result": "aucun changement",
+    "detail": "conseil-constitutionnel.fr (accueil, dossiers électoraux) : aucune page présidentielle 2027 ni fichier des parrainages ; source.json inchangé ; fetch-parrainages non lancé (csv_url null)."
+  },
+  "calendar": {
+    "result": "aucun changement",
+    "detail": "Aucun décret de convocation ni date officielle d'ouverture des parrainages ou de la campagne trouvés sur source officielle (info.gouv.fr : HTTP 403). Dates relayées par la presse seulement : non retenues."
+  },
+  "independent": {
+    "result": "aucun changement",
+    "detail": "Institut Montaigne (annoncé T1 2027) inchangé. iFRAP : comparateur reprenant les chiffres des candidats (compilation, non retenu). OFCE, IPP, Fipeco, Terra Nova, Jean-Jaurès, Molinari, Rexecode, Cour des comptes : rien trouvé (recherche non exhaustive)."
+  },
+  "context_not_proposed": "Inflation : estimation provisoire de novembre (2,9 %, Insee 27/11) non reprise, résultats définitifs attendus le 11/12 (l'entrée actuelle porte sur des résultats définitifs). Dette T3 attendue fin décembre. Autres chiffres : pas de valeur plus récente relevée.",
+  "debates": {
+    "result": "aucun changement",
+    "detail": "Débat du 7/12 (LCP/Public Sénat) inchangé d'après la page LCP. Propositions de débat Philippe–Lisnard et Retailleau–Philippe (LCP, 25/11) sans chaîne ni date : non retenues. Recherche individuelle « débat » non menée pour arthaud, dupont-aignan, bertrand, glucksmann, attal, tondelier, roussel, ruffin, villepin, zemmour (à reprendre la semaine prochaine)."
+  },
+  "interviews": {
+    "result": "2 entretiens proposés",
+    "detail": "Attal (France 2, 19/11), Lisnard (France 2, 25/11). Hebdomadaires politiques 19/11-04/12 : aucun candidat trouvé (recherche non concluante). À vérifier la semaine prochaine : premier numéro de « L'Heure de vérité » avec Édouard Philippe (date non relevée)."
+  },
+  "verification": "Contre-vérification par un sous-agent distinct : 4 acceptés ; la routine a ensuite écarté l'entretien de David Lisnard (recoupement insuffisant). Bilan : 3 acceptés, 1 rejeté."
+}

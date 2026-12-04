@@ -269,6 +269,17 @@
       ],
       "source_label": "France Télévisions – communiqué « France 2027 – L'invitée du 20h : Marine Tondelier » (18/11/2026)",
       "source_url": "https://www.francetvpro.fr/contenu-de-presse/79358930"
+    },
+    {
+      "date": "2026-11-19",
+      "candidate": "attal",
+      "programme": "L'Heure de vérité",
+      "channels": [
+        "France 2"
+      ],
+      "kind": "speciale",
+      "source_label": "France Télévisions – communiqué « L'heure de vérité présenté par Caroline Roux »",
+      "source_url": "https://www.francetvpro.fr/contenu-de-presse/79288412"
     }
   ]
 }
