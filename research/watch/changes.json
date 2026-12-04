@@ -1,39 +1,64 @@
 {
   "since": "2026-11-30",
-  "generated": "2026-12-03",
+  "generated": "2026-12-04",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
       "changed_pages": [
         {
           "url": "https://www.nathalie-arthaud.info",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 3,
           "added": [
-            "On ne changera pas la société sans constituer un réseau de militants profondément implanté au sein même du monde du travail. À tous ceux qui auraient envie d'adhérer à Lutte Ouvrière ou, simplement, de discuter avec nous de nos idées, nous proposons de prendre contact."
+            "Pour s’émanciper, elle devra s’organiser à l’échelle internationale, en refusant les divisions nationales et religieuses entretenues par leurs exploiteurs pour mieux les asservir. « Prolétaires de tous les pays, unissons-nous » proclamaient Marx et Engels dans le Manifeste du Parti communiste. En renversant partout la bourgeoisie et son système fondé sur la concurrence et la course au profit d’une",
+            "Même dans les systèmes prétendument démocratiques, les ouvriers doivent faire grève pour leurs droits, les gilets jaunes, les lycéens et les étudiants doivent manifester pour tenter de se faire entendre… Et tous ceux qui revendiquent trouvent en face d’eux les forces de répression, envoyées pour les matraquer et les faire taire. Comme à toutes les époques du passé, la seule solution pour changer l",
+            "Ces inégalités insupportables sont le produit du capitalisme. Pour reprendre la maîtrise de la production des richesses, les travailleurs devront exproprier les capitalistes. Il sera alors possible de planifier l’économie afin de satisfaire les besoins du plus grand nombre et de poser les bases d’une société communiste, débarrassée de toutes les formes d’inégalités et d’oppression.",
+            "On ne changera pas la société sans constituer un réseau de militants profondément implanté au sein même du monde du travail. À tous ceux qui auraient envie d'adhérer à Lutte Ouvrière ou, simplement, de discuter avec nous de nos idées, nous proposons de prendre contact.",
+            "Les esclaves revendiquant leur affranchissement, les peuples colonisés exigeant leur indépendance ont dû se battre et affronter la violence de leurs oppresseurs.",
+            "Le monde n’a jamais été aussi riche, mais cette richesse est accaparée par une petite minorité de privilégiés.",
+            "Présente dans tous les pays, la classe ouvrière a partout les mêmes intérêts, opposés à ceux des capitalistes.",
+            "Dans la semaine du 21 novembre, Nathalie Arthaud a animé des réunions à Pau, Tarbes, Toulouse et Perpignan.",
+            "L'éditorial en vidéo : L’extrême droite : un danger pour tous les travailleurs",
+            "Une candidature révolutionnaire, communiste, internationaliste !",
+            "“Faire progresser la conscience de classe”"
           ]
         },
         {
           "url": "https://www.lutte-ouvriere.org/portail/index.html",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 11,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 17,
           "added": [
             "À partir du 1er janvier 2027 les personnes handicapées ne pourront plus cumuler l’AAH (allocation adulte handicapé) et l’ASS (Allocation de solidarité spécifique) que perçoivent les chômeurs en fin de droit. Cette réforme avait été votée sous Hollande, qui mène aujourd’hui campagne pour tenter de réapparaître comme le recours de la gauche.",
             "Une étude de l’Assurance chômage démontre ce que le monde du travail sait depuis longtemps : le chômage touche une très grande majorité de travailleurs. Sur les 761 000 travailleurs ayant 48 ans en 2026, 79 % ont connu le chômage dont plus de la moitié y sont restés pendant plus d’un an.",
+            "176 migrants qui tentaient de rejoindre les Canaries ont été secourus au large de la Mauritanie. Mais, dans la même embarcation, une centaine de migrants supplémentaires seraient décédés, faute d’eau et de nourriture.",
+            "Warren Buffett, l'un des hommes les plus riches de la planète, vient de mourir à 96 ans. Il laisse derrière lui une fortune estimée à quelque 160 milliards de dollars, bâtie par la spéculation financière.",
             "Ce dimanche, en Espagne, la gauche qui gouvernait depuis 2018 a perdu les élections législatives. Le Parti populaire, de droite, est arrivé en tête et va gouverner avec le parti d’extrême droite, Vox.",
+            "Avec une participation record frôlant 80 %, la victoire électorale de la droite aux élections législatives du 29 novembre a été nette. Aux 132 députés du Parti populaire (32,53 % …",
+            "Le 24 novembre, la direction de Stellantis à Sochaux a pris prétexte de la concurrence et d’une baisse de commandes pour annoncer l’arrêt de la demi-équipe de nuit dès janvier …",
+            "Après un mois de grèves et de manifestations qui ont perturbé la production de plus de 900 usines, les ouvrières et ouvriers du textile du Bangladesh ont obtenu le 24 …",
+            "Depuis le 1er décembre, le site de Michelin Blavozy (Haute-Loire) est en grève. Les ouvriers refusent de travailler 15 jours supplémentaires l’an prochain.",
+            "Dans la semaine du 21 novembre, Nathalie Arthaud a animé des réunions à Pau, Tarbes, Toulouse et Perpignan.",
+            "Michelin Blavozy – Le Puy-en-Velay (43) : En grève contre les jours travaillés supplémentaires",
             "Nathalie Arthaud Candidate à la présidentielle, porte-parole de Lutte ouvrière",
             "L'éditorial en vidéo : L’extrême droite : un danger pour tous les travailleurs",
             "Ouvriers, employés, notre travail fait tourner toute la société !",
+            "Une candidature révolutionnaire, communiste, internationaliste !",
+            "Stellantis – Sochaux : travailler moins pour travailler tous",
+            "Prix alimentaires : ils grimpent aussi vite que les profits",
+            "Bangladesh : les ouvriers du textile montrent leur force",
             "L’extrême droite : un danger pour tous les travailleurs",
+            "BYD à Hambach : les capitalistes passent et encaissent",
+            "Warren Buffett : ♬qu’il était beau, mon exploiteur ♫",
+            "Les inégalités sociales ont-elles toujours existé ?",
+            "Nathalie Arthaud en Guadeloupe - les 5 et 6 janvier",
             "Smic : des miettes, et même pas pour tout le monde",
-            "Visiter le site de campagne nathalie-arthaud.info",
-            "Les criminels ne sont pas sur le banc des accusés"
+            "Visiter le site de campagne nathalie-arthaud.info"
           ]
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=15",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 2,
           "added": []
         },
         {
@@ -47,6 +72,12 @@
           "changed_at": "2026-12-01",
           "removed_blocks": 1,
           "added": []
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=10",
+          "changed_at": "2026-12-04",
+          "removed_blocks": 1,
+          "added": []
         }
       ],
       "new_pages": []
@@ -55,33 +86,45 @@
       "changed_pages": [
         {
           "url": "https://attalpresident.fr/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 11,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 17,
           "added": [
             "Ce mardi 24 novembre, Gabriel Attal est intervenu devant les équipes des centres de lutte contre le cancer réunies par Unicancer. À cette occasion, il a présenté ses propositions pour renforcer la prévention, améliorer le dépistage et accélérer l’accès aux traitements innovants. Son ambition : faire de la France le pays qui protège du cancer, et pas seulement celui qui le soigne. Grâce à l’engagem",
+            "Ce mercredi 2 décembre, entouré d’élus locaux, de parlementaires et des référents thématiques de son programme, Gabriel Attal a présenté sa vision pour donner un temps d’avance à la France. Après plusieurs conférences de presse consacrées aux grands enjeux économiques, énergétiques, budgétaires et européens, Gabriel Attal a présenté le cap qu’il entend fixer pour notre pays, l’ambition qu’il porte",
             "Garantir le remplacement des professeurs absents en donnant aux établissements l autonomie d organiser eux-mêmes la continuité des cours.",
+            "Trente minutes consacrées chaque jour à l esprit critique, au décryptage de l information et à l argumentation, dès le plus jeune âge.",
             "Un accompagnement financier direct pour les professionnels dont le métier impose un véhicule, plutôt qu une baisse de taxe générale.",
             "Un échelon de collectivité en moins et la fin des compétences exercées en double, principale source de surcoûts administratifs.",
             "Une amende forfaitaire dès le premier acte de maltraitance animale constaté, sans attendre la récidive.",
+            "Une amende forfaitaire dès le premier acte de maltraitance animale constaté, sans attendre la récidive.",
             "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne",
-            "Présidentielle 2027 : Gabriel Attal propose un calendrier pour organiser le rassemblement"
+            "Présidentielle 2027 : Gabriel Attal propose un calendrier pour organiser le rassemblement",
+            "Sur LCI, Gabriel Attal appelle au rassemblement et défend sa vision pour la France",
+            "Gabriel Attal présente sa vision pour la France : « Prenons un temps d’avance »",
+            "Gabriel Attal veut faire du maire l’élu le plus puissant de France"
           ]
         },
         {
           "url": "https://attalpresident.fr/actualites",
-          "changed_at": "2026-12-01",
-          "removed_blocks": 4,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 10,
           "added": [
             "Ce mardi 24 novembre, Gabriel Attal est intervenu devant les équipes des centres de lutte contre le cancer réunies par Unicancer. À cette occasion, il a présenté ses propositions pour renforcer la prévention, améliorer le dépistage et accélérer l’accès aux traitements innovants. Son ambition : faire de la France le pays qui protège du cancer, et pas seulement celui qui le soigne. Grâce à l’engagem",
+            "Ce mercredi 2 décembre, entouré d’élus locaux, de parlementaires et des référents thématiques de son programme, Gabriel Attal a présenté sa vision pour donner un temps d’avance à la France. Après plusieurs conférences de presse consacrées aux grands enjeux économiques, énergétiques, budgétaires et européens, Gabriel Attal a présenté le cap qu’il entend fixer pour notre pays, l’ambition qu’il porte",
             "Dans un entretien accordé au Parisien le 24 novembre, Gabriel Attal a dévoilé un calendrier pour permettre aux candidats du centre et de la droite de se départager en vue de l’élection présidentielle de 2027. Face au risque d’un second tour opposant le Rassemblement national à La France insoumise, il appelle chacun à prendre ses responsabilités.",
+            "Samedi 28 novembre, depuis Verdun, Gabriel Attal a accordé un grand entretien à LCI. L’occasion de revenir sur la nécessité d’organiser une primaire, mais aussi de présenter ses propositions pour le pouvoir d’achat, l’immigration, les finances publiques et la défense européenne.",
+            "Mercredi 25 novembre, Gabriel Attal s’est rendu au Salon des maires et des collectivités locales pour échanger avec les élus locaux. L’occasion de réaffirmer son ambition : déparisianiser la France, mieux partager le pouvoir et donner davantage de moyens d’action aux maires.",
             "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne",
-            "Présidentielle 2027 : Gabriel Attal propose un calendrier pour organiser le rassemblement"
+            "Présidentielle 2027 : Gabriel Attal propose un calendrier pour organiser le rassemblement",
+            "Sur LCI, Gabriel Attal appelle au rassemblement et défend sa vision pour la France",
+            "Gabriel Attal présente sa vision pour la France : « Prenons un temps d’avance »",
+            "Gabriel Attal veut faire du maire l’élu le plus puissant de France"
           ]
         },
         {
           "url": "https://attalpresident.fr/programme",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 0,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 1,
           "added": [
             "Pouvoir d’achat, dette, insécurité, guerre aux portes de l’Europe, canicules, prix à la pompe : depuis des années, la France enchaîne les crises. Elle ne les anticipe plus, elle les subit. Et ce sont toujours les mêmes qui paient : les classes moyennes, les travailleurs qui ont le sentiment que leur travail ne paie plus, les familles qui comptent chaque euro à la fin du mois. Et alors que notre pa",
             "Ces crises ont une cause commune : un modèle tourné vers le passé. Depuis trente ans, nous colmatons les brèches au lieu de préparer l’avenir. Nous dépensons toujours plus pour réparer, et toujours moins pour l’école, la recherche et l’innovation. A force de nous épuiser à courir vers le passé, on a oublié la jeunesse. On a créé un système qui la broie. Et nous risquons de créer une nouvelle fract",
@@ -99,6 +142,7 @@
             "Cela fait cinquante ans que nous n’avons pas eu un budget à l’équilibre. Nous payons nos dépenses avec la carte bleue de nos enfants.",
             "Je vous propose de bâtir les grands projets et le modèle de société, résolument tourné vers notre jeunesse et les défis de l’avenir.",
             "Les émeutes du 17 octobre l’ont montré : le délitement de l’autorité est un enjeu de civilisation pour la France.",
+            "Programme en construction, complété au fil de la campagne. Informez-moi directement",
             "Le constat Nous sommes enfermés dans un modèle pas assez tourné vers l’avenir",
             "Notre modèle colmate les brèches du passé plutôt que de préparer l’avenir.",
             "Cesser de subir, reprendre le contrôle de notre destin et bâtir l’avenir",
@@ -106,8 +150,7 @@
             "Une méthode Partager le pouvoir et planifier notre avenir.",
             "Un seul objectif Reprendre le contrôle de notre destin.",
             "Le résultat Une France qui ne cesse de subir les crises",
-            "Un seul cap Donner à la France un temps d’avance.",
-            "Ces 30 dernières années (en poids dans le PIB)"
+            "Un seul cap Donner à la France un temps d’avance."
           ]
         }
       ],
@@ -119,6 +162,18 @@
         {
           "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
           "first_seen": "2026-12-01"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/sur-lci-gabriel-attal-appelle-au-rassemblement-et-defend-sa-vision-pour-la-france",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-presente-sa-vision-pour-la-france-prenons-un-temps-davance",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://attalpresident.fr/mon-equipe/julien-cornillet-porte-parole",
+          "first_seen": "2026-12-04"
         }
       ]
     },
@@ -136,34 +191,34 @@
         },
         {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 62,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 87,
           "added": [
             "La France décroche pendant que les autres grandes économies avancent. Derrière ce recul, il y a des années de désindustrialisation, une énergie devenue trop chère et une concurrence que nous avons laissé s’installer sans protéger suffisamment nos producteurs.",
             "Je refuse de participer à une primaire avec des anciens premiers ministres qui ont ruiné la France, et des personnalités, dont aucune ne pose la question centrale de notre souveraineté et de l’appartenance à l’Union européenne. ... Voir plus Voir moins",
             "VICTOIRE ! Le Sénat a finalement renoncé à l’imposition des indemnités journalières des arrêts maladie de longue durée. Une preuve que la mobilisation citoyenne est toujours utile !",
             "Nos agriculteurs nourrissent la France. Ils méritent du respect, pas des menottes. Leur colère est légitime et le gouvernement ferait mieux de l’écouter plutôt que de la réprimer.",
+            "Rappelons que, depuis le 31 mars dernier, la Commission européenne enquête sur le financement des six premiers EPR2, au nom des règles de la concurrence et du financement public !",
             "Quand les paysans viennent réclamer d’être entendus devant l’Assemblée nationale, on les arrête. Pendant ce temps, ceux qui saccagent nos villes semblent bien moins inquiétés.",
             "Il faut changer la loi. Une personne sous OQTF doit être éloignée du territoire, et un maire ne devrait pas être condamné pour avoir voulu faire respecter cette décision.",
             "La sécurité des Français qui vont à un banquet à Biarritz n’est même pas assurée… et l’on voudrait faire la guerre à une puissance nucléaire ! ... Voir plus Voir moins",
             "Un pays qui ne produit plus assez finit par dépendre des autres. La France doit retrouver sa capacité à produire, à investir et à défendre ses intérêts économiques.",
+            "En cette journée internationale du handicap, rappelons que les difficultés rencontrées par des millions de Français ne se limitent pas à une journée dans l’année.",
+            "Retrouvez les 25 mesures concrètes de mon projet présidentiel 2027 pour améliorer le quotidien des personnes en situation de handicap : ... Voir plus Voir moins",
             "C’est ce que je défends dans mon projet présidentiel 2027 : faire appliquer les OQTF et mettre fin aux mariages avec des étrangers en situation irrégulière.",
+            "Se contenter de réduire les dépenses publiques sans s’attaquer aux causes structurelles du déficit ne permettra pas de redresser durablement notre économie.",
             "Plutôt que de diviser les Français, rassemblons-les en proposant des solutions à leurs problèmes quotidiens : sécurité, pouvoir d’achat, éducation, santé.",
             "Mathilde Panot recommande aux soutiens LFI de menacer leurs parents ou grands-parents de ne plus venir les voir s’ils ne votent pas correctement en 2027…",
+            "Retrouvez les 15 mesures de mon projet présidentiel 2027 pour sauver notre agriculture : debout-la-france.fr/projet/agricul… ... Voir plus Voir moins",
             "La Chambre des représentants a adopté un texte permettant aux victimes d’Epstein de saisir la justice si des documents sont illégalement dissimulés.",
+            "Et en France ? À quand une commission d’enquête parlementaire pour enfin faire éclater la vérité sur le gigantesque volet français de ce scandale ?",
+            "Retrouvez mon projet présidentiel 2027 sur l’économie et les finances : www.debout-la-france.fr/projet/economie-travail/ ... Voir plus Voir moins",
+            "En 2027, je serai le seul candidat à poser aux Français la question de l’appartenance à l’Union européenne, pour enfin reprendre le contrôle !",
             "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Angry reaction Reactions: 1101 Partages : 201 Commentaires : 80",
             "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 1335 Partages : 225 Commentaires : 91",
             "Pour cette élection présidentielle, je suis le représentant des 55% de Français qui avaient voté « non » en 2005 et qui ont été trahis.",
             "Des militants de l’extrême gauche tabassent d’honnêtes citoyens qui s’y rendent, et il faudrait, selon LFI, interdire ce repas festif !",
-            "Un homme est sous OQTF, mais la justice condamne le maire qui refuse de le marier : 10 000 € d’amende et un an d’inéligibilité.",
-            "www.leparisien.fr/international/etats-unis/les-deputes-americains-adoptent-une-loi-forcant-ladmin... ... Voir plus Voir moins",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Reactions: 574 Partages : 139 Commentaires : 23",
-            "Voir les commentaires Like reaction Haha reaction Sad reaction Angry reaction Reactions: 62 Partages : 47 Commentaires : 7",
-            "Soutenir nos traditions, c’est aussi défendre le droit de se réunir autour d’un banquet comme celui du Canon français.",
-            "Cela est un des premiers marqueurs des idéologies totalitaires et devrait tous nous alerter. ... Voir plus Voir moins",
-            "22 ans après, le peuple français a de nouveau l’occasion de réaffirmer sa souveraineté ! ... Voir plus Voir moins",
-            "Pitoyable campagne présidentielle, avec maintenant l’invention de Glucksmann : le « couscous de la République ».",
-            "En 2027, je propose au peuple français de reprendre le volant à Madame Von der Leyen ! ... Voir plus Voir moins"
+            "👉🏻Baissons massivement le coût de l’énergie en réimportant du gaz Russe pas cher et en sortant du marché européen de l’électricité."
           ]
         },
         {
@@ -181,6 +236,19 @@
             "Supprimer les aides sociales non contributives pour les étrangers (RSA, allocations familiales, aides au logement…).",
             "Usent de contrats fictifs, de colocation ou de toute tromperie pour faire entrer illégalement des étrangers.",
             "Délivrance des premiers titres de séjour"
+          ]
+        },
+        {
+          "url": "https://www.debout-la-france.fr/projet/logement/",
+          "changed_at": "2026-12-04",
+          "removed_blocks": 6,
+          "added": [
+            "Créer un Prêt Accession à la Propriété (PAP) à taux d’intérêt préférentiel et de longue durée pour aider les classes moyennes à acheter leur premier logement. Ce système, qui a existé dans les années 1970, sera financé par une bonification d’intérêt d’un coût budgétaire modique compte tenu des recettes supplémentaires entraînées par la relance du secteur de la construction (taux de TVA, droits de ",
+            "Accélérer et achever l’accès à Internet à très haut débit sur l’ensemble du territoire pour permettre aux entreprises de s’établir partout. Cette mesure revalorisera les villes moyennes et zones rurales et désengorgera les logements en zone tendue.",
+            "Encourager la transmission des biens immobiliers en augmentant le plafond des donations exonérées de droits de 100 000 euros supplémentaires par enfant ou petit-enfant et en réduisant de 15 à 10 ans le délai minimum entre deux donations.",
+            "Ramener à 10 ans l’impôt sur les plus-values immobilières et les prélèvements sociaux pour fluidifier le marché immobilier. Actuellement, la plus-value immobilière est exonérée d’impôt sur le revenu après 22 ans.",
+            "Confier la présidence de la commission d’attribution des logements sociaux au maire ou au président de la communauté de communes sous le contrôle de légalité de la préfecture.",
+            "S’engager à remettre le bien en état sur 10 ans et à y habiter."
           ]
         },
         {
@@ -273,54 +341,77 @@
       "changed_pages": [
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 5,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 6,
           "added": [
             "Prochains rendez-vous : Brunoy, Ribeauvillé, Saint-Cloud et Saint-Germain-en-Laye",
             "164 557 adhérents au 1er décembre 2026 · 10 € pour les moins de 25 ans",
             "166 752 adhérents au 2 décembre 2026 · 10 € pour les moins de 25 ans",
+            "Prochains rendez-vous : Pacé, Épinal, Châtel-Guyon et Auxerre",
             "Prochains rendez-vous : Voiron, Baud, Béthune et Dreux"
           ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 17,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 24,
           "added": [
+            "Manuel Mayer, référent Nouvelle Énergie Nice, vous invite à une rencontre sur la justice pénale des mineurs : constat, enjeux et solutions pour une justice plus efficace et plus protectrice. Avec Maître Denis Del Rio, avocat, Alexandra Martin, députée des Alpes-Maritimes et secrétaire générale de Nouvelle Énergie, et Maître Adrien Verrier, avocat et ancien bâtonnier. Vendredi 4 décembre à 19h, à N",
+            "Pierre Bastide d Izard et Philippe Démolin, référents départementaux Nouvelle Énergie Hérault, avec Audrey Isnard, correspondante Nouvelle Énergie pour Sète, vous invitent à une réunion publique à Sète. Vendredi 4 décembre 2026, 19h, à Sète Salle Tarbouriech - Théâtre de la Mer, Promenade du Maréchal Leclerc, 34200 Sète",
             "Karina Studer et Pierre Mayeur, co-relais Nouvelle Énergie Essonne, vous invitent à un afterwork, l occasion d échanger sur l actualité politique et celle de David Lisnard. Mercredi 2 décembre à 18h, à Brunoy La Louna, 3 boulevard Charles de Gaulle Infos et contact : essonne@unenouvelleenergie.fr",
             "Nouvelle Énergie Haut-Rhin vous invite à un Afterwork, l occasion d évoquer l actualité politique et celle de David Lisnard ainsi que de structurer les actions à venir. Mercredi 2 décembre à 18h30, à Ribeauvillé Bra V, 15 rue de l Industrie Infos et contact : hautrhin@unenouvelleenergie.fr",
             "Stéphane Troussard, relais Nouvelle Énergie Savoie, et Nicolas Daigneau, référent Nouvelle Énergie zone Tarentaise, vous invitent à une réunion publique à Landry. Jeudi 3 décembre à 19h, à Landry Mairie, Salle du Perrey, 22 place de la Mairie Infos et contact : savoie@unenouvelleenergie.fr",
+            "Victor Roulet, relais Nouvelle Énergie Ille-et-Vilaine, et Yves d Amécourt, vice-président de Nouvelle Énergie, vous invitent à une réunion publique à Pacé. Vendredi 4 décembre à 18h30, à Pacé Le Ponant - Salle Hermine, 2 boulevard Dumaine de la Josserie",
             "Venez échanger avec Rodolphe AMAILLAND relais départemental Nouvelle Energie et Frédéric MACE référent pays de retz autour de l’actualité de David Lisnard, du programme de Nouvelle Energie et de l’organisation du mouvement en Loire-Atlantique.",
+            "Nouvelle Énergie Bas-Rhin vous donne rendez-vous dans le cadre du Tour du Bas-Rhin, pour la 8e circonscription. Vendredi 4 décembre, 19h, à Soultz-sous-Forêts Salle annexe de la mairie Infos et contact : basrhin@unenouvelleenergie.fr",
             "Patrick Barateau, relais Nouvelle Énergie Morbihan, vous invite à une réunion adhérents et d organisation. Jeudi 3 décembre à 18h30, à Baud Mairie - Salle du Scaouët - Place Mathurin Martin",
             "Nouvelle Énergie Italie vous invite à un afterwork à Milan. Mercredi 2 décembre, de 19h à 21h Piazzetta Maurilio Bossi 1 Inscriptions : Carole Dupeyron, +33 6 64 70 63 67",
             "Nouvelle Énergie Italie vous invite à un afterwork à Rome. Mercredi 2 décembre à 19h Goody 1976, Via Flaminia 23 Inscriptions : Lionel Frau, +33 6 22 21 38 33",
             "Afterwork pour les jeunes énergies de l Isère, pour permettre de se rencontrer et d échanger sur le programme et les évènements à venir",
+            "RENCONTRE NOUVELLE ÉNERGIE NICE : LA JUSTICE PÉNALE DES MINEURS",
+            "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE ILLE-ET-VILAINE : PACÉ",
+            "Salle annexe de la mairie, SOULTZ-SOUS-FORÊTS, BAS-RHIN",
+            "TOUR DU BAS-RHIN NOUVELLE ÉNERGIE : SOULTZ-SOUS-FORÊTS",
+            "Salle Tarbouriech - Théâtre de la Mer, SÈTE, HÉRAULT",
             "AFTERWORK NOUVELLE ÉNERGIE HAUT-RHIN : RIBEAUVILLÉ",
             "RÉUNION ADHÉRENTS NOUVELLE ÉNERGIE MORBIHAN : BAUD",
             "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE SAVOIE : LANDRY",
+            "Le Ponant - Salle Hermine, PACÉ, ILLE-ET-VILAINE",
+            "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE HÉRAULT : SÈTE",
             "AFTERWORK NOUVELLE ÉNERGIE ESSONNE : BRUNOY",
             "AFTERWORK NOUVELLE ÉNERGIE ITALIE : MILAN",
-            "Mairie - Salle du Scaouët, BAUD, MORBIHAN",
-            "AFTERWORK NOUVELLE ÉNERGIE ITALIE : ROME"
+            "Mairie - Salle du Scaouët, BAUD, MORBIHAN"
           ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/actualites/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "Actualités, communiqués, interviews, tribunes et vidéos, rangés par mois de publication."
+          ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "33 bacheliers cannois primés pour leur mérite et leur excellence scolaire 29 août 2025",
+            "Crypto : la prospérité, la propriété et la liberté au siècle de l’IA 24 juillet 2025",
+            "«Lettre aux idéologues qui ont sacrifié l école française» 14 septembre 2026",
+            "Une année en musique et en savoir pour les écoliers cannois 28 août 2025"
+          ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "David Lisnard alerte sur l’explosion des normes, la crise sociale et le narcotrafic : « La démocratie ne doit pas être l’impuissance » 18 novembre 2025",
+            "Sécurité : Cannes teste l’IA pour accélérer les enquêtes, dans un cadre strictement légal 23 décembre 2025",
+            "« Renforcer les forces morales » : l’armée de Terre et l’AMF nouent un partenariat inédit 24 octobre 2025",
+            "Samuel Paty et Dominique Bernard : se souvenir et mener le combat 14 octobre 2025"
+          ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
@@ -330,38 +421,362 @@
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "Nouvelle Énergie publie son Livret Santé : « Libérer les soignants pour libérer l’accès aux soins pour tous » 6 mai 2026",
+            "Santé : David Lisnard dévoile son «plan d’action rapide» inspiré des ordonnances de 1958 7 mai 2026",
+            "Défendre la médecine libérale pour l’avenir de notre santé 12 janvier 2026",
+            "Ne faisons pas de la laïcité un renoncement 9 décembre 2025"
+          ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 2,
           "added": [
-            "Pour ne plus dépendre trop largement de la métropolisation économique, la lutte contre l’enclavement de certaines zones géographiques à l’écart du développement doit passer par un plan d’investissement dans les infrastructures routières et ferroviaires ainsi que le déploiement du réseau FTTH ou/et l’internet par satellite."
+            "Pour ne plus dépendre trop largement de la métropolisation économique, la lutte contre l’enclavement de certaines zones géographiques à l’écart du développement doit passer par un plan d’investissement dans les infrastructures routières et ferroviaires ainsi que le déploiement du réseau FTTH ou/et l’internet par satellite.",
+            "Impôts en baisse, dette en recul, une gestion publique devenue un modèle 23 décembre 2025",
+            "Cannes, la preuve qu’une gestion publique efficace est possible 29 décembre 2025",
+            "Budget 2026 : la cohérence impose la censure 22 janvier 2026",
+            "Budget : la jeunesse sacrifiée 29 janvier 2026"
           ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "Impôts en baisse, dette en recul, une gestion publique devenue un modèle 23 décembre 2025",
+            "Cannes, la preuve qu’une gestion publique efficace est possible 29 décembre 2025",
+            "Budget 2026 : la cohérence impose la censure 22 janvier 2026",
+            "Budget : la jeunesse sacrifiée 29 janvier 2026"
+          ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "\"Le prochain président sera punk !\" : David Lisnard appelle la droite à s accorder sur 10 mesures 24 juillet 2025",
+            "Le naufrage éducatif est un désastre national. Tout changer est une urgence 11 juillet 2025",
+            "Crypto : la prospérité, la propriété et la liberté au siècle de l’IA 24 juillet 2025",
+            "David Lisnard sans filtre sur ThinkerView : “Où va la France ?” 11 juin 2025"
+          ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
-          "changed_at": "2026-12-01",
+          "changed_at": "2026-12-04",
           "removed_blocks": 1,
-          "added": []
+          "added": [
+            "Le skatepark de la Roseraie : un symbole de persévérance face à la folie administrative 14 octobre 2025",
+            "David Lisnard dévoile son plan pour en finir avec la bureaucratie 9 avril 2026",
+            "«Le territoire doit redevenir un espace de liberté» 21 mai 2026",
+            "Les holdings dans la tempête 21 octobre 2025"
+          ]
         }
       ],
       "new_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/11/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/10/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/09/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/08/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/07/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/06/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/04/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/03/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/02/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2026/01/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/12/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/11/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/10/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/09/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/08/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/07/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/06/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/04/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/03/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/02/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2025/01/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/12/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/11/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/10/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/09/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/08/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/07/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/06/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/04/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/03/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/02/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2024/01/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/12/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/11/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/10/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/09/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/08/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/07/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/06/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/04/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/03/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/02/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2023/01/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/12/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/11/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/10/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/09/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/08/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/07/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/06/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/04/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/03/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/02/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2022/01/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2021/08/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2021/07/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2021/06/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2021/05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/2021/01/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/de-lyon-a-biarritz-vivons-ensemble-le-grand-meeting-de-david-lisnard-2026-12-13/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/petit-dejeuner-nouvelle-energie-paris-10e-et-11e-arrondissements-2026-12-05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/la-france-a-t-elle-besoin-dune-reforme-liberale-en-2027-grasse-2026-12-11/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/rencontre-presidentielles-2027-nouvelle-energie-midwest-chicago/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/rencontre-presidentielles-2027-nouvelle-energie-floride-sarasota/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/rencontre-presidentielles-2027-nouvelle-energie-floride-boca-raton/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/conference-et-afterwork-des-jeunes-energies-angers-2026-12-05/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-jeunes-energies-pyrenees-orientales-perpignan/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-philippines-manille/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/after-work-jeunes-energies-67-strasbourg-2026-12-10/",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/retransmission-du-meeting-de-lyon-nimes-2026-12-13/",
+          "first_seen": "2026-12-04"
+        },
         {
           "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-secteur-vichy-cusset-2026-12-21/",
           "first_seen": "2026-12-03"
@@ -396,10 +811,6 @@
         },
         {
           "url": "https://www.unenouvelleenergie.fr/event/afterwork-villeneuve-les-avignon-2026-12-08/",
-          "first_seen": "2026-12-03"
-        },
-        {
-          "url": "https://www.unenouvelleenergie.fr/event/afterwork-jeunes-energies-isere-voiron-2026-12-03/",
           "first_seen": "2026-12-03"
         },
         {
@@ -465,10 +876,6 @@
         {
           "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-a-scionzier-2026-12-15/",
           "first_seen": "2026-12-01"
-        },
-        {
-          "url": "https://www.unenouvelleenergie.fr/event/afterwork-saint-cloud-2026-12-02/",
-          "first_seen": "2026-12-01"
         }
       ]
     },
@@ -476,12 +883,14 @@
       "changed_pages": [
         {
           "url": "https://lafranceinsoumise.fr/actualites/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 3,
           "added": [
             "Journée mondiale de lutte contre le VIH/SIDA : face aux coupes budgétaires et à la désinformation, nous avons les moyens d’en finir avec l’épidémie",
             "Communiqué - Un projet d’accord historique entre la France insoumise et les Écologistes",
-            "Livreurs et chauffeurs VTC face à la violence raciste et à l’exploitation ubérisée"
+            "Livreurs et chauffeurs VTC face à la violence raciste et à l’exploitation ubérisée",
+            "Nouveau nucléaire : des alternatives existent au délire présidentiel !",
+            "Loi Jeanbrun : l’ANRU 3 ne servira pas de cheval de Troie !"
           ]
         }
       ],
@@ -491,37 +900,58 @@
       "changed_pages": [
         {
           "url": "https://www.edouardphilippe.fr/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 3,
           "added": [
             "Jeudi 26 novembre, 5 500 personnes ont participé à la 3e édition de La plus grande réunion d’appartement de France, consacrée à la santé.",
+            "Après La Ciotat, Chartres, Toulouse, Rillieux-la-Pape, Romans-sur-Isère, Saint-Lô, Massy et Ajaccio, les prochaines dates :",
             "Après La Ciotat, Chartres, Toulouse, Rillieux-la-Pape, Romans-sur-Isère, Saint-Lô et Massy, les prochaines dates :",
             "12 décembre Château-Gontier Je m’inscris →"
           ]
         },
         {
           "url": "https://www.edouardphilippe.fr/actualites",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 6,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 8,
           "added": [
             "Saint-Lô (La Manche) · 27 nov. 2026 Soirée des maires et élus locaux · 25 nov. 2026 Échange avec les élus ultramarins · 24 nov. 2026 Salon des maires · 24 nov. 2026 Rillieux-la-Pape (Rhône) et Romans-sur-Isère (Drôme) · 20 nov. 2026 Duoday · 19 nov. 2026 IEM Le Petit Tremblay · 18 nov. 2026 Présentation du programme · 18 nov. 2026 Toulouse (Haute-Garonne) · 14 nov. 2026 Chartres · 9 nov. 2026 Tour",
             "26 novembre 2026 Parlons santé, chez vous, avec Édouard Philippe 18 novembre 2026 · Conférence de presse Édouard Philippe présente son programme et dévoile les Voix de la campagne 17 novembre 2026 · Conférence de presse Édouard Philippe présente le premier volume de son programme présidentiel 7 novembre 2026 · BFMTV BFMTV – Édouard Philippe veut répondre à l’angoisse du déclassement 6 novembre 202",
             "27 octobre 2026 · Le Point, Grand entretien LE POINT – Édouard Philippe porte un discours fort sur l’autorité de l’État et l’avenir de la jeunesse 21 octobre 2026 · France 2, Les 4 Vérités FRANCE 2 – Édouard Philippe veut donner plus de pouvoirs aux policiers municipaux 18 octobre 2026 · BFMTV et Le Figaro BFMTV – Édouard Philippe veut faire payer les dégâts aux casseurs 15 octobre 2026 · Réunion ",
+            "Saclay et Massy (Essonne) · 30 nov. 2026 Saint-Lô (La Manche) · 27 nov. 2026 Soirée des maires et élus locaux · 25 nov. 2026 Échange avec les élus ultramarins · 24 nov. 2026 Salon des maires · 24 nov. 2026 Rillieux-la-Pape (Rhône) et Romans-sur-Isère (Drôme) · 20 nov. 2026 Duoday · 19 nov. 2026 IEM Le Petit Tremblay · 18 nov. 2026 Présentation du programme · 18 nov. 2026 Toulouse (Haute-Garonne) ·",
+            "26 nov. Au Sommet de l’économie de Challenges, Édouard Philippe refuse que la France soit prise en étau entre les États-Unis et la Chine Édouard Philippe est intervenu le 3 décembre au Sommet de l’économie organisé par Challenges. Il y a défendu une France alliée des États-Unis mais libre, qui refuse d’être prise en étau entre la superpuissance américaine et la superpuissance chinoise.",
             "25 nov. Édouard Philippe s’engage à éradiquer le cancer du col de l’utérus Édouard Philippe a pris un engagement le 25 novembre à Paris, devant la Convention nationale des Centres de lutte contre le cancer : éradiquer le cancer du col de l’utérus en rendant obligatoire la vaccination contre les papillomavirus.",
             "20 nov. À Rillieux-la-Pape et à Romans-sur-Isère, Édouard Philippe défend le travail et poursuit le Grand tour Édouard Philippe était à Rillieux-la-Pape le 19 novembre, devant 500 personnes, pour une nouvelle étape du Grand tour, puis à Romans-sur-Isère le 20 novembre, auprès des salariés d’Alina Production.",
             "2 nov. À Barcelone, Édouard Philippe défend une Europe plus forte pour protéger les Français Au forum World in Progress de Barcelone, Édouard Philippe a débattu de l’avenir de l’Europe avec Matteo Renzi : pour lui, affaiblir l’Europe, c’est affaiblir la France.",
             "26 novembre 2026 Parlons santé, chez vous, avec Édouard Philippe Jeudi 26 novembre, 5 500 personnes ont participé à la 3e édition de La plus grande réunion d’appartement de France, consacrée à la santé.",
+            "26 novembre 2026 Au Sommet de l’économie de Challenges, Édouard Philippe refuse que la France soit prise en étau entre les États-Unis et la Chine",
             "20 novembre 2026 À Rillieux-la-Pape et à Romans-sur-Isère, Édouard Philippe défend le travail et poursuit le Grand tour",
             "25 novembre 2026 Édouard Philippe s’engage à éradiquer le cancer du col de l’utérus",
             "19 photos World in Progress à Barcelone (Espagne) 2 nov. 2026",
+            "21 photos Saclay et Massy (Essonne) 30 nov. 2026",
             "14 photos Saint-Lô (La Manche) 27 nov. 2026"
           ]
         }
       ],
       "new_pages": [
         {
+          "url": "https://www.edouardphilippe.fr/actualites/au-sommet-de-leconomie-de-challenges-edouard-philippe-refuse-que-la-france-soit-prise-en-etau-entre-les-etats-unis-et-la-chine",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/la-grande-soiree-des-maires-et-des-elus-locaux-plus-de-1-000-maires-et-elus-reunis-autour-dedouard-philippe",
+          "first_seen": "2026-12-04"
+        },
+        {
           "url": "https://www.edouardphilippe.fr/actualites/edouard-philippe-sengage-a-eradiquer-le-cancer-du-col-de-luterus",
           "first_seen": "2026-12-03"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/salon-des-maires-edouard-philippe-entoure-delus-de-terrain-qui-font-sa-campagne",
+          "first_seen": "2026-12-04"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/outre-mer-edouard-philippe-reunit-plus-de-80-elus-locaux-ultramarins-en-marge-du-congres-des-maires",
+          "first_seen": "2026-12-04"
         },
         {
           "url": "https://www.edouardphilippe.fr/actualites/a-romans-sur-isere-et-rillieux-la-pape-edouard-philippe-defend-le-travail-et-poursuit-grand-tour",
@@ -537,17 +967,21 @@
       "changed_pages": [
         {
           "url": "https://www.fabienroussel2027.fr/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 7,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 10,
           "added": [
             "« Je ne vous demande pas de renoncer à votre colère. » Dans une lettre ouverte, Fabien Roussel s’adresse à celles et ceux qui voient leurs usines fermer, leurs factures augmenter et qui se sentent abandonnés, y compris par la gauche. Le candidat à l’élection présidentielle les invite à regarder les actes du Rassemblement national. Il rappelle que ses députés ont voté contre le rétablissement de l’",
             "Fabien Roussel était l'invité du Grand Oral BFMTV Le Figaro ce dimanche 26 novembre. Il a présenté nos propositions pour faire baisser la facture à la pompe et au supermarché, pour que chacune et chacun puisse vivre de son travail ou de sa retraite. « L'inflation alimentaire n'est pas inévitable. L'État doit intervenir pour réguler les marges, notamment de la grande distribution », a-t-il déclaré,",
             "Dans un entretien aux journaux du groupe EBRA, le chanteur Renaud annonce qu'il votera pour Fabien Roussel en avril prochain. Il voit en lui le candidat le plus proche de ses valeurs « d'empathie et de solidarité envers les plus faibles et les peuples martyrisés ». « Son soutien me touche et m'oblige », a réagi Fabien Roussel. Il a salué un artiste engagé de longue date contre la guerre, le racism",
             "Fabien Roussel s'est rendu au 108 ème Congrès des maires de France, porte de Versailles. Il y est venu « porter la voix des communes » face à celles et ceux qui veulent faire des économies sur leur dos ou les supprimer. Les communes ont déjà perdu 80 milliards de dotation ces dix dernières années. Fabien Roussel appelle à un « choc d'investissement et de soutien » en leur faveur pour relancer l'éc",
+            "Devant 400 professionnels et élus du tourisme réunis à Paris, Fabien Roussel a présenté ses propositions pour un secteur qui emploie 2 millions de salariés. Sa priorité : permettre à celles et ceux qui en sont privés aujourd'hui de partir en vacances, grâce à de meilleurs salaires. « Le droit aux vacances, afin que chacun puisse reconstituer sa force de travail. »",
             "Fabien Roussel tend la main au monde du travail autour de priorités concrètes. Il défend un emploi pour chacun avec un salaire qui permette de vivre, une industrie capable de produire en France et une juste contribution des grandes fortunes. C’est le sens de sa candidature et de son appel à transformer la colère en vote d’espoir.",
+            "Il propose un ministère du Tourisme de plein exercice, un budget d'Atout France renforcé, plus de moyens pour les offices de tourisme et une baisse des factures d'énergie pour les petites entreprises du secteur.",
+            "search-toggle#leave keydown.esc->search-toggle#close\"> Rechercher sur le site Recherche Rejoindre Donner mobile-menu#toggled keydown.esc->mobile-menu#close\"> Menu",
             "lundi 14 décembre Evènement Paris (Île-de-France) Empreinte 2050 : comment sortir des énergies fossiles et s’adapter ? Infos",
             "Lors du Grand Oral BFMTV Le Figaro, Fabien Roussel a défendu ses propositions contre la vie chère",
             "mardi 08 décembre Débat Paris (Île-de-France) Fabien Roussel au Grand Débat de l’immobilier Infos",
+            "Au Grand Oral du tourisme, Fabien Roussel a défendu le droit aux vacances pour tous",
             "« Je vais voter pour Fabien Roussel » : le chanteur Renaud soutient notre candidat",
             "lundi 07 décembre Semaine nationale d’action de porte-à-porte Infos",
             "Au Congrès des maires, Fabien Roussel a porté la voix des communes",
@@ -567,6 +1001,10 @@
         {
           "url": "https://www.fabienroussel2027.fr/events?c=2KKoEgieQ0Z7cKVbcCmCi0",
           "first_seen": "2026-12-03"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/2n3MEqAt3svqMmXTH9V5p3/au-grand-oral-du-tourisme-fabien-roussel-a-defendu-le-droit-aux-vacances-pour-tous",
+          "first_seen": "2026-12-04"
         },
         {
           "url": "https://www.fabienroussel2027.fr/posts/2M7zDpY8K29PtTcT7NA85u/fabien-roussel-ecrit-a-celles-et-ceux-qui-s-appretent-a-voter-rn",
@@ -591,6 +1029,10 @@
         {
           "url": "https://www.fabienroussel2027.fr/events/74mqTpopQ4ODTkBwXP94kU/fabien-roussel-au-grand-debat-de-l-immobilier",
           "first_seen": "2026-12-03"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/events/50sSdF1Xu4feey0A1uazRs/fabien-roussel-invite-du-20h-de-france-2",
+          "first_seen": "2026-12-04"
         },
         {
           "url": "https://www.fabienroussel2027.fr/events/2rM5L2aiTTcHdAzQU7GZcE/meeting-de-bastien-bonnargent-porte-parole-de-fabien-roussel",
@@ -718,9 +1160,10 @@
       "changed_pages": [
         {
           "url": "https://marinetondelier.fr",
-          "changed_at": "2026-12-01",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 2,
           "added": [
+            "Le 3 décembre, les député·es écologistes ont la main à l’Assemblée nationale. Une occasion rare, au service de propositions importantes.",
             "Nos discussions avec LFI ont abouti à un projet d’accord qui sera soumis au vote des adhérents Ècologistes mi-décembre.",
             "Épisode 57 - En route vers la coalition !"
           ]
@@ -755,66 +1198,78 @@
         },
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 2,
           "added": []
         },
         {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 13,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 21,
           "added": [
             "Hier avec vous à Bordeaux, je vous donnais la parole. Vous m’avez demandé comment nous pourrions lutter contre le narcotrafic et contre l’insécurité grandissante. Ma réponse tient en 5 mesures. 1️⃣ Je rétablirai les peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants. 2️⃣ Je supprimerai le juge d’application des peines : la peine exécutée sera enfin la…",
             "En 2020, à Marseille, une femme de 19 ans a été tuée par une rafale de kalachnikov dans une guerre entre trafiquants de drogue. Ses assassins ont pris 20 ans : avec les remises de peine, ils sortiront dans 10 ans, et elle n’atteindra jamais ses 20 ans. Le trafic de drogue n’est pas seulement de la délinquance, c’est une conquête de territoire. L’État en est chassé, et ces zones de non-droit sont…",
             "Madame la députée Panot, Vous invitez vos militants LFI à convaincre leurs grands-parents de voter LFI sous peine de ne « plus jamais venir les voir ». Est-ce la nouvelle méthode des sans-cœur de LFI ? Priver un grand-père de ses petits-enfants jusqu’à ce qu’il vote comme eux ? Selon les Petits Frères des Pauvres, 530 000 personnes âgées vivent presque sans aucun contact avec leur famille, leurs…",
+            "Aujourd’hui, une plainte est déposée par Transparence citoyenne contre Bruno Le Maire devant la Cour de justice de la République pour « faux et usage de faux en écriture publique ». Selon la plainte, ses services l’avaient prévenu, dès le 7 décembre 2023, d’un déficit à 5,2 %. Une semaine plus tard, il laissait au Parlement une prévision de 4,9 %. Le 1er octobre, je le lui disais en face : on ne…",
             "La victoire de la droite en Espagne nous donne une double leçon. 1️⃣ C’est la volonté de lutter contre l’immigration qui a décidé de l’élection. Vox, qui a fait campagne sur la remigration, est le parti qui a le plus progressé. 2️⃣ Pour gagner, la droite a dû s’unir. En France, je suis le seul à proposer l’immigration négative et le seul à vouloir cette union. Et ces conditions sont les seules…",
             "Plus de 80 % du numérique utilisé en Europe vient de pays tiers. Cette dépendance vous inquiète naturellement. Vous m’en avez parlé à Bordeaux. Mais ce n’est pas une fatalité, c’est le résultat de nos choix. Pour la briser, j’ai un plan en 4 mesures. 1️⃣ Je réserverai 50 % de la commande publique numérique aux entreprises françaises : nos entreprises n’ont pas besoin de subventions, elles ont…",
             "Je supprimerai totalement les droits de succession en ligne directe, des parents aux enfants. Un domaine viticole, une tonnellerie ou une pépinière se bâtissent sur plusieurs générations. Pourtant, les droits de succession font payer aux familles le simple fait de transmettre et empêchent les jeunes générations de réaliser leur rêve. C’est l’impôt le plus injuste qui soit.",
             "De Marine Le Pen à Bruno Retailleau, en passant par David Lisnard, tous parlent de « contrôler les flux migratoires ». C’était le débat des années 80. Aujourd’hui, il ne faut plus accueillir moins, il faut renvoyer. En 5 ans, je renverrai 2 millions de personnes, autant qu’Emmanuel Macron en a laissé entrer en 5 ans. Je vous explique comment. ⬆️",
             "Il est d’ailleurs amusant de recevoir ce prix littéraire ici au Sénat, le soir même où, à quelques couloirs de nous, le président Larcher reçoit les prétendants à la primaire de la droite. Rassurez-vous, je ne ferai pas de politique ce soir, d’autant plus que pendant qu’eux cherchent un candidat, vous, vous avez déjà trouvé la gagnante. ⤵️",
+            "Depuis 1971, le peuple est devenu un souverain captif. Le Conseil constitutionnel est son geôlier. Ce n’est pas aux juges d’être le souverain. Je veux rétablir la souveraineté du peuple. Quand le Conseil constitutionnel censurera une loi essentielle, je la soumettrai au référendum ou au Parlement, qui pourra l’adopter aux deux tiers.",
+            "La moitié des enfants qui entrent en sixième ne savent pas lire et écrire correctement. Nous avions la meilleure école du monde, et nous l’avons liquidée en deux générations. Je rétablirai les méthodes traditionnelles : le par cœur, la méthode syllabique, la récitation, la dictée. Avec elles, tout le monde savait lire et écrire.",
             "J’ai reçu au Sénat le prix Edgar Faure pour Le Casse du siècle. Merci au jury ! Dans mon discours, je vous parle de Nicolas, le héros de mon livre, qui payait jusqu’ici sans rien dire. Je n’ai pas voulu me contenter de pleurer sur son sort, j’ai voulu lui donner un plan de sortie. ⤵️",
             "La gauche veut interdire les banquets. Elle ne connaît pas l’histoire. La dernière fois qu’on a interdit des banquets en France, ça a fini en révolution ! Ils veulent empêcher les Français d’être Français. Nous ne leur laisserons pas ce plaisir.",
             "🍇 Aujourd’hui, je suis à Vinitech aux côtés des vignerons et des acteurs économiques de la viticulture. La vigne fait partie de l’âme française. Les vignerons portent le nom de la France dans le monde entier. Je suis fier d’être parmi eux.",
             "📚 Quel honneur de recevoir ce soir, au Sénat, le prix Edgar Faure pour Le Casse du siècle ! Merci au jury et à l’Association Edgar Faure. Merci surtout à vous, mes 400 000 lecteurs : ce prix est aussi le vôtre.",
+            "Comment une jeune femme peut voter Mélenchon ? Une jeunesse féministe, qui déteste les figures patriarcales d’autorité, s’est entichée du pire tyran possible, qui vire la moindre personne qui le contredit.",
             "Les LR et David Lisnard veulent « accueillir moins pour accueillir mieux ». Moi, je ne veux plus accueillir, je veux renvoyer. Je veux l’immigration négative.",
             "« Trop tard, monsieur le préfet ! » Jean Lassalle raconte notre première rencontre comme lui seul sait le faire. Vive le Béarn ! 🇫🇷",
             "David Lisnard veut « accueillir moins pour accueillir mieux ». Moi, je veux l’immigration négative.",
+            "Depuis 1971, le peuple est devenu un souverain captif. Le Conseil constitutionnel est son geôlier.",
             "Le trafic de drogue n’est pas seulement de la délinquance, c’est une conquête de territoire.",
             "Éric Zemmour avec vous à Bordeaux : Mes 3 priorités pour sauver la France.",
             "Le discours de Sarah Knafo lors de la remise du prix Edgar Faure au Sénat",
-            "La victoire de la droite en Espagne nous donne une double leçon."
+            "La victoire de la droite en Espagne nous donne une double leçon.",
+            "Comment une jeune femme peut voter Mélenchon ?"
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 13,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 21,
           "added": [
             "Hier avec vous à Bordeaux, je vous donnais la parole. Vous m’avez demandé comment nous pourrions lutter contre le narcotrafic et contre l’insécurité grandissante. Ma réponse tient en 5 mesures. 1️⃣ Je rétablirai les peines planchers dès la première condamnation pour violence, effraction ou trafic de stupéfiants. 2️⃣ Je supprimerai le juge d’application des peines : la peine exécutée sera enfin la…",
             "En 2020, à Marseille, une femme de 19 ans a été tuée par une rafale de kalachnikov dans une guerre entre trafiquants de drogue. Ses assassins ont pris 20 ans : avec les remises de peine, ils sortiront dans 10 ans, et elle n’atteindra jamais ses 20 ans. Le trafic de drogue n’est pas seulement de la délinquance, c’est une conquête de territoire. L’État en est chassé, et ces zones de non-droit sont…",
             "Madame la députée Panot, Vous invitez vos militants LFI à convaincre leurs grands-parents de voter LFI sous peine de ne « plus jamais venir les voir ». Est-ce la nouvelle méthode des sans-cœur de LFI ? Priver un grand-père de ses petits-enfants jusqu’à ce qu’il vote comme eux ? Selon les Petits Frères des Pauvres, 530 000 personnes âgées vivent presque sans aucun contact avec leur famille, leurs…",
+            "Aujourd’hui, une plainte est déposée par Transparence citoyenne contre Bruno Le Maire devant la Cour de justice de la République pour « faux et usage de faux en écriture publique ». Selon la plainte, ses services l’avaient prévenu, dès le 7 décembre 2023, d’un déficit à 5,2 %. Une semaine plus tard, il laissait au Parlement une prévision de 4,9 %. Le 1er octobre, je le lui disais en face : on ne…",
             "La victoire de la droite en Espagne nous donne une double leçon. 1️⃣ C’est la volonté de lutter contre l’immigration qui a décidé de l’élection. Vox, qui a fait campagne sur la remigration, est le parti qui a le plus progressé. 2️⃣ Pour gagner, la droite a dû s’unir. En France, je suis le seul à proposer l’immigration négative et le seul à vouloir cette union. Et ces conditions sont les seules…",
             "Plus de 80 % du numérique utilisé en Europe vient de pays tiers. Cette dépendance vous inquiète naturellement. Vous m’en avez parlé à Bordeaux. Mais ce n’est pas une fatalité, c’est le résultat de nos choix. Pour la briser, j’ai un plan en 4 mesures. 1️⃣ Je réserverai 50 % de la commande publique numérique aux entreprises françaises : nos entreprises n’ont pas besoin de subventions, elles ont…",
             "Je supprimerai totalement les droits de succession en ligne directe, des parents aux enfants. Un domaine viticole, une tonnellerie ou une pépinière se bâtissent sur plusieurs générations. Pourtant, les droits de succession font payer aux familles le simple fait de transmettre et empêchent les jeunes générations de réaliser leur rêve. C’est l’impôt le plus injuste qui soit.",
             "De Marine Le Pen à Bruno Retailleau, en passant par David Lisnard, tous parlent de « contrôler les flux migratoires ». C’était le débat des années 80. Aujourd’hui, il ne faut plus accueillir moins, il faut renvoyer. En 5 ans, je renverrai 2 millions de personnes, autant qu’Emmanuel Macron en a laissé entrer en 5 ans. Je vous explique comment. ⬆️",
             "Il est d’ailleurs amusant de recevoir ce prix littéraire ici au Sénat, le soir même où, à quelques couloirs de nous, le président Larcher reçoit les prétendants à la primaire de la droite. Rassurez-vous, je ne ferai pas de politique ce soir, d’autant plus que pendant qu’eux cherchent un candidat, vous, vous avez déjà trouvé la gagnante. ⤵️",
+            "Depuis 1971, le peuple est devenu un souverain captif. Le Conseil constitutionnel est son geôlier. Ce n’est pas aux juges d’être le souverain. Je veux rétablir la souveraineté du peuple. Quand le Conseil constitutionnel censurera une loi essentielle, je la soumettrai au référendum ou au Parlement, qui pourra l’adopter aux deux tiers.",
+            "La moitié des enfants qui entrent en sixième ne savent pas lire et écrire correctement. Nous avions la meilleure école du monde, et nous l’avons liquidée en deux générations. Je rétablirai les méthodes traditionnelles : le par cœur, la méthode syllabique, la récitation, la dictée. Avec elles, tout le monde savait lire et écrire.",
             "J’ai reçu au Sénat le prix Edgar Faure pour Le Casse du siècle. Merci au jury ! Dans mon discours, je vous parle de Nicolas, le héros de mon livre, qui payait jusqu’ici sans rien dire. Je n’ai pas voulu me contenter de pleurer sur son sort, j’ai voulu lui donner un plan de sortie. ⤵️",
             "La gauche veut interdire les banquets. Elle ne connaît pas l’histoire. La dernière fois qu’on a interdit des banquets en France, ça a fini en révolution ! Ils veulent empêcher les Français d’être Français. Nous ne leur laisserons pas ce plaisir.",
             "🍇 Aujourd’hui, je suis à Vinitech aux côtés des vignerons et des acteurs économiques de la viticulture. La vigne fait partie de l’âme française. Les vignerons portent le nom de la France dans le monde entier. Je suis fier d’être parmi eux.",
             "📚 Quel honneur de recevoir ce soir, au Sénat, le prix Edgar Faure pour Le Casse du siècle ! Merci au jury et à l’Association Edgar Faure. Merci surtout à vous, mes 400 000 lecteurs : ce prix est aussi le vôtre.",
+            "Comment une jeune femme peut voter Mélenchon ? Une jeunesse féministe, qui déteste les figures patriarcales d’autorité, s’est entichée du pire tyran possible, qui vire la moindre personne qui le contredit.",
             "Les LR et David Lisnard veulent « accueillir moins pour accueillir mieux ». Moi, je ne veux plus accueillir, je veux renvoyer. Je veux l’immigration négative.",
             "« Trop tard, monsieur le préfet ! » Jean Lassalle raconte notre première rencontre comme lui seul sait le faire. Vive le Béarn ! 🇫🇷",
             "David Lisnard veut « accueillir moins pour accueillir mieux ». Moi, je veux l’immigration négative.",
+            "Depuis 1971, le peuple est devenu un souverain captif. Le Conseil constitutionnel est son geôlier.",
             "Le trafic de drogue n’est pas seulement de la délinquance, c’est une conquête de territoire.",
             "Éric Zemmour avec vous à Bordeaux : Mes 3 priorités pour sauver la France.",
             "Le discours de Sarah Knafo lors de la remise du prix Edgar Faure au Sénat",
-            "La victoire de la droite en Espagne nous donne une double leçon."
+            "La victoire de la droite en Espagne nous donne une double leçon.",
+            "Comment une jeune femme peut voter Mélenchon ?"
           ]
         },
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/programme-pour-la-france.pdf",
-          "changed_at": "2026-12-03",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-04",
+          "removed_blocks": 2,
           "added": []
         }
       ],
