@@ -3263,10 +3263,10 @@
     "party_short": "LFH",
     "position": "centre_droit",
     "position_source_url": "https://fr.wikipedia.org/wiki/Centre_droit",
-    "status": "probable",
-    "status_note": "Pas de déclaration officielle au 15 octobre 2026. Il recueille des promesses de parrainage via La France humaniste, s'est dit en avril 2026 candidat « du rassemblement » et a indiqué fin août 2026 qu'il confirmerait sa candidature une fois la campagne commencée. Wikipédia le classe parmi les « candidats pressentis ».",
-    "status_source_url": "https://fr.euronews.com/my-europe/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc",
-    "declaration_date": null,
+    "status": "declare",
+    "status_note": "Candidature déclarée le 20 novembre 2026 lors d'une conférence de presse à Paris (Maison de l'Amérique latine) ; l'équipe revendique environ 300 promesses de parrainage sur les 500 requis.",
+    "status_source_url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+    "declaration_date": "2026-11-20",
     "photo": {
       "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/be/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg/500px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
       "commons_page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_2_cropped.jpg",
@@ -3470,7 +3470,7 @@
         "url": "https://lafrancehumaniste.fr/programme/economie.html"
       }
     ],
-    "last_verified": "2026-11-23",
+    "last_verified": "2026-12-07",
     "color": "#64748B"
   },
   {

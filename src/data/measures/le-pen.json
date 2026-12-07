@@ -1627,8 +1627,13 @@
     "source_date": "2026-08-31",
     "source_page": null,
     "precision": "precis",
-    "last_verified": "2026-10-15",
-    "added": "2026-10-15"
+    "last_verified": "2026-12-07",
+    "added": "2026-10-15",
+    "cost": {
+      "label": "≈ 1,8 Md€ (compensation des collectivités « à l'euro près »)",
+      "source_label": "Annonce du 27 novembre 2026, site de campagne de Marine Le Pen",
+      "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+    }
   },
   {
     "id": "le-pen-outre_mer-02",
@@ -1915,5 +1920,66 @@
     "precision": "precis",
     "last_verified": "2026-10-26",
     "added": "2026-10-26"
+  },
+  {
+    "id": "le-pen-outre_mer-07",
+    "theme": "outre_mer",
+    "title": "Bouclier tarifaire garantissant un prix de continuité territoriale",
+    "description": "Instaurer un bouclier tarifaire garantissant un prix de continuité territoriale entre les outre-mer et l'Hexagone, avec une transparence des tarifs.",
+    "source_type": "officiel",
+    "source_title": "La France au grand large : Une vision pour l'Outre-mer",
+    "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+    "source_date": "2026-11-27",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "le-pen-outre_mer-08",
+    "theme": "outre_mer",
+    "title": "Plan d'urgence pour l'eau, évalué chaque année devant le Parlement",
+    "description": "L'État piloterait un plan d'urgence pour l'eau outre-mer (réparation des réseaux, modernisation des usines, retenues et unités de dessalement), évalué chaque année devant le Parlement.",
+    "source_type": "officiel",
+    "source_title": "La France au grand large : Une vision pour l'Outre-mer",
+    "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+    "source_date": "2026-11-27",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "le-pen-international-07",
+    "theme": "international",
+    "title": "Base interarmées renforcée à Nouméa",
+    "description": "Création d'une base interarmées renforcée à Nouméa, pour que la France contribue à la liberté des mers.",
+    "source_type": "officiel",
+    "source_title": "La France au grand large : Une vision pour l'Outre-mer",
+    "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+    "source_date": "2026-11-27",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "le-pen-securite-07",
+    "theme": "securite",
+    "title": "Renforcer les moyens des SDIS de 400 M€ la première année, jusqu'à 1,2 Md€ en 2031",
+    "description": "Augmenter les moyens des services départementaux d'incendie et de secours de 400 M€ la première année, puis de 200 M€ supplémentaires chaque année jusqu'à 1,2 Md€ en 2031, avec réforme de la filière des sapeurs-pompiers professionnels.",
+    "source_type": "officiel",
+    "source_title": "Lettre ouverte de Marine Le Pen aux sapeurs-pompiers de France",
+    "source_url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b#page=2",
+    "source_date": "2026-12",
+    "source_page": "p. 2",
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07",
+    "cost": {
+      "label": "400 M€ la première année, puis +200 M€ par an jusqu'à 1,2 Md€ en 2031",
+      "source_label": "Lettre ouverte de Marine Le Pen aux sapeurs-pompiers",
+      "source_url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b#page=2"
+    }
   }
 ]

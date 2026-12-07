@@ -1244,5 +1244,47 @@
     "precision": "precis",
     "last_verified": "2026-10-16",
     "added": "2026-10-17"
+  },
+  {
+    "id": "roussel-economie-08",
+    "theme": "economie",
+    "title": "Un ministère du Tourisme de plein exercice et un budget d'Atout France renforcé",
+    "description": "Fabien Roussel propose un ministère du Tourisme de plein exercice, un budget renforcé pour Atout France, davantage de moyens pour les offices de tourisme et une baisse des factures d'énergie pour les petites entreprises du secteur.",
+    "source_type": "officiel",
+    "source_title": "Fabien Roussel – Au Grand Oral du tourisme (site de campagne)",
+    "source_url": "https://www.fabienroussel2027.fr/posts/2n3MEqAt3svqMmXTH9V5p3/au-grand-oral-du-tourisme-fabien-roussel-a-defendu-le-droit-aux-vacances-pour-tous",
+    "source_date": "2026-12-03",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "roussel-economie-09",
+    "theme": "economie",
+    "title": "Réguler les marges de la grande distribution face à l'inflation alimentaire",
+    "description": "Lors du Grand Oral BFMTV Le Figaro, Fabien Roussel a déclaré que l'État doit intervenir pour réguler les marges, notamment de la grande distribution, et a appelé à augmenter les salaires et les retraites.",
+    "source_type": "officiel",
+    "source_title": "Fabien Roussel – Grand Oral BFMTV Le Figaro (site de campagne)",
+    "source_url": "https://www.fabienroussel2027.fr/posts/5jeDlPg3nzwLdqR7cNCsV7/lors-du-grand-oral-bfmtv-le-figaro-fabien-roussel-a-defendu-ses-propositions-contre-la-vie-chere",
+    "source_date": "2026-12-01",
+    "source_page": null,
+    "precision": "orientation_generale",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "roussel-education-07",
+    "theme": "education",
+    "title": "Garantir un accompagnant (AESH) à chaque élève en situation de handicap",
+    "description": "Chaque élève dont la situation le justifie disposerait d'un AESH dès la rentrée, financé par le budget de l'Éducation nationale, avec un statut pour les AESH et un plan d'embauche dédié.",
+    "source_type": "officiel",
+    "source_title": "Fabien Roussel – Plan « Jeunesse 2027-2032 »",
+    "source_url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=7",
+    "source_date": null,
+    "source_page": "p. 7",
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
   }
 ]

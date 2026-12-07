@@ -1699,5 +1699,61 @@
     "precision": "precis",
     "last_verified": "2026-11-30",
     "added": "2026-11-30"
+  },
+  {
+    "id": "attal-sante-05",
+    "theme": "sante",
+    "title": "Vaccination obligatoire contre les papillomavirus entre 11 et 14 ans",
+    "description": "Rendre obligatoire, pour les filles comme pour les garçons, la vaccination contre les papillomavirus entre 11 et 14 ans, et consacrer 10 % des recettes des taxes sur le tabac et l'alcool à un fonds de prévention garanti cinq ans, sans nouvel impôt.",
+    "source_type": "officiel",
+    "source_title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne (site de campagne)",
+    "source_url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "attal-sante-06",
+    "theme": "sante",
+    "title": "Dépistage ciblé du cancer : relance des non-participants et scanner du poumon d'ici 2030",
+    "description": "Charger les équipes de soins de proximité de contacter les Français non dépistés, personnaliser les parcours de dépistage selon le niveau de risque plutôt que l'âge seul et généraliser le dépistage du cancer du poumon par scanner à faible dose d'ici 2030.",
+    "source_type": "officiel",
+    "source_title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne (site de campagne)",
+    "source_url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "attal-sante-07",
+    "theme": "sante",
+    "title": "Essais cliniques : premier patient inclus en 90 jours au lieu de 180, via un guichet unique",
+    "description": "Réduire de 180 à 90 jours le délai pour inclure un premier patient dans un essai clinique grâce à un guichet unique, mieux orienter les patients vers les essais et ouvrir l'accès des chercheurs aux données de santé sous 30 jours, avec hébergement en France et exclusion des usages commerciaux ou assurantiels.",
+    "source_type": "officiel",
+    "source_title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne (site de campagne)",
+    "source_url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "attal-economie-05",
+    "theme": "economie",
+    "title": "Loi de programmation économique, fiscale et énergétique sur dix ans",
+    "description": "Faire voter dès 2027 une loi fixant pour dix ans les règles fiscales, économiques et énergétiques, afin que ménages et entreprises disposent d'une visibilité de long terme.",
+    "source_type": "officiel",
+    "source_title": "Programme – Mes chantiers capitaux (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme",
+    "source_date": null,
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
   }
 ]

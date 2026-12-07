@@ -1,11 +1,11 @@
 # Rapport de vérification des liens
 
-Généré le 2026-12-04 à 05:18 UTC — 662 URL uniques testées.
+Généré le 2026-12-07 à 05:14 UTC — 674 URL uniques testées.
 
 | Résultat | Nombre |
 |---|---|
-| ✅ OK | 563 |
-| ↪️ Redirection vers une page valide | 28 |
+| ✅ OK | 576 |
+| ↪️ Redirection vers une page valide | 27 |
 | 🛡️ Bloqué par une protection anti-robot (non compté comme cassé) | 59 |
 | ❌ Cassé / timeout / erreur | 12 |
 | 🗄️ dont avec copie archivée (bascule automatique) | 10 |
@@ -29,7 +29,7 @@ Généré le 2026-12-04 à 05:18 UTC — 662 URL uniques testées.
 
 - https://agreste.agriculture.gouv.fr/agreste-web/disaron/Pri2213/detail/ — → https://agreste.agriculture.gouv.fr/agreste-web/common/error.xhtml — utilisé par : contexte agriculture · Exploitations agricoles, contexte agriculture · Surface moyenne d'une exploitation
 - https://drees.solidarites-sante.gouv.fr/jeux-de-donnees/jeux-de-donnees/237-200-medecins-sont-en-activite-en-france-au-1er-janvier-2025 — → https://drees.solidarites-sante.gouv.fr/jeux-de-donnees/250728-DATA-demographie-des-medecins — utilisé par : contexte sante · Médecins en activité
-- https://fr.euronews.com/my-europe/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc — → https://fr.euronews.com/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc — utilisé par : villepin · statut, villepin · source fiche
+- https://fr.euronews.com/my-europe/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc — → https://fr.euronews.com/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc — utilisé par : villepin · source fiche
 - https://marinetondelier.fr/s/25-09-plan-de-sortie-de-crise.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6aac7152a42e0d223e2a8b8c/1789686098492/25-09-plan-de-sortie-de-crise.pdf — utilisé par : tondelier · livret fiscalite
 - https://marinetondelier.fr/s/CARNET-DE-DOCTRINE-INTERNATIONAL.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a9675934d5f917877a2f992/1788245395719/CARNET+DE+DOCTRINE+INTERNATIONAL.pdf — utilisé par : tondelier · livret international
 - https://marinetondelier.fr/s/Carnet-numerique.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a8c39d6cab8e9398cded148/1787574742559/Carnet+numerique.pdf — utilisé par : tondelier · livret numerique
@@ -45,14 +45,13 @@ Généré le 2026-12-04 à 05:18 UTC — 662 URL uniques testées.
 - https://marinetondelier.fr/s/Livret-sante-reproductive.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6aa24d04c42f6c2763722619/1789021444206/Livret+sante+reproductive.pdf — utilisé par : tondelier · livret sante
 - https://marinetondelier.fr/s/Livret-solitude.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a3bf195a27b071de7a6a7aa/1782313365400/Livret+solitude.pdf — utilisé par : tondelier · livret famille
 - https://melenchon2027.fr/programme2025/livre/ — → https://melenchon2027.fr/programme/livre/ — utilisé par : melenchon · source fiche
+- https://www.defense-92.fr/politique/presidentielle-2027-bruno-retailleau-presente-a-nanterre-son-plan-durgence-contre-les-trafics-87292 — → https://www.defense-92.fr/wp-admin/install.php — utilisé par : mesure retailleau-securite-02
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret education, mesure philippe-logement-01, mesure philippe-education-01, mesure philippe-education-02, mesure philippe-education-03, mesure philippe-education-04, mesure philippe-famille-02, mesure philippe-famille-03, mesure philippe-fiscalite-04, mesure philippe-sante-04, mesure philippe-education-05, mesure philippe-education-06, mesure philippe-education-07, mesure philippe-education-08, mesure philippe-education-09, mesure philippe-famille-04, mesure philippe-famille-05
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret ecologie, mesure philippe-energie-01, mesure philippe-ecologie-01, chiffrage philippe-ecologie-01, mesure philippe-ecologie-02, mesure philippe-ecologie-03, mesure philippe-agriculture-03, mesure philippe-numerique-01, mesure philippe-numerique-02, mesure philippe-numerique-03, mesure philippe-economie-05, mesure philippe-energie-02, mesure philippe-ecologie-04, mesure philippe-ecologie-05, mesure philippe-ecologie-07, mesure philippe-ecologie-08
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret economie, mesure philippe-economie-01, mesure philippe-economie-02, mesure philippe-fiscalite-01, chiffrage philippe-fiscalite-01, mesure philippe-emploi-02, mesure philippe-emploi-03, mesure philippe-retraites-01, mesure philippe-retraites-02, mesure philippe-retraites-03, mesure philippe-agriculture-01, mesure philippe-agriculture-02, mesure philippe-sante-01, mesure philippe-institutions-02, mesure philippe-europe-01, mesure philippe-europe-02, mesure philippe-europe-03, mesure philippe-services_publics-01, mesure philippe-services_publics-02, mesure philippe-economie-03, mesure philippe-emploi-04, chiffrage philippe
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret securite, mesure philippe-securite-01, mesure philippe-securite-02, mesure philippe-securite-03, mesure philippe-securite-04, mesure philippe-immigration-02, mesure philippe-immigration-03, mesure philippe-immigration-04, mesure philippe-international-02, mesure philippe-international-03, mesure philippe-outre_mer-01, mesure philippe-outre_mer-02, mesure philippe-outre_mer-03, mesure philippe-securite-05, mesure philippe-securite-06, mesure philippe-securite-07, mesure philippe-securite-08, mesure philippe-immigration-05, mesure philippe-immigration-06, mesure philippe-immigration-07
 - https://www.ici.fr/infos/politique/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318 — → https://www.ici.fr/auvergne-rhone-alpes/drome-26/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318 — utilisé par : arthaud · statut, arthaud · source fiche
-- https://www.instagram.com/ericzemmour_/ — → https://www.instagram.com/accounts/login/?next=https%3A%2F%2Fwww.instagram.com%2Fericzemmour_%2F&is_from_rle — utilisé par : zemmour · Instagram
 - https://www.lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871 — → https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871 — utilisé par : zemmour · source fiche
-- https://www.linkedin.com/in/raphaelglucksmann/ — → https://www.linkedin.com/in/raphaelglucksmann — utilisé par : glucksmann · LinkedIn
 - https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027 — → https://www.publicsenat.fr/actualites/politique/https-www-publicsenat-fr-actualites-politique-je-serai-le-president-de-lordre-de-la-justice-et-de-la-fierte-francaise-bruno-retailleau-se-declare-candidat-a-la-presidentielle-de-2027 — utilisé par : retailleau · source fiche
 - https://x.com/dupontaignan/ — → https://x.com/dupontaignan — utilisé par : dupont-aignan · X
 
@@ -89,15 +88,14 @@ Généré le 2026-12-04 à 05:18 UTC — 662 URL uniques testées.
 - https://www.facebook.com/xavierbertrand02 — HTTP 400 — utilisé par : bertrand · Facebook
 - https://www.facebook.com/ZemmourEric/ — HTTP 400 — utilisé par : zemmour · Facebook
 - https://www.franceinfo.fr/elections/presidentielle/les-emmerdes-commencent-les-huit-defis-que-raphael-glucksmann-va-devoir-relever-apres-sa-victoire-a-la-primaire-de-la-gauche_8234041.html — HTTP 403 — utilisé par : glucksmann · source fiche
-- https://www.franceinfo.fr/elections/presidentielle/xavier-bertrand-figure-de-la-droite-et-president-de-la-region-hauts-de-france-annonce-sa-candidature-a-l-election-presidentielle_8164871.html — HTTP 403 — utilisé par : bertrand · statut, bertrand · source fiche
 - https://www.franceinfo.fr/politique/front-national/presidentielle-si-le-rassemblement-national-accede-au-pouvoir-la-cgt-n-aura-plus-de-subventions-assure-sebastien-chenu_8253898.html — HTTP 403 — utilisé par : le-pen · source fiche
 - https://www.francetvinfo.fr/politique/nicolas-dupont-aignan/le-souverainiste-nicolas-dupont-aignan-se-lance-pour-la-4e-fois-dans-la-course-a-l-elysee_7118136.html — HTTP 403 — utilisé par : dupont-aignan · source fiche
 - https://www.immigration.interieur.gouv.fr/actualites/communiques/publication-des-chiffres-provisoires-de-limmigration-pour-lannee-2025 — HTTP 403 — utilisé par : contexte immigration · Éloignements d'étrangers
 - https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html — HTTP 403 — utilisé par : contexte immigration · Premiers titres de séjour délivrés
 - https://www.immigration.interieur.gouv.fr/publications/chiffres-de-limmigration-en-france/demandes-dasile-pour-lannee-2025 — HTTP 403 — utilisé par : contexte immigration · Demandes d'asile à l'Ofpra
 - https://www.instagram.com/bruno_retailleau — HTTP 429 — utilisé par : retailleau · Instagram
-- https://www.instagram.com/dupontaignan/ — HTTP 429 — utilisé par : dupont-aignan · Instagram
 - https://www.instagram.com/edouardphilippelh/ — HTTP 429 — utilisé par : philippe · Instagram
+- https://www.instagram.com/ericzemmour_/ — HTTP 429 — utilisé par : zemmour · Instagram
 - https://www.instagram.com/gabrielattal/ — HTTP 429 — utilisé par : attal · Instagram
 - https://www.instagram.com/jlmelenchon/ — HTTP 429 — utilisé par : melenchon · Instagram
 - https://www.instagram.com/lafrancehumaniste/ — HTTP 429 — utilisé par : villepin · Instagram
@@ -114,6 +112,7 @@ Généré le 2026-12-04 à 05:18 UTC — 662 URL uniques testées.
 - https://www.lejdd.fr/politique/nunez-va-se-coucher-zemmour-exhorte-le-gouvernement-a-traiter-lalgerie-comme-un-pays-ennemi-163623 — HTTP 403 — utilisé par : mesure zemmour-international-01
 - https://www.lemonde.fr/politique/article/2026/04/10/presidentielle-dominique-de-villepin-se-veut-le-candidat-du-rassemblement-en-2027_6679080_823448.html — HTTP 403 — utilisé par : villepin · source fiche
 - https://www.linkedin.com/in/dupontaignan/ — HTTP 999 — utilisé par : dupont-aignan · LinkedIn
+- https://www.linkedin.com/in/raphaelglucksmann/ — HTTP 999 — utilisé par : glucksmann · LinkedIn
 - https://www.pcf.fr/actualites — HTTP 403 — utilisé par : roussel · actualités
 - https://www.pcf.fr/cahiers_thematiques — HTTP 403 — utilisé par : roussel · source fiche
 - https://www.tf1info.fr/politique/candidate-a-la-election-presidentielle-2027-marine-le-pen-rn-devoile-son-affiche-de-campagne-pour-la-france-la-renaissance-2451969.html — HTTP 403 — utilisé par : le-pen · slogan

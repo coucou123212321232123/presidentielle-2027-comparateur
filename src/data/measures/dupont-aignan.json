@@ -318,14 +318,14 @@
     "id": "dupont-aignan-energie-02",
     "theme": "energie",
     "title": "Sortie du marché européen de l'électricité et prix divisé par deux",
-    "description": "Sortir du marché européen de l'électricité, rétablir le monopole d'EDF et un tarif réglementé de 10 centimes par kWh, avec l'objectif de diviser le prix par deux.",
+    "description": "Diviser par deux le prix de l'électricité dès la première année en sortant du marché européen de fixation du prix de l'électricité, en rétablissant le monopole de production et de distribution d'EDF et en fixant un tarif réglementé national de 11 centimes d'euro/kWh (110 € le MWh), garanti contractuellement.",
     "source_type": "officiel",
     "source_title": "Projet de Debout la France – Économie",
     "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
     "source_date": "2026-10-10",
     "source_page": null,
     "precision": "chiffre",
-    "last_verified": "2026-10-15",
+    "last_verified": "2026-12-07",
     "added": "2026-10-15"
   },
   {
@@ -1780,5 +1780,47 @@
     "precision": "precis",
     "last_verified": "2026-11-23",
     "added": "2026-11-23"
+  },
+  {
+    "id": "dupont-aignan-immigration-07",
+    "theme": "immigration",
+    "title": "Quotas d'étudiants étrangers par filière et par pays, avec retour obligatoire",
+    "description": "Créer des quotas d'étudiants étrangers par filière et par pays, en exigeant leur retour dans leur pays à la fin des études sauf exception justifiée par la France.",
+    "source_type": "officiel",
+    "source_title": "Le Projet de Debout la France – Immigration et assimilation",
+    "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "dupont-aignan-securite-07",
+    "theme": "securite",
+    "title": "10 ans de prison et 100 000 € d'amende pour les prédicateurs « subversifs et séditieux »",
+    "description": "Instaurer une peine de 10 ans de prison et 100 000 € d'amende pour les prédicateurs subversifs et séditieux, selon la proposition de loi déposée par Nicolas Dupont-Aignan le 9 février 2021.",
+    "source_type": "officiel",
+    "source_title": "Le Projet de Debout la France – Immigration et assimilation",
+    "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+    "source_date": null,
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "dupont-aignan-securite-08",
+    "theme": "securite",
+    "title": "Élargir les peines plancher aux agressions de policiers, pompiers, enseignants et soignants",
+    "description": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants, et limiter le sursis sans incarcération à deux condamnations.",
+    "source_type": "officiel",
+    "source_title": "Le Projet de Debout la France – Justice",
+    "source_url": "https://www.debout-la-france.fr/projet/justice/",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
   }
 ]

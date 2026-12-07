@@ -1,0 +1,908 @@
+{
+  "date": "2026-12-07",
+  "routine": "candidats",
+  "status": "publie",
+  "signalements": "Aucune issue ouverte avec le label signalement.",
+  "journal": {
+    "attal": "Pages du site (accueil, actualités, programme) examinées ; ouverture de la page cancer (24 nov.) et de la page programme. Retenu : 3 mesures de santé (cancer) et la loi de programmation décennale ; les autres passages (redoublement, remplacement des professeurs, comparution mineurs, échelon de collectivité, maltraitance animale, véhicule, achats de défense) sont déjà couverts. Recherche web : candidature déclarée le 22 mai 2026, rien de nouveau depuis le 4 décembre.",
+    "philippe": "Pages d'actualité des 24-25 nov. et 3 déc. ouvertes (Salon des maires, outre-mer, Romans-sur-Isère, Challenges, soirée des maires). Retenu : attribution des logements sociaux aux maires avec TVA du neuf reversée, et octroi de mer ; heures supplémentaires, HPV et état d'urgence narcotrafic déjà couverts ; la page Challenges ne contient pas de mesure précise. Candidature déjà déclarée, aucun changement de statut.",
+    "retailleau": "Aucun passage nouveau dans la veille. Recherche web : candidature déclarée (LR), relance d'une primaire en novembre 2026 ; aucun nouveau programme ni livret identifié depuis le 4 décembre. Aucun changement.",
+    "bertrand": "Aucun passage dans la veille. Recherche web (deux requêtes) : dernière position identifiée = « Je le serai » du 27 août 2026 et déclaration officielle annoncée pour la fin d'année ; aucune déclaration officielle ni deux médias concordants trouvés. Statut probable maintenu, aucun changement.",
+    "villepin": "Déclaration de candidature du 20 novembre 2026 confirmée par trois médias dont les pages ont été ouvertes (LCP, Public Sénat, La Libre) : proposition de passage au statut declare. Les éléments programmatiques cités (déficit à 3 % en 2031, niches, ISF) sont déjà couverts par les mesures existantes.",
+    "lisnard": "Pages d'archives mensuelles, agenda (event/) et rubriques du programme ignorés. Trois articles du 4 décembre 2026 lus (France Industrie, Grand Oral du tourisme, Salon-de-Provence/CNews sans proposition nouvelle) : six propositions retenues (industrie, énergie, Europe, tourisme). La recherche web n'a retourné que des agrégateurs, sans élément daté de décembre.",
+    "le-pen": "Trois nouvelles pages lues : volet outre-mer du 27 novembre 2026 (corroboré par Outre-mer La 1ère) et lettre ouverte aux sapeurs-pompiers. Six propositions : deux mises à jour de coût, trois ajouts outre-mer/défense, un ajout sécurité civile. Divergence relevée : loi-programme sur dix ans (site de campagne) contre 12 ans (La 1ère, fiche existante).",
+    "zemmour": "Les extraits de l'accueil de parti-reconquete.fr sont tronqués et la page actuelle ne contient plus le texte (narcotrafic en 5 mesures, numérique en 4 mesures, droit de regard du Conseil constitutionnel, 2 millions de renvois) : non retenus faute de source ouverte complète ; les peines planchers et la suppression du JAP sont déjà couvertes. Page ericzemmour.fr/priorites lue : quatre mesures non couvertes retenues.",
+    "dupont-aignan": "Pages debout-la-france.fr/projet lues (immigration, justice, logement, produire-en-france, famille, défense) et actualités de décembre (interviews UE/primaire, sans mesure nouvelle). Six propositions retenues dont une mise à jour (tarif réglementé 11 c€/kWh au lieu de 10). Le dispensaire d'urgence de la page d'accueil est déjà couvert par immigration-03.",
+    "arthaud": "Pages nathalie-arthaud.info et lutte-ouvriere.org : contenus éditoriaux et actualité sociale, brochure d'été inchangée, aucune proposition nouvelle. Recherche web sans élément nouveau (candidature déjà enregistrée). Aucun changement.",
+    "melenchon": "Veille LFI : communiqué sur le projet d'accord LFI-Écologistes (protocole de 13 pages publié le 30 novembre/1er décembre) ; ouvert melenchon2027.fr/?p=27527 et l'article LCP. Les points chiffrés (SMIC 1 700 € net, retraite à 60 ans, abrogation Borne, 6e République, RIC, sortie du commandement intégré de l'Otan) sont soit déjà couverts, soit issus d'un projet d'accord non ratifié ; aucune proposition, aucun changement de statut.",
+    "roussel": "Examiné les posts du site de campagne (Grand Oral du tourisme, Grand Oral BFMTV Le Figaro) et le PDF du Plan Jeunesse 2027-2032 (dont l'essentiel figure déjà dans les mesures existantes). Retenues : ministère du Tourisme, régulation des marges, AESH, bac pro en quatre ans. Recherche web : aucun fait nouveau depuis le 4 décembre.",
+    "ruffin": "Aucun changement détecté par la veille (fichier vide). Recherche web : rien de nouveau depuis le 4 décembre (résultats antérieurs ; candidature déjà connue). Aucun changement.",
+    "tondelier": "Veille : projet d'accord avec LFI soumis au vote des adhérents mi-décembre (10-13 décembre selon LCP/Public Sénat) ; la candidature reste suspendue à ce vote, déjà décrit dans la fiche. Pages 'coalition' et 'EHPAD' du journal de campagne vues dans la veille, sans nouvelle proposition identifiée. Aucun changement avant le résultat du scrutin.",
+    "glucksmann": "Veille Place publique : communiqués sur des agressions (Julie Martinez, militant à Amboise), sans proposition ni changement d'équipe ou de statut. Recherche web : rien de nouveau depuis le 4 décembre. Aucun changement.",
+    "nouvelles_candidatures": {
+      "liste": [],
+      "recherche": "Une recherche web (2026-12-07) : aucune nouvelle candidature déclarée depuis le 30 novembre 2026 et testée dans les sondages nationaux de premier tour. Les agrégateurs consultés (sondax.fr, ipsos.com, sondage-presidentielle.fr) ne montrent que des candidats déjà annoncés.",
+      "sources_ouvertes": []
+    }
+  },
+  "reported_next_week": [
+    {
+      "candidate": "zemmour",
+      "id": "zemmour-fiscalite-03",
+      "title": "Supprimer l'impôt sur la fortune",
+      "motif": "Plafond de 30 propositions : page non datée et non nouvelle, reportée à la semaine suivante."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "id": "dupont-aignan-fiscalite-07",
+      "title": "Relever de 100 000 € par enfant le plafond des donations exonérées et réduire le délai à 10 ans",
+      "motif": "Plafond de 30 propositions : page non datée et non nouvelle, reportée à la semaine suivante."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "id": "dupont-aignan-logement-06",
+      "title": "Ramener à 10 ans l'exonération d'impôt sur les plus-values immobilières",
+      "motif": "Plafond de 30 propositions : page non datée et non nouvelle, reportée à la semaine suivante."
+    }
+  ],
+  "proposals": [
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-sante-05",
+        "theme": "sante",
+        "title": "Vaccination obligatoire contre les papillomavirus entre 11 et 14 ans",
+        "description": "Rendre obligatoire, pour les filles comme pour les garçons, la vaccination contre les papillomavirus entre 11 et 14 ans, et consacrer 10 % des recettes des taxes sur le tabac et l'alcool à un fonds de prévention garanti cinq ans, sans nouvel impôt.",
+        "source_type": "officiel",
+        "source_title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne (site de campagne)",
+        "source_url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+        "source_date": "2026-11-24",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+          "excerpt": "rendre obligatoire la vaccination contre les papillomavirus entre 11 et 14 ans"
+        }
+      ],
+      "reason": "Nouvelle page d'actualité officielle du 24 novembre 2026 ; absente des mesures existantes (attal-sante-01 à 04).",
+      "n": 1,
+      "decision": "acceptee",
+      "motif": "Conforme à la page officielle du 24/11/2026 (vaccination HPV 11-14 ans, 10 % des taxes tabac/alcool, fonds garanti cinq ans, sans nouvel impôt) ; absente des mesures existantes."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-sante-06",
+        "theme": "sante",
+        "title": "Dépistage ciblé du cancer : relance des non-participants et scanner du poumon d'ici 2030",
+        "description": "Charger les équipes de soins de proximité de contacter les Français non dépistés, personnaliser les parcours de dépistage selon le niveau de risque plutôt que l'âge seul et généraliser le dépistage du cancer du poumon par scanner à faible dose d'ici 2030.",
+        "source_type": "officiel",
+        "source_title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne (site de campagne)",
+        "source_url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+        "source_date": "2026-11-24",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+          "excerpt": "généraliser le dépistage du cancer du poumon par scanner à faible dose d’ici 2030"
+        }
+      ],
+      "reason": "Même page officielle ; proposition de santé nouvelle.",
+      "n": 2,
+      "decision": "acceptee",
+      "motif": "Conforme à la page officielle (équipes de soins de proximité, parcours selon le risque, scanner faible dose d'ici 2030)."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-sante-07",
+        "theme": "sante",
+        "title": "Essais cliniques : premier patient inclus en 90 jours au lieu de 180, via un guichet unique",
+        "description": "Réduire de 180 à 90 jours le délai pour inclure un premier patient dans un essai clinique grâce à un guichet unique, mieux orienter les patients vers les essais et ouvrir l'accès des chercheurs aux données de santé sous 30 jours, avec hébergement en France et exclusion des usages commerciaux ou assurantiels.",
+        "source_type": "officiel",
+        "source_title": "Lutte contre le cancer : Gabriel Attal veut faire de la France un pays qui protège autant qu’il soigne (site de campagne)",
+        "source_url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+        "source_date": "2026-11-24",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/actualites/lutte-contre-le-cancer-gabriel-attal-veut-faire-de-la-france-un-pays-qui-protege-autant-quil-soigne",
+          "excerpt": "le ramenant à 90 jours grâce à la création d’un guichet unique"
+        }
+      ],
+      "reason": "Même page officielle ; proposition nouvelle.",
+      "n": 3,
+      "decision": "acceptee",
+      "motif": "Conforme (180 à 90 jours via guichet unique, orientation vers les essais, données sous 30 jours hébergées en France, interdiction des usages commerciaux ou par les assureurs)."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-economie-05",
+        "theme": "economie",
+        "title": "Loi de programmation économique, fiscale et énergétique sur dix ans",
+        "description": "Faire voter dès 2027 une loi fixant pour dix ans les règles fiscales, économiques et énergétiques, afin que ménages et entreprises disposent d'une visibilité de long terme.",
+        "source_type": "officiel",
+        "source_title": "Programme – Mes chantiers capitaux (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme",
+          "excerpt": "Une loi de programmation économique, fiscale et énergétique sur dix ans"
+        }
+      ],
+      "reason": "Intitulé figurant sur la page programme et reformulé sur la page d'accueil (passage ajouté le 2026-12-06) ; aucun titre existant ne couvre une programmation décennale.",
+      "n": 4,
+      "decision": "acceptee",
+      "motif": "Titre et texte présents sur /programme (et sur la fiche /programme/mesures/loi-de-stabilite-fiscale) : loi fixant dès 2027, pour dix ans, les règles fiscales, économiques et énergétiques ; pas de doublon."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-logement-07",
+        "theme": "logement",
+        "title": "Confier aux maires l'attribution des logements sociaux et reverser la TVA du neuf",
+        "description": "Confier aux maires l'attribution des logements sociaux et la distribution des aides à la rénovation, et reverser aux communes la TVA sur les logements neufs construits sur leur territoire.",
+        "source_type": "officiel",
+        "source_title": "Salon des maires : Édouard Philippe entouré d'élus de terrain qui font sa campagne (site de campagne)",
+        "source_url": "https://www.edouardphilippe.fr/actualites/salon-des-maires-edouard-philippe-entoure-delus-de-terrain-qui-font-sa-campagne",
+        "source_date": "2026-11-24",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/salon-des-maires-edouard-philippe-entoure-delus-de-terrain-qui-font-sa-campagne",
+          "excerpt": "reverser aux communes la TVA sur les logements neufs construits sur leur territoire"
+        }
+      ],
+      "reason": "Page officielle du 24 novembre 2026 ; absent des mesures logement existantes.",
+      "n": 5,
+      "decision": "acceptee",
+      "motif": "Conforme à la page officielle du 24/11/2026 ; absent des mesures logement existantes."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-outre_mer-05",
+        "theme": "outre_mer",
+        "title": "Octroi de mer remis en discussion contre des ressources garanties sur trois ans",
+        "description": "Mettre la question de l'octroi de mer sur la table pour faire baisser les prix en outre-mer, en contrepartie de ressources garanties et stables sur trois ans pour les collectivités.",
+        "source_type": "officiel",
+        "source_title": "Outre-mer : Édouard Philippe réunit plus de 80 élus locaux ultramarins (site de campagne)",
+        "source_url": "https://www.edouardphilippe.fr/actualites/outre-mer-edouard-philippe-reunit-plus-de-80-elus-locaux-ultramarins-en-marge-du-congres-des-maires",
+        "source_date": "2026-11-24",
+        "source_page": null,
+        "precision": "orientation_generale",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/outre-mer-edouard-philippe-reunit-plus-de-80-elus-locaux-ultramarins-en-marge-du-congres-des-maires",
+          "excerpt": "oser mettre la question de l'octroi de mer sur la table"
+        }
+      ],
+      "reason": "Page officielle du 24 novembre 2026 ; vie chère non couverte par les mesures outre-mer existantes.",
+      "n": 6,
+      "decision": "acceptee",
+      "motif": "Conforme (octroi de mer « sur la table », ressources garanties et stables sur trois ans) ; page officielle du 24/11/2026."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "update_candidate",
+      "data": {
+        "status": "declare",
+        "status_note": "Candidature déclarée le 20 novembre 2026 lors d'une conférence de presse à Paris (Maison de l'Amérique latine) ; l'équipe revendique environ 300 promesses de parrainage sur les 500 requis.",
+        "status_source_url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+        "declaration_date": "2026-11-20"
+      },
+      "evidence": [
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-dominique-de-villepin-officiellement-candidat-a-l-elysee-445372",
+          "excerpt": "Je suis candidat à l’élection présidentielle de 2027."
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/dominique-de-villepin-annonce-sa-candidature-a-lelection-presidentielle-une-decision-lourde-et-difficile-declare-t-il",
+          "excerpt": "annonce sa candidature officielle à l’élection présidentielle de 2027"
+        },
+        {
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/11/20/villepin-lance-son-pari-presidentiel-SYEEIWPNNNHVNIK5LKQ6TIL6ZA/",
+          "excerpt": "a annoncé sa candidature à la présidentielle vendredi"
+        }
+      ],
+      "reason": "Trois médias indépendants (LCP, Public Sénat, La Libre/Belga), pages ouvertes, concordent sur la déclaration du 20 novembre 2026.",
+      "n": 7,
+      "decision": "acceptee",
+      "motif": "Déclaration du 20/11/2026 à la Maison de l'Amérique latine confirmée par LCP, Public Sénat et La Libre (AFP) ; environ 300 promesses sur 500 confirmé (Public Sénat, La Libre)."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-economie-09",
+        "theme": "economie",
+        "title": "Porter la part de l'industrie à 15 ou 16 % du PIB",
+        "description": "Objectif fixé devant France Industrie : porter la part de l'industrie à 15 ou 16 % du PIB, avec l'ambition de retrouver le rang de grande puissance industrielle d'ici cinq à dix ans.",
+        "source_type": "officiel",
+        "source_title": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+        "source_url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "source_date": "2026-12-04",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+          "excerpt": "porter la part de l’industrie à 15 ou 16 % du PIB français"
+        }
+      ],
+      "reason": "Objectif chiffré présenté le 2 décembre 2026 devant France Industrie, publié sur le site de Nouvelle Énergie.",
+      "n": 8,
+      "decision": "acceptee",
+      "motif": "Conforme au compte rendu publié par Nouvelle Énergie (parti du candidat) le 04/12/2026 : 15 ou 16 % du PIB, cinq à dix ans."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-services_publics-08",
+        "theme": "services_publics",
+        "title": "Supprimer l'ADEME et les DREAL, généraliser le rescrit, autorisations industrielles sous un an",
+        "description": "Propose de supprimer l'ADEME et les directions régionales de l'environnement, de l'aménagement et du logement (DREAL), de généraliser le rescrit administratif et de ramener à moins d'un an les délais d'autorisation des implantations industrielles.",
+        "source_type": "officiel",
+        "source_title": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+        "source_url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "source_date": "2026-12-04",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+          "excerpt": "supprimer l’ADEME et les directions régionales de l’environnement"
+        }
+      ],
+      "reason": "Mesure précise énoncée le 2 décembre 2026 ; absente des mesures existantes (le moratoire normatif est déjà couvert par lisnard-economie-08).",
+      "n": 9,
+      "decision": "acceptee",
+      "motif": "Conforme à la source (ADEME, DREAL, rescrit, autorisations en moins d'un an). Recoupement partiel avec lisnard-services_publics-02 (qui cite déjà les DREAL), mais ADEME, rescrit et délais sont nouveaux."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-fiscalite-06",
+        "theme": "fiscalite",
+        "title": "Amortissement accéléré, voire immédiat, des investissements d'innovation et de robotique",
+        "description": "Propose un dispositif d'amortissement accéléré, voire immédiat, des investissements, notamment dans l'innovation et la robotique, pour accélérer l'équipement des entreprises industrielles.",
+        "source_type": "officiel",
+        "source_title": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+        "source_url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "source_date": "2026-12-04",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+          "excerpt": "L’amortissement accéléré des investissements, notamment dans l’innovation et la robotique"
+        }
+      ],
+      "reason": "Nouvelle mesure fiscale citée dans le volet industrie du projet.",
+      "n": 10,
+      "decision": "acceptee",
+      "motif": "Conforme (amortissement accéléré, voire immédiat, innovation et robotique) ; pas de doublon."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-energie-04",
+        "theme": "energie",
+        "title": "Sortir le nucléaire de la tarification européenne et ouvrir des contrats énergétiques de 3 à 5 ans",
+        "description": "Propose de sortir le nucléaire des contraintes de la réglementation européenne affectant sa tarification et de permettre aux entreprises de souscrire des contrats énergétiques pluriannuels de trois à cinq ans.",
+        "source_type": "officiel",
+        "source_title": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+        "source_url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "source_date": "2026-12-04",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+          "excerpt": "contrats énergétiques pluriannuels de trois à cinq ans"
+        }
+      ],
+      "reason": "Mesure énergie non couverte par lisnard-energie-01 à 03.",
+      "n": 11,
+      "decision": "acceptee",
+      "motif": "Conforme (sortir le nucléaire des contraintes européennes sur sa tarification, contrats de trois à cinq ans) ; non couvert par energie-01 à 03."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-europe-04",
+        "theme": "europe",
+        "title": "Créer un équivalent européen du Buy American Act et privilégier des accords commerciaux sectorisés",
+        "description": "Défend un équivalent européen du Buy American Act pour adapter les protections européennes à celles des autres grandes puissances, et des accords commerciaux davantage sectorisés.",
+        "source_type": "officiel",
+        "source_title": "Face à France Industrie, David Lisnard présente ses propositions pour refaire de la France une grande puissance industrielle",
+        "source_url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+        "source_date": "2026-12-04",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/face-a-france-industrie-david-lisnard-presente-ses-propositions-pour-refaire-de-la-france-une-grande-puissance-industrielle/",
+          "excerpt": "un équivalent européen du Buy American Act"
+        }
+      ],
+      "reason": "Nouvelle position commerciale exprimée devant France Industrie.",
+      "n": 12,
+      "decision": "acceptee",
+      "motif": "Conforme (équivalent européen du Buy American Act, accords commerciaux sectorisés)."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-economie-10",
+        "theme": "economie",
+        "title": "Atteindre 100 Md€ de recettes touristiques en trois ans, tourisme rattaché à l'Économie",
+        "description": "Fixe l'objectif de 100 Md€ de recettes touristiques d'ici trois ans, préfère rattacher le tourisme au ministère de l'Économie plutôt que créer un ministère dédié, et propose un rendez-vous annuel de la filière sous l'autorité du Premier ministre.",
+        "source_type": "officiel",
+        "source_title": "Grand Oral du tourisme : David Lisnard veut libérer les entreprises et renforcer l'attractivité de la France",
+        "source_url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+        "source_date": "2026-12-04",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/grand-oral-du-tourisme-david-lisnard-veut-liberer-les-entreprises-et-renforcer-lattractivite-de-la-france/",
+          "excerpt": "atteindre 100 milliards d’euros de recettes touristiques en France d’ici trois ans"
+        }
+      ],
+      "reason": "Propositions présentées au Grand Oral du tourisme le 1er décembre 2026.",
+      "n": 13,
+      "decision": "acceptee",
+      "motif": "Conforme au compte rendu du Grand Oral du tourisme (100 Md€ en trois ans, rattachement à l'Économie, rendez-vous annuel sous l'autorité du Premier ministre)."
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "update_measure",
+      "data": {
+        "id": "le-pen-outre_mer-02",
+        "cost": {
+          "label": "≈ 3 Md€ supplémentaires d'ici 2032 (effort de l'État relevé de 10 %)",
+          "source_label": "Annonce de Jordan Bardella, site de campagne de Marine Le Pen",
+          "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+        },
+        "last_verified": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+          "excerpt": "près de 3 milliards d'euros supplémentaires d'ici 2032"
+        },
+        {
+          "url": "https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html",
+          "excerpt": "budget augmenté de 10 %, soit près de 3 milliards d'euros supplémentaires"
+        }
+      ],
+      "reason": "Ajoute le montant annoncé le 27 novembre 2026. Divergence à noter : le site de campagne indique une loi-programme sur dix ans, Outre-mer La 1ère et la fiche actuelle indiquent 12 ans ; la durée n'est pas modifiée.",
+      "n": 14,
+      "decision": "rejetee",
+      "motif": "Incohérence non résolue : la source officielle du 27/11/2026 parle d'une loi-programme « sur dix ans », la fiche existante (et La 1ère) de 12 ans ; ajouter le coût sans trancher la durée laisserait une fiche contradictoire avec la source la plus récente."
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "update_measure",
+      "data": {
+        "id": "le-pen-outre_mer-01",
+        "cost": {
+          "label": "≈ 1,8 Md€ (compensation des collectivités « à l'euro près »)",
+          "source_label": "Annonce du 27 novembre 2026, site de campagne de Marine Le Pen",
+          "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer"
+        },
+        "last_verified": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+          "excerpt": "coûtera 1,8 milliard d'euros"
+        },
+        {
+          "url": "https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html",
+          "excerpt": "compensées « à l'euro près », pour un montant estimé à 1,8 milliard d'euros"
+        }
+      ],
+      "reason": "Ajoute le coût annoncé de la réforme de l'octroi de mer (ne viserait plus que les produits concurrençant la production locale).",
+      "n": 15,
+      "decision": "acceptee",
+      "motif": "Coût de 1,8 Md€ énoncé littéralement pour la réforme de l'octroi de mer sur le site officiel, confirmé par Outre-mer La 1ère."
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "add_measure",
+      "data": {
+        "id": "le-pen-outre_mer-07",
+        "theme": "outre_mer",
+        "title": "Bouclier tarifaire garantissant un prix de continuité territoriale",
+        "description": "Instaurer un bouclier tarifaire garantissant un prix de continuité territoriale entre les outre-mer et l'Hexagone, avec une transparence des tarifs.",
+        "source_type": "officiel",
+        "source_title": "La France au grand large : Une vision pour l'Outre-mer",
+        "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "source_date": "2026-11-27",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+          "excerpt": "un bouclier tarifaire garantira un prix de continuité"
+        },
+        {
+          "url": "https://la1ere.franceinfo.fr/je-veux-unir-a-nouveau-la-france-continentale-et-celle-du-grand-large-dans-un-meme-destin-republicain-marine-le-pen-presente-son-programme-pour-les-outre-mer-1762217.html",
+          "excerpt": "un prix encadré avec une « transparence des tarifs »"
+        }
+      ],
+      "reason": "Mesure du volet outre-mer présenté le 27 novembre 2026, absente des mesures existantes.",
+      "n": 16,
+      "decision": "acceptee",
+      "motif": "Conforme : bouclier tarifaire, prix de continuité, transparence des tarifs ; l'aller-retour vers l'Hexagone est précisé par La 1ère."
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "add_measure",
+      "data": {
+        "id": "le-pen-outre_mer-08",
+        "theme": "outre_mer",
+        "title": "Plan d'urgence pour l'eau, évalué chaque année devant le Parlement",
+        "description": "L'État piloterait un plan d'urgence pour l'eau outre-mer (réparation des réseaux, modernisation des usines, retenues et unités de dessalement), évalué chaque année devant le Parlement.",
+        "source_type": "officiel",
+        "source_title": "La France au grand large : Une vision pour l'Outre-mer",
+        "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "source_date": "2026-11-27",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+          "excerpt": "L'État pilotera un plan d'urgence pour l'eau, évalué chaque année devant le Parlement"
+        }
+      ],
+      "reason": "Distinct de le-pen-outre_mer-05 (résolution parlementaire) : plan d'action annoncé dans le projet outre-mer.",
+      "n": 17,
+      "decision": "acceptee",
+      "motif": "Conforme au texte officiel ; distinct de le-pen-outre_mer-05."
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "add_measure",
+      "data": {
+        "id": "le-pen-international-07",
+        "theme": "international",
+        "title": "Base interarmées renforcée à Nouméa",
+        "description": "Création d'une base interarmées renforcée à Nouméa pour la présence française dans le Pacifique.",
+        "source_type": "officiel",
+        "source_title": "La France au grand large : Une vision pour l'Outre-mer",
+        "source_url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+        "source_date": "2026-11-27",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/actualites/la-france-au-grand-large-une-vision-pour-loutre-mer",
+          "excerpt": "une base interarmées renforcée à Nouméa"
+        }
+      ],
+      "reason": "Annonce du 27 novembre 2026, confirmée par Outre-mer La 1ère.",
+      "n": 18,
+      "decision": "acceptee",
+      "motif": "Mesure confirmée (site officiel et La 1ère), mais la finalité « présence française dans le Pacifique » n'est pas dans la source, qui parle de la liberté des mers.",
+      "corrections": {
+        "description": "Création d'une base interarmées renforcée à Nouméa, pour que la France contribue à la liberté des mers."
+      }
+    },
+    {
+      "candidate": "le-pen",
+      "kind": "add_measure",
+      "data": {
+        "id": "le-pen-securite-07",
+        "theme": "securite",
+        "title": "Renforcer les moyens des SDIS de 400 M€ la première année, jusqu'à 1,2 Md€ en 2031",
+        "description": "Augmenter les moyens des services départementaux d'incendie et de secours de 400 M€ la première année, puis de 200 M€ supplémentaires chaque année jusqu'à 1,2 Md€ en 2031, avec réforme de la filière des sapeurs-pompiers professionnels.",
+        "source_type": "officiel",
+        "source_title": "Lettre ouverte de Marine Le Pen aux sapeurs-pompiers de France",
+        "source_url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b",
+        "source_date": "2026-12",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07",
+        "cost": {
+          "label": "400 M€ la première année, puis +200 M€ par an jusqu'à 1,2 Md€ en 2031",
+          "source_label": "Lettre ouverte de Marine Le Pen aux sapeurs-pompiers",
+          "source_url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b#page=2"
+        }
+      },
+      "evidence": [
+        {
+          "url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b",
+          "excerpt": "je renforcerai les moyens des SDIS de 400 millions d’euros la première année"
+        }
+      ],
+      "reason": "Lettre ouverte publiée sur le site de campagne pour la Sainte-Barbe (4 décembre 2026) ; date au mois (métadonnées du PDF : 3 décembre).",
+      "n": 19,
+      "decision": "acceptee",
+      "motif": "Chiffres conformes à la lettre (PDF, page 2) : 400 M€ la première année, +200 M€ par an, jusqu'à 1,2 Md€ en 2031, réforme de la filière. Il faut ajouter la page.",
+      "corrections": {
+        "source_page": "p. 2",
+        "source_url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b#page=2",
+        "cost.source_url": "https://marinelepen.com/materiel-de-campagne/aux-pompiers/01a2408f-d545-7a5e-96ee-77af3129426b#page=2"
+      }
+    },
+    {
+      "candidate": "zemmour",
+      "kind": "add_measure",
+      "data": {
+        "id": "zemmour-securite-05",
+        "theme": "securite",
+        "title": "Construire 100 000 places de prison en 24 mois",
+        "description": "Construction de 100 000 places de prison en 24 mois, présentée dans les priorités du candidat.",
+        "source_type": "officiel",
+        "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+        "source_url": "https://www.ericzemmour.fr/priorites",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "excerpt": "construction de 100 000 places de prison en 24 mois"
+        }
+      ],
+      "reason": "Mesure chiffrée de la page Priorités du site officiel, absente des mesures existantes. Page non datée.",
+      "n": 20,
+      "decision": "acceptee",
+      "motif": "Texte littéral de la page Priorités du site officiel (campagne 2027, © 2026) ; pas de doublon."
+    },
+    {
+      "candidate": "zemmour",
+      "kind": "add_measure",
+      "data": {
+        "id": "zemmour-securite-06",
+        "theme": "securite",
+        "title": "Prélever les amendes sur les salaires et les aides sociales",
+        "description": "Prélèvement des amendes sur les salaires et les aides sociales, au titre de la priorité « Fin du laxisme : retour à l'ordre ».",
+        "source_type": "officiel",
+        "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+        "source_url": "https://www.ericzemmour.fr/priorites",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "excerpt": "Prélèvements des amendes sur les salaires et les aides sociales"
+        }
+      ],
+      "reason": "Mesure précise de la page Priorités du site officiel.",
+      "n": 21,
+      "decision": "acceptee",
+      "motif": "Texte littéral de la priorité n° 3 du site officiel."
+    },
+    {
+      "candidate": "zemmour",
+      "kind": "add_measure",
+      "data": {
+        "id": "zemmour-education-06",
+        "theme": "education",
+        "title": "Mettre fin au collège unique et instaurer des examens à chaque cycle",
+        "description": "Fin du collège unique et examens exigeants à chaque cycle, avec les savoirs fondamentaux au cœur de l'école.",
+        "source_type": "officiel",
+        "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+        "source_url": "https://www.ericzemmour.fr/priorites",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "excerpt": "fin du collège unique, examens exigeants à chaque cycle"
+        }
+      ],
+      "reason": "Fin du collège unique non couverte par zemmour-education-01 à 05.",
+      "n": 22,
+      "decision": "acceptee",
+      "motif": "Conforme à la page (priorité n° 5) ; « exigeants » est le terme du candidat et doit apparaître entre guillemets.",
+      "corrections": {
+        "description": "Fin du collège unique et examens « exigeants » à chaque cycle, avec les savoirs fondamentaux replacés au cœur de l'école."
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "update_measure",
+      "data": {
+        "id": "dupont-aignan-energie-02",
+        "description": "Sortir du marché européen de l'électricité, rétablir le monopole d'EDF et fixer un tarif réglementé national de 11 centimes d'euro/kWh (110 € le MWh), garanti contractuellement.",
+        "source_url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+        "source_title": "Le Projet de Debout la France – Produire en France",
+        "source_date": null,
+        "last_verified": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/produire-en-france/",
+          "excerpt": "un tarif de 11 centimes d’euro/kWh, soit 110 € le MWh"
+        }
+      ],
+      "reason": "La page « Produire en France » indique 11 c€/kWh, la fiche existante 10 c€/kWh ; la mention « diviser par deux » de la fiche existante n'est pas reprise (non vérifiée sur cette page).",
+      "n": 23,
+      "decision": "acceptee",
+      "motif": "Les pages officielles « Produire en France » (modifiée le 04/12/2026) et « Économie-travail » (source actuelle, modifiée le 18/11/2026) indiquent toutes deux 11 c€/kWh. En revanche, l'objectif « diviser par 2 le prix de l'électricité dès la première année » figure bien sur la page et doit être conservé.",
+      "corrections": {
+        "description": "Diviser par deux le prix de l'électricité dès la première année en sortant du marché européen de fixation du prix de l'électricité, en rétablissant le monopole de production et de distribution d'EDF et en fixant un tarif réglementé national de 11 centimes d'euro/kWh (110 € le MWh), garanti contractuellement."
+      }
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-immigration-07",
+        "theme": "immigration",
+        "title": "Quotas d'étudiants étrangers par filière et par pays, avec retour obligatoire",
+        "description": "Créer des quotas d'étudiants étrangers par filière et par pays, en exigeant leur retour dans leur pays à la fin des études sauf exception justifiée par la France.",
+        "source_type": "officiel",
+        "source_title": "Le Projet de Debout la France – Immigration et assimilation",
+        "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "excerpt": "Créer des quotas d’étudiants étrangers par filière et par pays"
+        }
+      ],
+      "reason": "Absent des six mesures immigration existantes.",
+      "n": 24,
+      "decision": "acceptee",
+      "motif": "Conforme à la page officielle (quotas par filière et par pays, retour sauf exception justifiée par la France)."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-securite-07",
+        "theme": "securite",
+        "title": "10 ans de prison et 100 000 € d'amende pour les prédicateurs « subversifs et séditieux »",
+        "description": "Instaurer une peine de 10 ans de prison et 100 000 € d'amende pour les prédicateurs subversifs et séditieux, selon la proposition de loi déposée par Nicolas Dupont-Aignan le 9 février 2021.",
+        "source_type": "officiel",
+        "source_title": "Le Projet de Debout la France – Immigration et assimilation",
+        "source_url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/immigration-et-assimilation/",
+          "excerpt": "peine de 10 ans de prison et de 100 000 € d’amende"
+        }
+      ],
+      "reason": "Mesure chiffrée du projet, absente des mesures existantes.",
+      "n": 25,
+      "decision": "acceptee",
+      "motif": "Conforme (10 ans, 100 000 €, proposition de loi du 9 février 2021, reprise dans le projet actuel)."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-securite-08",
+        "theme": "securite",
+        "title": "Élargir les peines plancher aux agressions de policiers, pompiers, enseignants et soignants",
+        "description": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers, enseignants et soignants, et limiter le sursis sans incarcération à deux condamnations.",
+        "source_type": "officiel",
+        "source_title": "Le Projet de Debout la France – Justice",
+        "source_url": "https://www.debout-la-france.fr/projet/justice/",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/justice/",
+          "excerpt": "Réinstaurer et élargir les peines plancher pour toute agression contre policiers, gendarmes, pompiers"
+        }
+      ],
+      "reason": "Absent des mesures sécurité existantes.",
+      "n": 26,
+      "decision": "acceptee",
+      "motif": "Conforme à la page Justice (peines plancher élargies, sursis sans incarcération limité à deux condamnations)."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-economie-08",
+        "theme": "economie",
+        "title": "Un ministère du Tourisme de plein exercice et un budget d'Atout France renforcé",
+        "description": "Fabien Roussel propose un ministère du Tourisme de plein exercice, un budget renforcé pour Atout France, davantage de moyens pour les offices de tourisme et une baisse des factures d'énergie pour les petites entreprises du secteur.",
+        "source_type": "officiel",
+        "source_title": "Fabien Roussel – Au Grand Oral du tourisme (site de campagne)",
+        "source_url": "https://www.fabienroussel2027.fr/posts/2n3MEqAt3svqMmXTH9V5p3/au-grand-oral-du-tourisme-fabien-roussel-a-defendu-le-droit-aux-vacances-pour-tous",
+        "source_date": "2026-12-03",
+        "source_page": null,
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/2n3MEqAt3svqMmXTH9V5p3/au-grand-oral-du-tourisme-fabien-roussel-a-defendu-le-droit-aux-vacances-pour-tous",
+          "excerpt": "Il propose un ministère du Tourisme de plein exercice, un budget d'Atout France renforcé"
+        }
+      ],
+      "reason": "Nouvelle proposition sectorielle sur le site officiel de campagne, absente des mesures existantes.",
+      "n": 27,
+      "decision": "acceptee",
+      "motif": "Conforme au texte du site officiel du 03/12/2026."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-economie-09",
+        "theme": "economie",
+        "title": "Réguler les marges de la grande distribution face à l'inflation alimentaire",
+        "description": "Lors du Grand Oral BFMTV Le Figaro, Fabien Roussel a déclaré que l'État doit intervenir pour réguler les marges, notamment de la grande distribution, et a appelé à augmenter les salaires et les retraites.",
+        "source_type": "officiel",
+        "source_title": "Fabien Roussel – Grand Oral BFMTV Le Figaro (site de campagne)",
+        "source_url": "https://www.fabienroussel2027.fr/posts/5jeDlPg3nzwLdqR7cNCsV7/lors-du-grand-oral-bfmtv-le-figaro-fabien-roussel-a-defendu-ses-propositions-contre-la-vie-chere",
+        "source_date": "2026-12-01",
+        "source_page": null,
+        "precision": "orientation_generale",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/5jeDlPg3nzwLdqR7cNCsV7/lors-du-grand-oral-bfmtv-le-figaro-fabien-roussel-a-defendu-ses-propositions-contre-la-vie-chere",
+          "excerpt": "L'État doit intervenir pour réguler les marges, notamment de la grande distribution"
+        }
+      ],
+      "reason": "Propos rapportés sur le site officiel du candidat ; aucune mesure existante sur les marges.",
+      "n": 28,
+      "decision": "acceptee",
+      "motif": "Propos rapportés sur le site officiel du candidat (01/12/2026), restitués fidèlement ; aucune mesure existante sur les marges."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-education-07",
+        "theme": "education",
+        "title": "Garantir un accompagnant (AESH) à chaque élève en situation de handicap",
+        "description": "Chaque élève dont la situation le justifie disposerait d'un AESH dès la rentrée, financé par le budget de l'Éducation nationale, avec un statut pour les AESH et un plan d'embauche dédié.",
+        "source_type": "officiel",
+        "source_title": "Fabien Roussel – Plan « Jeunesse 2027-2032 »",
+        "source_url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "source_date": null,
+        "source_page": "p. 7",
+        "precision": "precis",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+          "excerpt": "Chaque élève dont la situation le justifie disposera d'un AESH dès le jour de la rentrée"
+        }
+      ],
+      "reason": "Proposition n° 5 du Plan Jeunesse, non couverte par les mesures existantes.",
+      "n": 29,
+      "decision": "acceptee",
+      "motif": "Conforme au PDF, page 7 (AESH dès la rentrée, financé par l'Éducation nationale, statut et plan d'embauche). Il faut ajouter l'ancre de page à l'URL.",
+      "corrections": {
+        "source_url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf#page=7"
+      }
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-education-08",
+        "theme": "education",
+        "title": "Bac professionnel en quatre ans au lieu de trois",
+        "description": "Le Plan Jeunesse prévoit que le baccalauréat professionnel se déroule en quatre ans au lieu de trois.",
+        "source_type": "officiel",
+        "source_title": "Fabien Roussel – Plan « Jeunesse 2027-2032 »",
+        "source_url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+        "source_date": null,
+        "source_page": "p. 4",
+        "precision": "chiffre",
+        "last_verified": "2026-12-07",
+        "added": "2026-12-07"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/document/1fuogLv0NXDF5MZeXXaYlb/plan-jeunesse-2027-2032.pdf",
+          "excerpt": "Le bac professionnel se déroulera en quatre ans au lieu de trois ans"
+        }
+      ],
+      "reason": "Objectif n° 3 du Plan Jeunesse, non couvert par les mesures existantes.",
+      "n": 30,
+      "decision": "rejetee",
+      "motif": "Doublon : roussel-education-05 mentionne déjà « un baccalauréat professionnel en quatre ans »."
+    }
+  ]
+}

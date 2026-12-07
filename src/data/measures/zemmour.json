@@ -632,5 +632,47 @@
     "precision": "precis",
     "last_verified": "2026-10-16",
     "added": "2026-10-17"
+  },
+  {
+    "id": "zemmour-securite-05",
+    "theme": "securite",
+    "title": "Construire 100 000 places de prison en 24 mois",
+    "description": "Construction de 100 000 places de prison en 24 mois, présentée dans les priorités du candidat.",
+    "source_type": "officiel",
+    "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+    "source_url": "https://www.ericzemmour.fr/priorites",
+    "source_date": null,
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "zemmour-securite-06",
+    "theme": "securite",
+    "title": "Prélever les amendes sur les salaires et les aides sociales",
+    "description": "Prélèvement des amendes sur les salaires et les aides sociales, au titre de la priorité « Fin du laxisme : retour à l'ordre ».",
+    "source_type": "officiel",
+    "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+    "source_url": "https://www.ericzemmour.fr/priorites",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "zemmour-education-06",
+    "theme": "education",
+    "title": "Mettre fin au collège unique et instaurer des examens à chaque cycle",
+    "description": "Fin du collège unique et examens « exigeants » à chaque cycle, avec les savoirs fondamentaux replacés au cœur de l'école.",
+    "source_type": "officiel",
+    "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+    "source_url": "https://www.ericzemmour.fr/priorites",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
   }
 ]

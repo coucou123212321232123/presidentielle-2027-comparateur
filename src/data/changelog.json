@@ -712,5 +712,45 @@
         "text": "Grand entretien ajouté : Gabriel Attal, « L'Heure de vérité », France 2, 19 novembre 2026."
       }
     ]
+  },
+  {
+    "date": "2026-12-07",
+    "summary": "Candidats : 25 mesures ajoutées, 2 mesures et 1 fiche mises à jour ; 2 propositions écartées.",
+    "accepted": 28,
+    "rejected": 2,
+    "changes": [
+      {
+        "candidate": "attal",
+        "text": "4 mesures ajoutées (vaccination contre les papillomavirus, dépistage du cancer, délais des essais cliniques, loi de programmation sur dix ans)."
+      },
+      {
+        "candidate": "dupont-aignan",
+        "text": "3 mesures ajoutées (étudiants étrangers, prédicateurs, peines plancher) ; tarif réglementé de l'électricité mis à jour (11 c€/kWh)."
+      },
+      {
+        "candidate": "le-pen",
+        "text": "4 mesures ajoutées (continuité territoriale, eau en outre-mer, base de Nouméa, moyens des SDIS) ; montant annoncé ajouté à la mesure sur l'octroi de mer."
+      },
+      {
+        "candidate": "lisnard",
+        "text": "6 mesures ajoutées (industrie, agences et autorisations, amortissement, électricité nucléaire, préférence européenne, tourisme)."
+      },
+      {
+        "candidate": "philippe",
+        "text": "2 mesures ajoutées (attribution des logements sociaux par les maires, octroi de mer)."
+      },
+      {
+        "candidate": "roussel",
+        "text": "3 mesures ajoutées (ministère du Tourisme, marges de la grande distribution, accompagnants des élèves handicapés)."
+      },
+      {
+        "candidate": "villepin",
+        "text": "Statut mis à jour : candidature déclarée le 20 novembre 2026."
+      },
+      {
+        "candidate": "zemmour",
+        "text": "3 mesures ajoutées (places de prison, recouvrement des amendes, collège unique)."
+      }
+    ]
   }
 ]

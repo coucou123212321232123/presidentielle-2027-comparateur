@@ -1501,5 +1501,33 @@
     "precision": "chiffre",
     "last_verified": "2026-11-23",
     "added": "2026-11-23"
+  },
+  {
+    "id": "philippe-logement-07",
+    "theme": "logement",
+    "title": "Confier aux maires l'attribution des logements sociaux et reverser la TVA du neuf",
+    "description": "Confier aux maires l'attribution des logements sociaux et la distribution des aides à la rénovation, et reverser aux communes la TVA sur les logements neufs construits sur leur territoire.",
+    "source_type": "officiel",
+    "source_title": "Salon des maires : Édouard Philippe entouré d'élus de terrain qui font sa campagne (site de campagne)",
+    "source_url": "https://www.edouardphilippe.fr/actualites/salon-des-maires-edouard-philippe-entoure-delus-de-terrain-qui-font-sa-campagne",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
+  },
+  {
+    "id": "philippe-outre_mer-05",
+    "theme": "outre_mer",
+    "title": "Octroi de mer remis en discussion contre des ressources garanties sur trois ans",
+    "description": "Mettre la question de l'octroi de mer sur la table pour faire baisser les prix en outre-mer, en contrepartie de ressources garanties et stables sur trois ans pour les collectivités.",
+    "source_type": "officiel",
+    "source_title": "Outre-mer : Édouard Philippe réunit plus de 80 élus locaux ultramarins (site de campagne)",
+    "source_url": "https://www.edouardphilippe.fr/actualites/outre-mer-edouard-philippe-reunit-plus-de-80-elus-locaux-ultramarins-en-marge-du-congres-des-maires",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "orientation_generale",
+    "last_verified": "2026-12-07",
+    "added": "2026-12-07"
   }
 ]
