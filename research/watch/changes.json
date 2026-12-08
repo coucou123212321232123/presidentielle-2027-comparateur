@@ -1,6 +1,418 @@
 {
   "since": "2026-12-07",
-  "generated": "2026-12-07",
+  "generated": "2026-12-08",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
-  "candidates": {}
+  "candidates": {
+    "arthaud": {
+      "changed_pages": [
+        {
+          "url": "https://www.nathalie-arthaud.info",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 2,
+          "added": [
+            "ICI Poitou Charentes : Reportage sur le meeting de Nathalie Arthaud à Angoulême"
+          ]
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/portail/index.html",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 10,
+          "added": [
+            "Le 25 novembre, dans le métro de New York, un chef cuistot d’origine chinoise a été tabassé par deux adolescents, avant de succomber à ses blessures le 4 décembre. Trump s’est empressé de qualifier d’ « animal » le plus jeune des agresseurs, et de poser au grand seigneur en octroyant des visas temporaires aux membres de la famille de la victime.",
+            "Un universitaire suédois, Andreas Malm, a été arrêté et expulsé avant sa participation à un colloque organisé à la Sorbonne, colloque que l’extrême droite et la députée macroniste Yadan ont essayé de faire interdire. Le ministre de l’Intérieur n'a rien à reprocher à Malm d'autre que sa solidarité affirmée avec le peuple palestinien.",
+            "Meetings de Mélenchon, Glucksmann et Roussel, déplacement de Le Pen chez Meloni : le cirque électoral bat son plein. De nouveau, les candidats qui se réclament de la gauche promettent des mille et des cents aux travailleurs.",
+            "Conseil municipal d'Audincourt (25) du 28 septembre 2026 : Intervention d'Antony Rué, élu Lutte Ouvrière sur le réchauf…",
+            "ICI Poitou Charentes : Reportage sur le meeting de Nathalie Arthaud à Angoulême",
+            "Glucksmann, Mélenchon : leur ennemi, ce n’est pas le capitalisme",
+            "L'éditorial en vidéo : Le Pen : une préférence... patronale !",
+            "Attentat de Trappes : les pousse-au-crime aux Invalides",
+            "Distributeurs d’énergie : ça gaze pour les profits",
+            "Bolloré : il n’est pas fini, le temps des colonies",
+            "Liberté d'expression : mais pas trop quand même…",
+            "La jeunesse tête haute face aux matraques",
+            "New York : la propagande antichinoise tue"
+          ]
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=20",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": []
+    },
+    "attal": {
+      "changed_pages": [
+        {
+          "url": "https://attalpresident.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 2,
+          "added": [
+            "Une loi qui fixe dès 2027, pour dix ans, les règles fiscales, économiques et énergétiques, afin que ménages et entreprises sachent à quoi s en tenir.",
+            "Des prix de l électricité stables pendant cinq ans, pour que les entreprises puissent investir en France."
+          ]
+        }
+      ],
+      "new_pages": []
+    },
+    "bertrand": {
+      "changed_pages": [
+        {
+          "url": "https://www.nousfrance.fr/les-actualites/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": [
+            "Être le candidat de plus aujourd’hui, « ce serait une erreur » : pourquoi Xavier Bertrand attend son heure pour se déclarer à la présidentielle [La Voix du Nord]"
+          ]
+        },
+        {
+          "url": "https://www.nousfrance.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": [
+            "Être le candidat de plus aujourd’hui, « ce serait une erreur » : pourquoi Xavier Bertrand attend son heure pour se déclarer à la présidentielle [La Voix du Nord]"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.nousfrance.fr/2026/12/etre-le-candidat-de-plus-aujourdhui-ce-serait-une-erreur-pourquoi-xavier-bertrand-attend-son-heure-pour-se-declarer-a-la-presidentielle-la-voix-du-nord/",
+          "first_seen": "2026-12-08"
+        }
+      ]
+    },
+    "dupont-aignan": {
+      "changed_pages": [
+        {
+          "url": "https://www.dupontaignan.fr/actualite/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": [
+            "Nicolas Dupont-Aignan au Salon du Made in France 2026"
+          ]
+        },
+        {
+          "url": "https://www.dupontaignan.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 28,
+          "added": [
+            "Aucun dysfonctionnement dans un service d’urgence ne devrait avoir de telles conséquences. Les Français doivent pouvoir compter sur un service public de santé capable de répondre présent lorsqu’une vie est en danger. Derrière chaque appel, il y a une personne, une famille, une vie qui peut être sauvée.",
+            "Il passe à côté de l’essentiel. Sur Parcoursup, il n’annonce que de « nouveaux travaux « en vue de son remplacement, mais ne présente aucune réforme concrète. Il faut remplacer ce système opaque et injuste par un nouveau baccalauréat fondé sur des notes exigeantes.",
+            "Morgane avait 28 ans. Elle appelait le SAMU, suppliant qu’on vienne la sauver. Face à elle, un manque de professionnalisme, mais surtout d’empathie et d’humanité qui bouleverse. Elle a attendu 1h14 qu’un médecin lui réponde. Il était trop tard.",
+            "En excluant plusieurs candidats l’association de la presse présidentielle joue un jeu dangereux sélectionnant ceux qui ont le droit de s’exprimer ou non. Que la presse ne vienne pas se plaindre ensuite de la défiance des français.",
+            "La priorité doit être de retrouver l’exigence, de transmettre solidement les savoirs fondamentaux, de restaurer l’autorité des enseignants et de garantir une véritable qualité de formation à chaque étape du parcours scolaire.",
+            "Toutes mes pensées vont à ses proches. J’imagine leur douleur et leur désarroi face à un drame aussi terrible. Aucune famille ne devrait avoir à vivre une telle épreuve. Que Morgane repose en paix. ... Voir plus Voir moins",
+            "Notre-Dame n’est pas le décor du quinquennat d’Emmanuel Macron. C’est un monument de notre histoire, pas un terrain d’expérimentation pour sa mise en scène personnelle ! ... Voir plus Voir moins",
+            "À l’approche de l’élection présidentielle, huit candidats répondent aux questions de l’Association de la Presse Présidentielle ce lundi 7 décembre. ... Voir plus Voir moins",
+            "Notre-Dame n’est pas le décor du quinquennat d’Emmanuel Macron. C’est un monument de notre histoire, pas un terrain d’expérimentation pour sa mise en scène personnelle !",
+            "La justice doit être rendue avec sérénité ! Insupportable violence contre Vincent Bolloré au sein même d’un palais de justice. Jusqu’où va dériver notre pays ?",
+            "Six vitraux historiques qui ont traversé les siècles et résisté à l’incendie vont être déposés pour satisfaire une ambition présidentielle.",
+            "La famille de Morgane mérite des réponses. Toute la lumière doit être faite sur cette défaillance et les responsabilités établies.",
+            "Qui peut croire aux nouvelles promesses de Sébastien Lecornu, puisqu’il ne sera plus là à partir du 2 mai pour les appliquer ?",
+            "Voir les commentaires Like reaction Love reaction Sad reaction Angry reaction Reactions: 324 Partages : 80 Commentaires : 35",
+            "Voir les commentaires Like reaction Love reaction Haha reaction Angry reaction Reactions: 74 Partages : 27 Commentaires : 8",
+            "Organiser un débat sur la liberté d’informer tout en écartant certains candidats à la présidentielle : il fallait oser !",
+            "Oui nous ferons tout pour que la mort de votre fils ne reste pas qu’un « fait divers ». ... Voir plus Voir moins",
+            "Emmanuel Macron veut laisser sa signature sur Notre-Dame, quitte à effacer celle de Viollet-le-Duc !",
+            "Présidentielle 2027 : suivez en direct le grand oral de 8 candidats sur leur rapport à la presse",
+            "Présidentielle : « Je me présente car mon pays est en danger de mort ! · RTL, 27/11/2026",
+            "Participez à la campagne présidentielle : dons.dupontaignan.fr ... Voir plus Voir moins",
+            "Ces paroles du père de Valentin, 22 ans, poignardé à mort à Nîmes, sont déchirantes.",
+            "Les Français ont le droit d’entendre toutes les voix et de choisir librement.",
+            "www.debout-la-france.fr/projet/instruction-publique/ ... Voir plus Voir moins",
+            "LA LIBERTÉ D’INFORMER C’EST PERMETTRE À TOUT LE MONDE DE S’EXPRIMER !"
+          ]
+        }
+      ],
+      "new_pages": []
+    },
+    "le-pen": {
+      "changed_pages": [],
+      "new_pages": [
+        {
+          "url": "https://marinelepen.com/actualites/discours-de-marine-le-pen-a-rome",
+          "first_seen": "2026-12-08"
+        }
+      ]
+    },
+    "lisnard": {
+      "changed_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": [
+            "Prochains rendez-vous : Gold Coast (australie), Avignon, Agneaux et Pointe-Noire (congo)"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 10,
+          "added": [
+            "Patrick Robillard, référent Nouvelle Énergie Gironde, vous invite à un afterwork, l occasion d échanger sur l actualité politique et celle de David Lisnard. Mardi 8 décembre à 18h30, au Taillan-Médoc Établissement Hestau, 85 avenue de Soulac Infos et contact : gironde@unenouvelleenergie.fr",
+            "Nouvelle Énergie Vaucluse vous invite à une réunion publique à Avignon, l occasion d échanger sur l actualité politique et celle de David Lisnard. Mardi 8 décembre, 18h, à Avignon Brasserie du MIN, 135 avenue Pierre Semard",
+            "Hervé Morin, porte-parole de Nouvelle Énergie, vous invite à une réunion publique de soutien à David Lisnard pour 2027. Mardi 8 décembre, 18h, à Agneaux Salle des fêtes d Agneaux, rue de la Petite Falaise, 50180 Agneaux",
+            "Nouvelle Énergie Australie vous invite à un afterwork sur la Gold Coast. Mardi 8 décembre à 18h (heure de la Gold Coast) Room81, Sofitel Gold Coast, 81 Surf Parade, Broadbeach RSVP : australie.nouvelleenergie@proton.me",
+            "AFTERWORK NOUVELLE ÉNERGIE GIRONDE : LE TAILLAN-MÉDOC",
+            "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE VAUCLUSE : AVIGNON",
+            "Room81 – Sofitel Gold Coast, Gold Coast (Australie)",
+            "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE MANCHE : AGNEAUX",
+            "AFTERWORK NOUVELLE ÉNERGIE AUSTRALIE : GOLD COAST",
+            "Établissement Hestau, LE TAILLAN-MÉDOC, GIRONDE",
+            "Salle des fêtes d Agneaux, AGNEAUX, MANCHE"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 12,
+          "added": [
+            "À l’occasion du Congrès des maires de France, la Mairie de Cannes et l’Agglomération Cannes Lérins, présidées par David Lisnard, ont reçu le prix de l’Innovation écologique locale, décerné par le think tank « Écologie responsable », pour leur démarche pionnière en matière de réutilisation des eaux usées traitées.",
+            "Lundi 30 novembre, David Lisnard, maire de Cannes et président de l’Agglomération Cannes Lérins, a assisté, aux côtés des représentants d’Engie et de NGE, au baptême du microtunnelier destiné à relier la future centrale d’énergie marine de la Roseraie à la Méditerranée.",
+            "Une quarantaine de commerçants ont pris place dans le carreau Ouest rénové du marché Forville, nouvelle étape d’un chantier de 35 millions d’euros qui s’achèvera en 2028. Nice-Matin a suivi cette journée.",
+            "À l’approche des fêtes de fin d’année, David Lisnard a réceptionné au Centre communal d’action sociale (CCAS) un don de 896 kilos de clémentines corses destinées aux personnes fragiles et isolées.",
+            "Samedi 5 décembre, à Cannes, David Lisnard a présidé la cérémonie de la Journée nationale d’hommage aux morts pour la France pendant la guerre d’Algérie et les combats du Maroc et de la Tunisie.",
+            "Pour la quatrième année consécutive, la municipalité de Cannes, sous l’impulsion de David Lisnard, décroche la note maximale d’excellence financière (AAA, soit 20/20).",
+            "David Lisnard rend hommage aux morts pour la France en Afrique du Nord et aux familles de harkis",
+            "Cannes, première ville de France pour la qualité de sa gestion financière",
+            "Réutilisation des eaux usées : Cannes récompensée au niveau national",
+            "Noël solidaire : 896 kilos de clémentines pour les plus fragiles",
+            "Cannes : le réseau d’énergie marine franchit une nouvelle étape",
+            "« Le centre du monde, c’est le marché Forville »"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/cannes-premiere-ville-de-france-pour-la-qualite-de-sa-gestion-financiere/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/david-lisnard-rend-hommage-aux-morts-pour-la-france-en-afrique-du-nord-et-aux-familles-de-harkis/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/le-centre-du-monde-cest-le-marche-forville/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/cannes-le-reseau-denergie-marine-franchit-une-nouvelle-etape/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/reutilisation-des-eaux-usees-cannes-recompensee-au-niveau-national/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/noel-solidaire-896-kilos-de-clementines-pour-les-plus-fragiles/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-poissy-2026-12-15/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/entreprendre-dans-les-vosges-remunerer-recruter-et-transmettre-la-bresse-2026-12-14/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/soiree-thematique-ia-et-genz-paris-2026-12-16/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/petit-dejeuner-jeunes-energies-rouennais-rouen-2026-12-12/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-balagne-calvi-2026-12-16/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-sur-le-projet-economique-vouziers-2026-12-15/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/soiree-nouvelle-energie-gironde-a-gradignan-2026-12-16/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/reunion-des-sympathisants-de-david-lisnard-salies-de-bearn-2026-12-16/",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-adherents-et-sympathisants-savines-le-lac-et-alentours-2026-12-14/",
+          "first_seen": "2026-12-08"
+        }
+      ]
+    },
+    "melenchon": {
+      "changed_pages": [
+        {
+          "url": "https://lafranceinsoumise.fr/actualites/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": [
+            "2017-2027 : 10 années de dérive autoritaire de Macron"
+          ]
+        }
+      ],
+      "new_pages": []
+    },
+    "philippe": {
+      "changed_pages": [
+        {
+          "url": "https://www.edouardphilippe.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": [
+            "« J’ai passé l’âge d’avoir peur d’être moi-même » 8 déc. « En santé, ceux qui promettent de dépenser moins racontent des craques » 28 nov. Maires et élus locaux, j’ai besoin de vous ! 29 nov. Rompre avec ce qui ne marche pas et conserver ce qui est essentiel. 29 nov. Ton école sera chouette demain Charlie ! 28 nov."
+          ]
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 3,
+          "added": [
+            "Grand oral de l’Association de la presse présidentielle · 7 déc. 2026 Cérémonie d’hommage national aux victimes de l’attentat terroriste survenu à Trappes et à La Verrière · 4 déc. 2026 Débat sur l’IA · 4 déc. 2026 Ajaccio (Corse-du-Sud) · 4 déc. 2026 France industrie · 2 déc. 2026 Saclay et Massy (Essonne) · 30 nov. 2026 Saint-Lô (La Manche) · 27 nov. 2026 Soirée des maires et élus locaux · 25 no",
+            "25 nov. La grande soirée des maires et des élus locaux : plus de 1 000 maires et élus réunis autour d’Édouard Philippe Le mercredi 25 novembre, en marge du 108e Congrès des maires et des présidents d’intercommunalité de France, Édouard Philippe a réuni plus de 1 000 maires et élus locaux venus de toute la France, pour la troisième année consécutive. Édouard Philippe a lancé un grand appel à la mob",
+            "24 nov. Salon des maires : Édouard Philippe entouré d’élus de terrain qui font sa campagne Le mardi 24 novembre, Édouard Philippe a parcouru le Salon des maires et des collectivités locales, dans le cadre du 108e Congrès des maires et des présidents d’intercommunalité de France. Il est allé à la rencontre de ceux qui œuvrent aux côtés des maires et des élus municipaux sur la santé, le logement, l’",
+            "24 nov. Outre-mer : Édouard Philippe réunit plus de 80 élus locaux ultramarins en marge du Congrès des maires Le mardi 24 novembre, Édouard Philippe a réuni plus de 80 élus de tous les territoires d’outre-mer lors d’un petit-déjeuner organisé en marge du Congrès des maires. Il a présenté trois priorités pour le prochain quinquennat que sont la sécurité face au narcotrafic, la lutte contre la vie c",
+            "25 novembre 2026 La grande soirée des maires et des élus locaux : plus de 1 000 maires et élus réunis autour d’Édouard Philippe",
+            "9 photos Cérémonie d’hommage national aux victimes de l’attentat terroriste survenu à Trappes et à La Verrière 4 déc. 2026",
+            "Cérémonie d’hommage national aux victimes de l’attentat terroriste survenu à Trappes et à La Verrière",
+            "24 novembre 2026 Salon des maires : Édouard Philippe entouré d’élus de terrain qui font sa campagne",
+            "7 photos Grand oral de l’Association de la presse présidentielle 7 déc. 2026",
+            "Grand oral de l’Association de la presse présidentielle",
+            "5 photos Ajaccio (Corse-du-Sud) 4 déc. 2026"
+          ]
+        }
+      ],
+      "new_pages": []
+    },
+    "roussel": {
+      "changed_pages": [
+        {
+          "url": "https://www.fabienroussel2027.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 7,
+          "added": [
+            "Au lendemain de son meeting d'Avion, Fabien Roussel était l'invité du Face-à-Face de la matinale de BFMTV et RMC. Il a rappelé sa proposition de porter le SMIC à 2 200 euros brut et d'indexer tous les salaires sur les prix. Pour baisser de 30% les factures, il a proposé de ramener la TVA sur le gaz et l'électricité de 20% à 5,5%, de réduire les taxes sur l'essence et de créer un pôle public de l'é",
+            "Fabien Roussel a tenu son premier grand meeting de campagne à Avion, dans le bassin minier où il est né, devant plus de 3 000 personnes. Sur ces terres où le RN progresse, il s'est adressé directement aux électeurs tentés par l'extrême droite : « Je partage votre colère et votre envie de changement ». Il a rappelé que le RN comptait 120 députés et se présentait comme le premier parti de France dep",
+            "Fabien Roussel a détaillé les votes du RN à l'Assemblée nationale : contre l'indexation des salaires sur l'inflation, contre le dégel du point d'indice des fonctionnaires. « Le RN prétend agir au nom du peuple, mais vote comme le Medef », a-t-il résumé. Il a fait de la vie chère le premier combat de sa campagne, pour renouer avec une France où le travail permet de vivre dignement. Il a dénoncé 900",
+            "Invité du 20h de France 2, puis de franceinfo, Fabien Roussel a rappelé qu'il sera présent sur la ligne de départ de l'élection présidentielle. Il a indiqué vouloir s'adresser au monde du travail, aux abstentionnistes et à celles et ceux qui envisagent de voter RN. Il leur avait écrit deux jours plus tôt, et il a voulu leur parler de la vie chère, de l'emploi industriel et des services publics.",
+            "Fabien Roussel a rappelé sa proposition d'un SMIC à 2 200 euros brut, la hausse des salaires et des pensions, et le retour de l'indexation des salaires sur les prix. Sur l'énergie, il a expliqué vouloir nationaliser TotalEnergies et créer avec EDF et Engie un grand pôle public pour reprendre la main sur les prix. Il a détaillé le dispositif de nationalisation.",
+            "Invité dans la matinale de BFMTV et RMC, Fabien Roussel a défendu les salaires et une énergie moins chère",
+            "Au 20h de France 2, Fabien Roussel a défendu les salaires et la nationalisation de TotalEnergies",
+            "À Avion, Fabien Roussel a réuni plus de 3 000 personnes pour son premier meeting national"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/MV7Nj0WcUIi8nG3s2Mx5R/a-avion-fabien-roussel-a-reuni-plus-de-3-000-personnes-pour-son-premier-meeting-national",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/146G52Hz1TV0AvwayAXOG5/au-20h-de-france-2-fabien-roussel-a-defendu-les-salaires-et-la-nationalisation-de-totalenergies",
+          "first_seen": "2026-12-08"
+        },
+        {
+          "url": "https://www.pcf.fr/alerte_souverainete_et_integrite_cuba",
+          "first_seen": "2026-12-08"
+        }
+      ]
+    },
+    "zemmour": {
+      "changed_pages": [
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.parti-reconquete.fr/#actualites",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 13,
+          "added": [
+            "Quand vous dites qu’Eric Zemmour ou Jordan Bardella ont été « chahutés », vous minimisez la violence qu’ils ont subie à cause de l’extrême gauche. Faites attention aux mots que vous employez sur vos médias. Avec l’extrême gauche, est-ce que vous croyez qu’ils vont vous épargner ? Non, vous serez les prochains !",
+            "J’ai été journaliste pendant 30 ans. Je suis pour la liberté de la presse et pour la liberté d’expression. Depuis 5 ans, je suis le seul candidat, avec le seul parti, à accepter tous les journalistes, même les plus vindicatifs à mon égard. Seuls les antifas qui viennent casser et nous agresser sont refusés.",
+            "Je le dis aux médias sur le plateau de BFM : ne cédez pas un centimètre face à Jean-Luc Mélenchon. Il veut vous tétaniser. C’est une stratégie électorale pour vous empêcher de dire la vérité sur lui. Ne vous laissez pas intimider.",
+            "Monsieur Guedj m’attaque sur mon groupe européen. Voyons avec qui siège le Parti socialiste de Monsieur Guedj. Des négationnistes, des antisémites, des racistes, des corrompus… ⤴️",
+            "Jérôme Guedj prétend que je « surestime » les aides sociales que les Français versent aux étrangers. Mais étonnamment, il ne connaît pas un seul chiffre. Édifiant ! 😂⬆️",
+            "À tout de suite sur BFMTV, à 21h30 ! Promis, cette fois-ci, il n’y aura pas de cellule psychologique. 😉",
+            "J’ai été journaliste 30 ans. Je suis pour la liberté de la presse et pour la liberté d’expression.",
+            "En France, il vaut mieux défendre le Hamas que refuser de marier un clandestin.",
+            "Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central",
+            "Voyons quelles sont les fréquentations du Parti Socialiste 🧐",
+            "Des paysans français sont morts pour le droit de propriété.",
+            "Belle fête de l’Immaculée Conception à tous.",
+            "Il ne faut rien céder à Jean-Luc Mélenchon !",
+            "Mon message aux rédactions de France ! 🤯",
+            "Sarah Knafo face à BFMTV et Jérôme Guedj.",
+            "L’extrême gauche veut empêcher le débat !"
+          ]
+        },
+        {
+          "url": "https://www.parti-reconquete.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 13,
+          "added": [
+            "Quand vous dites qu’Eric Zemmour ou Jordan Bardella ont été « chahutés », vous minimisez la violence qu’ils ont subie à cause de l’extrême gauche. Faites attention aux mots que vous employez sur vos médias. Avec l’extrême gauche, est-ce que vous croyez qu’ils vont vous épargner ? Non, vous serez les prochains !",
+            "J’ai été journaliste pendant 30 ans. Je suis pour la liberté de la presse et pour la liberté d’expression. Depuis 5 ans, je suis le seul candidat, avec le seul parti, à accepter tous les journalistes, même les plus vindicatifs à mon égard. Seuls les antifas qui viennent casser et nous agresser sont refusés.",
+            "Je le dis aux médias sur le plateau de BFM : ne cédez pas un centimètre face à Jean-Luc Mélenchon. Il veut vous tétaniser. C’est une stratégie électorale pour vous empêcher de dire la vérité sur lui. Ne vous laissez pas intimider.",
+            "Monsieur Guedj m’attaque sur mon groupe européen. Voyons avec qui siège le Parti socialiste de Monsieur Guedj. Des négationnistes, des antisémites, des racistes, des corrompus… ⤴️",
+            "Jérôme Guedj prétend que je « surestime » les aides sociales que les Français versent aux étrangers. Mais étonnamment, il ne connaît pas un seul chiffre. Édifiant ! 😂⬆️",
+            "À tout de suite sur BFMTV, à 21h30 ! Promis, cette fois-ci, il n’y aura pas de cellule psychologique. 😉",
+            "J’ai été journaliste 30 ans. Je suis pour la liberté de la presse et pour la liberté d’expression.",
+            "En France, il vaut mieux défendre le Hamas que refuser de marier un clandestin.",
+            "Éric Zemmour sur LCP : David Lisnard est le candidat du bloc central",
+            "Voyons quelles sont les fréquentations du Parti Socialiste 🧐",
+            "Des paysans français sont morts pour le droit de propriété.",
+            "Belle fête de l’Immaculée Conception à tous.",
+            "Il ne faut rien céder à Jean-Luc Mélenchon !",
+            "Mon message aux rédactions de France ! 🤯",
+            "Sarah Knafo face à BFMTV et Jérôme Guedj.",
+            "L’extrême gauche veut empêcher le débat !"
+          ]
+        },
+        {
+          "url": "https://www.budget2027.fr/",
+          "changed_at": "2026-12-08",
+          "removed_blocks": 27,
+          "added": [
+            "Sur les 312 milliards d’économies, 32 milliards financent ce qui doit l’être : la défense, la santé, la sécurité, l’école, les petites communes et l’outre-mer.",
+            "Les Français ont trop payé. Il est temps de dépenser moins pour taxer moins. 20 mesures d’économies, chiffrées une à une, pour l’année 2032.",
+            "Faites défiler : chaque mesure s’ajoute au compteur. Montants en milliards d’euros, pour l’année 2032.",
+            "280 milliards de dépenses en moins 140 pour baisser les impôts + 140 pour résorber le déficit",
+            "Réforme de l’enseignement supérieur et de la formation professionnelle.",
+            "Prestations sociales non contributives réservées aux Français.",
+            "280 milliards de dépenses en moins : le plan de Sarah Knafo",
+            "Recentrage des collectivités locales sur leurs compétences.",
+            "Baisse des dépenses annoncée, en milliards d’euros par an.",
+            "Gains de productivité grâce à l’intelligence artificielle.",
+            "Retour au budget de l’Union européenne d’avant le Covid.",
+            "Retrait des aides sociales aux délinquants et criminels.",
+            "Fin du soutien public aux énergies renouvelables.",
+            "Suppression d’agences et d’opérateurs de l’État.",
+            "Suppression de l’aide publique au développement.",
+            "Suppression de 800 000 postes d’agents publics.",
+            "Autres économies sur l’immigration et l’asile.",
+            "Voir les 20 mesures Le bilan en un coup d’œil",
+            "Immigration, Europe et aide au développement",
+            "Partager sur X Facebook WhatsApp Telegram",
+            "L’État, ses agences et les collectivités",
+            "En milliards d’euros, pour l’année 2032."
+          ]
+        }
+      ],
+      "new_pages": []
+    }
+  }
 }
