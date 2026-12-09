@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-09",
+  "routine": "votes",
+  "reperage": {
+    "commande": "npm run votes-candidates (après rafraîchissement de l'index par npm run fetch-votes)",
+    "periode": "scrutins postérieurs au 2026-12-01, dernier scrutin indexé : 2026-12-07",
+    "candidats": 0,
+    "ajoutes": [],
+    "ecartes": []
+  },
+  "explications": {
+    "publiees": [],
+    "rejetees": [],
+    "remarque": "Aucun scrutin ajouté ; les 118 scrutins de la sélection ont tous une explication. Camps restés vides déjà notés au journal du 2026-12-02 (votes individuels, absence de sources) ; pas de nouvelle collecte cette semaine."
+  },
+  "suivi": "research/votes/suivi.json : last_checked 2026-12-01 → 2026-12-07"
+}
