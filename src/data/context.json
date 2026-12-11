@@ -1,5 +1,5 @@
 {
-  "checked": "2026-12-04",
+  "checked": "2026-12-11",
   "themes": {
     "economie": [
       { "label": "Dette publique", "value": "119,0 % du PIB", "detail": "3 595,5 Md€ fin juin 2026.", "date": "2026-09-29", "source_label": "Insee – Dette trimestrielle de Maastricht, 2e trimestre 2026", "source_url": "https://www.insee.fr/fr/statistiques/9053525" },
@@ -35,7 +35,7 @@
       { "label": "Ménages en attente d'un logement social", "value": "2,87 millions", "detail": "Fin juin 2025, selon l'Union sociale pour l'habitat (fédération des organismes HLM).", "date": "2025", "source_label": "Banque des Territoires – Logement social : des millions de demandeurs toujours en attente", "source_url": "https://www.banquedesterritoires.fr/logement-social-plus-dattributions-en-2025-mais-des-millions-de-demandeurs-toujours-en-attente" }
     ],
     "sante": [
-      { "label": "Médecins en activité", "value": "237 200", "detail": "Au 1er janvier 2025, dont 100 000 généralistes (+1 % sur un an, après une baisse continue depuis 2018).", "date": "2025-07-28", "source_label": "DREES – 237 200 médecins en activité au 1er janvier 2025", "source_url": "https://drees.solidarites-sante.gouv.fr/jeux-de-donnees/jeux-de-donnees/237-200-medecins-sont-en-activite-en-france-au-1er-janvier-2025" }
+      { "label": "Médecins en activité", "value": "242 200", "detail": "Au 1er janvier 2026, soit 5 000 de plus qu'un an auparavant, dont 101 000 généralistes (+1,0 % sur un an).", "date": "2026-07-02", "source_label": "DREES – Démographie des professionnels de santé au 1er janvier 2026 (02/07/2026)", "source_url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260702-demographie-des-professionnels-de-sante-au-1er-janvier-2026" }
     ],
     "education": [
       { "label": "Élèves dans le second degré", "value": "5,62 millions", "detail": "Collèges et lycées, rentrée 2025 ; les effectifs baissent avec la démographie.", "date": "2026", "source_label": "DEPP – L'éducation nationale en chiffres, édition 2026", "source_url": "https://www.education.gouv.fr/depp/l-education-nationale-en-chiffres-edition-2026-505326" },

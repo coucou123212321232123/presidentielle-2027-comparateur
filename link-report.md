@@ -1,14 +1,14 @@
 # Rapport de vérification des liens
 
-Généré le 2026-12-07 à 05:14 UTC — 674 URL uniques testées.
+Généré le 2026-12-11 à 05:19 UTC — 674 URL uniques testées.
 
 | Résultat | Nombre |
 |---|---|
-| ✅ OK | 576 |
-| ↪️ Redirection vers une page valide | 27 |
-| 🛡️ Bloqué par une protection anti-robot (non compté comme cassé) | 59 |
-| ❌ Cassé / timeout / erreur | 12 |
-| 🗄️ dont avec copie archivée (bascule automatique) | 10 |
+| ✅ OK | 569 |
+| ↪️ Redirection vers une page valide | 41 |
+| 🛡️ Bloqué par une protection anti-robot (non compté comme cassé) | 51 |
+| ❌ Cassé / timeout / erreur | 13 |
+| 🗄️ dont avec copie archivée (bascule automatique) | 11 |
 
 ## Liens cassés
 
@@ -24,12 +24,23 @@ Généré le 2026-12-07 à 05:14 UTC — 674 URL uniques testées.
 - https://rassemblementnational.fr/communiques/rencontre-des-entrepreneurs-de-france-du-medef-andre-rouge-met-en-valeur-le-programme-de-marine-le-pen-pour-les-outremers — broken (HTTP 307) → archive : https://web.archive.org/web/20261003112926/https://rassemblementnational.fr/communiques/rencontre-des-entrepreneurs-de-france-du-medef-andre-rouge-met-en-valeur-le-programme-de-marine-le-pen-pour-les-outremers — utilisé par : le-pen · livret outre_mer, mesure le-pen-outre_mer-01, mesure le-pen-outre_mer-02, mesure le-pen-outre_mer-03
 - https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-buralistes-de-france — broken (HTTP 307) → archive : https://web.archive.org/web/20261003112247/https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-buralistes-de-france — utilisé par : le-pen · livret securite, mesure le-pen-securite-03
 - https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-professionnels-de-limmobilier — broken (HTTP 307) → archive : https://web.archive.org/web/20261015072026/https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-professionnels-de-limmobilier — utilisé par : le-pen · livret logement, mesure le-pen-logement-02, mesure le-pen-logement-03, mesure le-pen-logement-04
+- https://www.pcf.fr/cahiers_thematiques — broken (HTTP 404) → archive : https://web.archive.org/web/20261002210122/https://www.pcf.fr/cahiers_thematiques — utilisé par : roussel · source fiche
 
 ## Redirections
 
-- https://agreste.agriculture.gouv.fr/agreste-web/disaron/Pri2213/detail/ — → https://agreste.agriculture.gouv.fr/agreste-web/common/error.xhtml — utilisé par : contexte agriculture · Exploitations agricoles, contexte agriculture · Surface moyenne d'une exploitation
-- https://drees.solidarites-sante.gouv.fr/jeux-de-donnees/jeux-de-donnees/237-200-medecins-sont-en-activite-en-france-au-1er-janvier-2025 — → https://drees.solidarites-sante.gouv.fr/jeux-de-donnees/250728-DATA-demographie-des-medecins — utilisé par : contexte sante · Médecins en activité
+- https://attalpresident.fr/programme/dette-de-letat — → https://attalpresident.fr/programme/urgences/resorber-la-dette-publique — utilisé par : attal · livret fiscalite
+- https://attalpresident.fr/programme/dette-ecologique — → https://attalpresident.fr/programme/urgences/et-la-dette-climatique — utilisé par : attal · livret ecologie
+- https://attalpresident.fr/programme/education — → https://attalpresident.fr/programme/urgences/refonder-l-ecole — utilisé par : attal · livret education, mesure attal-education-02
+- https://attalpresident.fr/programme/frontieres — → https://attalpresident.fr/programme/france-puissante — utilisé par : attal · livret immigration, mesure attal-immigration-03, mesure attal-economie-03
+- https://attalpresident.fr/programme/intelligence-artificielle — → https://attalpresident.fr/programme/france-puissante/mettre-l-ia-au-service — utilisé par : attal · livret numerique
+- https://attalpresident.fr/programme/travail-salaires — → https://attalpresident.fr/programme/urgences/augmenter-les-salaires — utilisé par : attal · livret emploi, mesure attal-emploi-02, mesure attal-emploi-03, mesure attal-famille-02
 - https://fr.euronews.com/my-europe/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc — → https://fr.euronews.com/2026/08/30/presidentielle-2027-dominique-de-villepin-presque-candidat-olivier-faure-a-la-primaire-soc — utilisé par : villepin · source fiche
+- https://marinetondelier.fr — → https://www.pourlecologie.fr/ — utilisé par : tondelier · site, tondelier · slogan, tondelier · source fiche
+- https://marinetondelier.fr/blog/drogues-tabac-sante-publique — → https://www.pourlecologie.fr/blog/drogues-tabac-sante-publique — utilisé par : mesure tondelier-securite-07
+- https://marinetondelier.fr/carnets-de-doctrine — → https://www.pourlecologie.fr/carnets-de-doctrine — utilisé par : tondelier · source fiche
+- https://marinetondelier.fr/dossiers-actu — → https://www.pourlecologie.fr/dossiers-actu — utilisé par : tondelier · source fiche
+- https://marinetondelier.fr/journal-de-campagne — → https://www.pourlecologie.fr/journal-de-campagne — utilisé par : tondelier · actualités
+- https://marinetondelier.fr/livrets-thematiques — → https://www.pourlecologie.fr/livrets-thematiques — utilisé par : tondelier · source fiche
 - https://marinetondelier.fr/s/25-09-plan-de-sortie-de-crise.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6aac7152a42e0d223e2a8b8c/1789686098492/25-09-plan-de-sortie-de-crise.pdf — utilisé par : tondelier · livret fiscalite
 - https://marinetondelier.fr/s/CARNET-DE-DOCTRINE-INTERNATIONAL.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a9675934d5f917877a2f992/1788245395719/CARNET+DE+DOCTRINE+INTERNATIONAL.pdf — utilisé par : tondelier · livret international
 - https://marinetondelier.fr/s/Carnet-numerique.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a8c39d6cab8e9398cded148/1787574742559/Carnet+numerique.pdf — utilisé par : tondelier · livret numerique
@@ -45,14 +56,18 @@ Généré le 2026-12-07 à 05:14 UTC — 674 URL uniques testées.
 - https://marinetondelier.fr/s/Livret-sante-reproductive.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6aa24d04c42f6c2763722619/1789021444206/Livret+sante+reproductive.pdf — utilisé par : tondelier · livret sante
 - https://marinetondelier.fr/s/Livret-solitude.pdf — → https://static1.squarespace.com/static/68b9a0c719c7a969b63b8a1a/t/6a3bf195a27b071de7a6a7aa/1782313365400/Livret+solitude.pdf — utilisé par : tondelier · livret famille
 - https://melenchon2027.fr/programme2025/livre/ — → https://melenchon2027.fr/programme/livre/ — utilisé par : melenchon · source fiche
-- https://www.defense-92.fr/politique/presidentielle-2027-bruno-retailleau-presente-a-nanterre-son-plan-durgence-contre-les-trafics-87292 — → https://www.defense-92.fr/wp-admin/install.php — utilisé par : mesure retailleau-securite-02
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-attentive-a-ses-enfants — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret education, mesure philippe-logement-01, mesure philippe-education-01, mesure philippe-education-02, mesure philippe-education-03, mesure philippe-education-04, mesure philippe-famille-02, mesure philippe-famille-03, mesure philippe-fiscalite-04, mesure philippe-sante-04, mesure philippe-education-05, mesure philippe-education-06, mesure philippe-education-07, mesure philippe-education-08, mesure philippe-education-09, mesure philippe-famille-04, mesure philippe-famille-05
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-conquerante — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret ecologie, mesure philippe-energie-01, mesure philippe-ecologie-01, chiffrage philippe-ecologie-01, mesure philippe-ecologie-02, mesure philippe-ecologie-03, mesure philippe-agriculture-03, mesure philippe-numerique-01, mesure philippe-numerique-02, mesure philippe-numerique-03, mesure philippe-economie-05, mesure philippe-energie-02, mesure philippe-ecologie-04, mesure philippe-ecologie-05, mesure philippe-ecologie-07, mesure philippe-ecologie-08
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-prospere — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret economie, mesure philippe-economie-01, mesure philippe-economie-02, mesure philippe-fiscalite-01, chiffrage philippe-fiscalite-01, mesure philippe-emploi-02, mesure philippe-emploi-03, mesure philippe-retraites-01, mesure philippe-retraites-02, mesure philippe-retraites-03, mesure philippe-agriculture-01, mesure philippe-agriculture-02, mesure philippe-sante-01, mesure philippe-institutions-02, mesure philippe-europe-01, mesure philippe-europe-02, mesure philippe-europe-03, mesure philippe-services_publics-01, mesure philippe-services_publics-02, mesure philippe-economie-03, mesure philippe-emploi-04, chiffrage philippe
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret securite, mesure philippe-securite-01, mesure philippe-securite-02, mesure philippe-securite-03, mesure philippe-securite-04, mesure philippe-immigration-02, mesure philippe-immigration-03, mesure philippe-immigration-04, mesure philippe-international-02, mesure philippe-international-03, mesure philippe-outre_mer-01, mesure philippe-outre_mer-02, mesure philippe-outre_mer-03, mesure philippe-securite-05, mesure philippe-securite-06, mesure philippe-securite-07, mesure philippe-securite-08, mesure philippe-immigration-05, mesure philippe-immigration-06, mesure philippe-immigration-07
+- https://www.facebook.com/BrunoRetailleau — → https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2FBrunoRetailleau — utilisé par : retailleau · Facebook
+- https://www.facebook.com/nicolasdupontaignan/ — → https://www.facebook.com/login/?next=https%3A%2F%2Fwww.facebook.com%2Fnicolasdupontaignan%2F — utilisé par : dupont-aignan · Facebook
 - https://www.ici.fr/infos/politique/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318 — → https://www.ici.fr/auvergne-rhone-alpes/drome-26/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318 — utilisé par : arthaud · statut, arthaud · source fiche
 - https://www.lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871 — → https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871 — utilisé par : zemmour · source fiche
+- https://www.linkedin.com/in/raphaelglucksmann/ — → https://www.linkedin.com/in/raphaelglucksmann — utilisé par : glucksmann · LinkedIn
+- https://www.pcf.fr/actualites — → https://www.pcf.fr/posts — utilisé par : roussel · actualités
 - https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027 — → https://www.publicsenat.fr/actualites/politique/https-www-publicsenat-fr-actualites-politique-je-serai-le-president-de-lordre-de-la-justice-et-de-la-fierte-francaise-bruno-retailleau-se-declare-candidat-a-la-presidentielle-de-2027 — utilisé par : retailleau · source fiche
+- https://www.youtube.com/watch?v=DhtIKLvqZqE — → https://www.youtube.com/shorts/DhtIKLvqZqE — utilisé par : mesure zemmour-education-05
 - https://x.com/dupontaignan/ — → https://x.com/dupontaignan — utilisé par : dupont-aignan · X
 
 ## Non vérifiables automatiquement
@@ -76,24 +91,21 @@ Généré le 2026-12-07 à 05:14 UTC — 674 URL uniques testées.
 - https://www.europe1.fr/politique/budget-2027-marine-le-pen-promet-140-milliards-deuros-nets-deconomies-dici-2032-pour-eviter-a-la-france-le-defaut-de-paiement-1126400 — HTTP 403 — utilisé par : le-pen · source fiche, mesure le-pen-economie-03, chiffrage le-pen-economie-03, mesure le-pen-retraites-02, mesure le-pen-ecologie-01, mesure le-pen-institutions-03, chiffrage le-pen
 - https://www.europe1.fr/politique/presidentielle-2027-eric-zemmour-appelle-a-un-vote-du-sursaut-lors-de-son-discours-de-rentree-1075178 — HTTP 403 — utilisé par : mesure zemmour-energie-01, mesure zemmour-numerique-01
 - https://www.europe1.fr/politique/presidentielle-2027-pour-eric-zemmour-sa-candidature-a-lelysee-na-jamais-fait-lobjet-du-moindre-doute-1054310 — HTTP 403 — utilisé par : mesure zemmour-immigration-03
-- https://www.facebook.com/BrunoRetailleau — HTTP 400 — utilisé par : retailleau · Facebook
 - https://www.facebook.com/edouardphilippelh — HTTP 400 — utilisé par : philippe · Facebook
 - https://www.facebook.com/GabrielAttal — HTTP 400 — utilisé par : attal · Facebook
 - https://www.facebook.com/lafrancehumaniste/ — HTTP 400 — utilisé par : villepin · Facebook
 - https://www.facebook.com/nathaliearthaud — HTTP 400 — utilisé par : arthaud · Facebook
-- https://www.facebook.com/nicolasdupontaignan/ — HTTP 400 — utilisé par : dupont-aignan · Facebook
 - https://www.facebook.com/Nouv.Energie — HTTP 400 — utilisé par : lisnard · Facebook
 - https://www.facebook.com/Particommuniste/ — HTTP 400 — utilisé par : roussel · Facebook (PCF)
 - https://www.facebook.com/raphaelglucksmann/ — HTTP 400 — utilisé par : glucksmann · Facebook
 - https://www.facebook.com/xavierbertrand02 — HTTP 400 — utilisé par : bertrand · Facebook
 - https://www.facebook.com/ZemmourEric/ — HTTP 400 — utilisé par : zemmour · Facebook
-- https://www.franceinfo.fr/elections/presidentielle/les-emmerdes-commencent-les-huit-defis-que-raphael-glucksmann-va-devoir-relever-apres-sa-victoire-a-la-primaire-de-la-gauche_8234041.html — HTTP 403 — utilisé par : glucksmann · source fiche
-- https://www.franceinfo.fr/politique/front-national/presidentielle-si-le-rassemblement-national-accede-au-pouvoir-la-cgt-n-aura-plus-de-subventions-assure-sebastien-chenu_8253898.html — HTTP 403 — utilisé par : le-pen · source fiche
 - https://www.francetvinfo.fr/politique/nicolas-dupont-aignan/le-souverainiste-nicolas-dupont-aignan-se-lance-pour-la-4e-fois-dans-la-course-a-l-elysee_7118136.html — HTTP 403 — utilisé par : dupont-aignan · source fiche
 - https://www.immigration.interieur.gouv.fr/actualites/communiques/publication-des-chiffres-provisoires-de-limmigration-pour-lannee-2025 — HTTP 403 — utilisé par : contexte immigration · Éloignements d'étrangers
 - https://www.immigration.interieur.gouv.fr/documentation/etudes-et-statistiques/titres-de-sejour-en-2025-protections-subsidiaires-ont-plus-que-double.html — HTTP 403 — utilisé par : contexte immigration · Premiers titres de séjour délivrés
 - https://www.immigration.interieur.gouv.fr/publications/chiffres-de-limmigration-en-france/demandes-dasile-pour-lannee-2025 — HTTP 403 — utilisé par : contexte immigration · Demandes d'asile à l'Ofpra
 - https://www.instagram.com/bruno_retailleau — HTTP 429 — utilisé par : retailleau · Instagram
+- https://www.instagram.com/dupontaignan/ — HTTP 429 — utilisé par : dupont-aignan · Instagram
 - https://www.instagram.com/edouardphilippelh/ — HTTP 429 — utilisé par : philippe · Instagram
 - https://www.instagram.com/ericzemmour_/ — HTTP 429 — utilisé par : zemmour · Instagram
 - https://www.instagram.com/gabrielattal/ — HTTP 429 — utilisé par : attal · Instagram
@@ -106,13 +118,8 @@ Généré le 2026-12-07 à 05:14 UTC — 674 URL uniques testées.
 - https://www.instagram.com/pcfparticommunistefrancais — HTTP 429 — utilisé par : roussel · Instagram (PCF)
 - https://www.instagram.com/raphaelglucksmann/ — HTTP 429 — utilisé par : glucksmann · Instagram
 - https://www.instagram.com/xavier.bertrand/ — HTTP 429 — utilisé par : bertrand · Instagram
+- https://www.institutmontaigne.org/communiques-de-presse/presidentielle-2027-linstitut-montaigne-devoile-les-reperes-de-montaigne-25-recommandations-pour-la — HTTP 403 — utilisé par : évaluation Institut Montaigne
 - https://www.lefigaro.fr/politique/nicolas-dupont-aignan-se-declare-candidat-a-la-prochaine-election-presidentielle-20250308 — HTTP 403 — utilisé par : dupont-aignan · statut, dupont-aignan · source fiche
-- https://www.lejdd.fr/politique/emeutes-lyceennes-il-faut-en-finir-avec-lexcuse-de-minorite-martele-eric-zemmour-185988 — HTTP 403 — utilisé par : mesure zemmour-securite-01, mesure zemmour-securite-02, mesure zemmour-securite-03
-- https://www.lejdd.fr/politique/interdiction-du-voile-dans-lespace-public-eric-zemmour-abonde-dans-le-sens-du-rn-182307 — HTTP 403 — utilisé par : mesure zemmour-famille-01
-- https://www.lejdd.fr/politique/nunez-va-se-coucher-zemmour-exhorte-le-gouvernement-a-traiter-lalgerie-comme-un-pays-ennemi-163623 — HTTP 403 — utilisé par : mesure zemmour-international-01
 - https://www.lemonde.fr/politique/article/2026/04/10/presidentielle-dominique-de-villepin-se-veut-le-candidat-du-rassemblement-en-2027_6679080_823448.html — HTTP 403 — utilisé par : villepin · source fiche
 - https://www.linkedin.com/in/dupontaignan/ — HTTP 999 — utilisé par : dupont-aignan · LinkedIn
-- https://www.linkedin.com/in/raphaelglucksmann/ — HTTP 999 — utilisé par : glucksmann · LinkedIn
-- https://www.pcf.fr/actualites — HTTP 403 — utilisé par : roussel · actualités
-- https://www.pcf.fr/cahiers_thematiques — HTTP 403 — utilisé par : roussel · source fiche
 - https://www.tf1info.fr/politique/candidate-a-la-election-presidentielle-2027-marine-le-pen-rn-devoile-son-affiche-de-campagne-pour-la-france-la-renaissance-2451969.html — HTTP 403 — utilisé par : le-pen · slogan

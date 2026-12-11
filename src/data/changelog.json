@@ -752,5 +752,21 @@
         "text": "3 mesures ajoutées (places de prison, recouvrement des amendes, collège unique)."
       }
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "summary": "Élection et contexte : 1 chiffre de contexte actualisé, 1 débat ajouté et 1 débat reporté retiré du calendrier ; 1 proposition écartée.",
+    "accepted": 3,
+    "rejected": 1,
+    "changes": [
+      {
+        "candidate": "Chiffres de contexte",
+        "text": "Nombre de médecins en activité mis à jour (DREES, au 1er janvier 2026)."
+      },
+      {
+        "candidate": "Calendrier électoral",
+        "text": "Débat ajouté : débat sur l'intelligence artificielle, BFMTV, 4 décembre 2026. « Le Grand Oral de la Jeunesse » prévu le 7 décembre 2026 retiré : reporté au 15 janvier 2027 selon LCP."
+      }
+    ]
   }
 ]

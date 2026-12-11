@@ -1,0 +1,156 @@
+{
+  "date": "2026-12-11",
+  "routine": "election-contexte-chiffrages",
+  "results": "Étape R non applicable avant le 2027-04-18.",
+  "changes": [
+    {
+      "id": "context-medecins-2026",
+      "kind": "update_context",
+      "file": "src/data/context.json",
+      "theme": "sante",
+      "label": "Médecins en activité",
+      "data": {
+        "value": "242 200",
+        "detail": "Au 1er janvier 2026, soit 5 000 de plus qu'un an auparavant, dont 101 000 généralistes (+1,0 % sur un an).",
+        "date": "2026-07-02",
+        "source_label": "DREES – Démographie des professionnels de santé au 1er janvier 2026 (02/07/2026)",
+        "source_url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260702-demographie-des-professionnels-de-sante-au-1er-janvier-2026"
+      },
+      "previous": {
+        "value": "237 200",
+        "detail": "Au 1er janvier 2025, dont 100 000 généralistes (+1 % sur un an, après une baisse continue depuis 2018).",
+        "date": "2025-07-28"
+      },
+      "evidence": [
+        {
+          "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260702-demographie-des-professionnels-de-sante-au-1er-janvier-2026",
+          "excerpt": "242 200 médecins sont en activité en France au 1er janvier 2026"
+        },
+        {
+          "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260702-demographie-des-professionnels-de-sante-au-1er-janvier-2026",
+          "excerpt": "Au 1er janvier 2026, 101 000 médecins sont généralistes"
+        },
+        {
+          "url": "https://drees.solidarites-sante.gouv.fr/communique-de-presse-jeux-de-donnees/jeux-de-donnees/260702-demographie-des-professionnels-de-sante-au-1er-janvier-2026",
+          "excerpt": "L'effectif des premiers progresse de nouveau de + 1,0 % en un an"
+        }
+      ],
+      "reason": "La DREES a publié le 02/07/2026 l'effectif au 1er janvier 2026, plus récent que celui au 1er janvier 2025.",
+      "decision": "accepte"
+    },
+    {
+      "id": "debate-2026-12-04-ia",
+      "kind": "add_debate",
+      "file": "src/data/calendar.json",
+      "data": {
+        "date": "2026-12-04",
+        "time": "14:30",
+        "title": "Grand débat sur l'intelligence artificielle (sommet Adopt AI)",
+        "channels": [
+          "BFMTV"
+        ],
+        "participants": [
+          "attal",
+          "glucksmann",
+          "le-pen",
+          "philippe",
+          "retailleau"
+        ],
+        "others": [],
+        "note": "Au Grand Palais, à Paris, animé par Apolline de Malherbe (BFMTV) et Melissa Bell (CNN). Thèmes annoncés : effets de l'IA sur l'emploi, la compétitivité et la souveraineté.",
+        "source_label": "FrenchWeb – Présidentielle 2027 : David Lisnard et Jean-Luc Mélenchon absents du grand débat sur l'IA (03/12/2026)",
+        "source_url": "https://www.frenchweb.fr/breaking-news/presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-sur-l-ia/40be4f77-0787-4e72-92be-5a2436d3f37f"
+      },
+      "evidence": [
+        {
+          "url": "https://www.frenchweb.fr/breaking-news/presidentielle-2027-david-lisnard-et-jean-luc-melenchon-absents-du-grand-debat-sur-l-ia/40be4f77-0787-4e72-92be-5a2436d3f37f",
+          "excerpt": "vendredi 4 décembre au Grand Palais ; BFMTV en direct à partir de 14 h 30 ; Attal, Glucksmann, Le Pen, Philippe, Retailleau"
+        },
+        {
+          "url": "https://www.clubic.com/actualite-642916-quelle-ia-souveraine-veulent-les-candidats-a-la-presidentielle.html",
+          "excerpt": "réunis vendredi par BFMTV pour débattre d'intelligence artificielle (Clubic, 05/12/2026)"
+        }
+      ],
+      "reason": "Débat télévisé entre cinq candidats du comparateur, annoncé et rapporté par deux médias indépendants (FrenchWeb, Clubic).",
+      "decision": "accepte"
+    },
+    {
+      "id": "debate-2026-12-07-report",
+      "kind": "update_debate",
+      "file": "src/data/calendar.json",
+      "target": {
+        "date": "2026-12-07",
+        "title": "« Le Grand Oral de la Jeunesse » : débat entre candidats face aux étudiants"
+      },
+      "data": {
+        "date": "2027-01-15",
+        "time": null,
+        "title": "« Le Grand Oral de la Jeunesse » : débat entre candidats face aux étudiants",
+        "channels": [
+          "LCP-Assemblée nationale",
+          "Public Sénat"
+        ],
+        "participants": null,
+        "note": "Reporté du 7 décembre 2026 au 15 janvier 2027, à La Villette, « compte-tenu des contraintes d'agenda » selon le comité d'organisation. Organisé par des associations étudiantes (HEC Débats, Les Mardis de l'ESSEC, Tribunes ESCP, Dauphine Discussion Débat, Merídio). Liste des participants pas encore annoncée pour la nouvelle date.",
+        "source_label": "LCP – communiqué : les candidats face à la presse présidentielle, lundi 7 décembre (04/12/2026)",
+        "source_url": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en"
+      },
+      "evidence": [
+        {
+          "url": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en",
+          "excerpt": "Le Grand Oral de la Jeunesse est reporté au vendredi 15 janvier prochain à La Villette."
+        },
+        {
+          "url": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en",
+          "excerpt": "ne permettant pas de réunir l'ensemble des candidats ce lundi 7 décembre"
+        }
+      ],
+      "reason": "Débat reporté par l'organisateur (communiqué de la chaîne LCP du 04/12/2026) ; heure et participants de la nouvelle date non annoncés.",
+      "decision": "rejete",
+      "motif": "Critère 1 : la note (associations organisatrices, étudiants) et les chaînes pour la nouvelle date ne figurent pas dans le communiqué cité."
+    },
+    {
+      "id": "debate-2026-12-07-retrait",
+      "kind": "remove_debate",
+      "file": "src/data/calendar.json",
+      "target": {
+        "date": "2026-12-07",
+        "title": "« Le Grand Oral de la Jeunesse » : débat entre candidats face aux étudiants"
+      },
+      "evidence": [
+        {
+          "url": "https://lcp.fr/presse/communiques-de-presse/les-candidats-face-a-la-presse-presidentielle-lundi-7-decembre-en",
+          "excerpt": "Le Grand Oral de la Jeunesse est reporté au vendredi 15 janvier prochain à La Villette."
+        }
+      ],
+      "reason": "Variante de repli du changement rejeté : le débat annoncé pour le 7/12/2026 n'a pas eu lieu à cette date (reporté). Retrait de l'entrée ; la nouvelle date sera ajoutée quand chaînes et participants seront annoncés.",
+      "decision": "accepte"
+    }
+  ],
+  "hatvp": {
+    "result": "aucun changement",
+    "detail": "liste.csv téléchargée le 2026-12-11 : 9 candidats avec page (attal, bertrand, dupont-aignan, glucksmann, le-pen, lisnard, philippe, retailleau, ruffin), mêmes identifiants et mandats ; 9 fiches HTTP 200. Aucune page pour arthaud, melenchon, roussel, tondelier, villepin, zemmour. Type « president » : seulement Emmanuel Macron (2022)."
+  },
+  "context_not_proposed": "Inflation : résultats définitifs de novembre pas encore en ligne au moment de la collecte (annoncés le 11/12 à 8 h 45). Dette T3 : parution le 18/12. Détenus au 1er décembre : pas publié. Chômage localisé T3 : pas publié ; remarque : l'entrée « Chômage à La Réunion » affiche 19 % alors que la source (Insee, 18/09/2026) donne 18,8 % au T2 2026, à corriger par une relecture humaine ou à la prochaine parution. Citepa, HLM : rien de plus récent confirmé.",
+  "independent": {
+    "result": "aucun changement",
+    "detail": "Institut Montaigne (annoncé T1 2027) inchangé. iFRAP, OFCE, IPP, Fipeco, Terra Nova, Jean-Jaurès, Molinari, Rexecode, Cour des comptes : aucune évaluation complète annoncée ou publiée trouvée (recherches groupées, non exhaustives)."
+  },
+  "debates": {
+    "result": "2 changements proposés",
+    "detail": "Recherche « débat » menée pour chacun des 15 candidats. Grand Oral APP du 7/12 (LCP/Public Sénat) : entretiens individuels avec des journalistes, pas un débat, non retenu. Débat droite/centre du 12/01/2027 : proposé par une tribune de parlementaires, sans chaîne confirmée, non retenu. Propositions Philippe–Lisnard sans chaîne ni date : non retenues."
+  },
+  "interviews": {
+    "result": "non traité cette semaine",
+    "detail": "Hors périmètre de la consigne de cette routine (E.2 débats) ; « L'Heure de vérité » avec Édouard Philippe reste à vérifier."
+  },
+  "calendar": {
+    "result": "aucun changement",
+    "detail": "Aucun décret de convocation ni date officielle d'ouverture des parrainages ou de la campagne trouvés publiés (info.gouv.fr et elections.interieur.gouv.fr : HTTP 403)."
+  },
+  "parrainages": {
+    "result": "aucun changement",
+    "detail": "conseil-constitutionnel.fr : aucune page présidentielle 2027 ni fichier CSV ; source.json inchangé ; fetch-parrainages non lancé (csv_url null)."
+  },
+  "verification": "Contre-vérification par un sous-agent distinct (même modèle) : context-medecins-2026, debate-2026-12-04-ia et debate-2026-12-07-retrait acceptés ; debate-2026-12-07-report rejeté (critère 1). Bilan : 3 acceptés, 1 rejeté."
+}
