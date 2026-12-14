@@ -1529,5 +1529,19 @@
     "precision": "orientation_generale",
     "last_verified": "2026-12-07",
     "added": "2026-12-07"
+  },
+  {
+    "id": "philippe-logement-08",
+    "theme": "logement",
+    "title": "Construire 4 millions de logements de plus en dix ans",
+    "description": "Dans un entretien au Parisien, Édouard Philippe fixe l'objectif de construire 4 millions de logements de plus en dix ans, « grâce à des normes simplifiées et une fiscalité avantageuse », là où l'urgence à construire est la plus forte.",
+    "source_type": "declaration",
+    "source_title": "Le Parisien – Édouard Philippe fait du pouvoir d'achat une priorité (entretien du 15 novembre 2026, repris sur le site de campagne)",
+    "source_url": "https://www.edouardphilippe.fr/actualites/le-parisien-edouard-philippe-fait-du-pouvoir-d-achat-une-priorite",
+    "source_date": "2026-11-15",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
   }
 ]

@@ -1,0 +1,481 @@
+{
+  "date": "2026-12-14",
+  "routine": "candidats",
+  "status": "publie",
+  "signalements": [],
+  "proposals": [
+    {
+      "candidate": "attal",
+      "kind": "update_measure",
+      "data": {
+        "id": "attal-economie-01",
+        "theme": "economie",
+        "title": "« Droit au brut » : suppression de la CSG sur les 3 000 premiers euros bruts, jusqu'à +270 € nets par mois",
+        "description": "Supprimer la CSG sur les revenus d'activité, dans la limite des 3 000 premiers euros bruts de chaque salaire, pour un gain annoncé pouvant atteindre 270 € nets par mois dès l'été 2027 ; la page du programme ne chiffre pas le coût de la mesure.",
+        "source_type": "officiel",
+        "source_title": "Programme – Travail et salaires : « Le droit au brut » (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/travail-salaires",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-14",
+        "added": "2026-10-15"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/travail-salaires",
+          "excerpt": "jusqu'à 270 euros nets de plus par mois"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/livret-74-engagements-gabriel-attal",
+          "excerpt": "hausse du salaire net jusqu'à 270 € par mois dès l'été 2027"
+        }
+      ],
+      "reason": "Le programme et le livret des 74 engagements (2 décembre 2026) chiffrent le droit au brut à 270 € nets (250 € dans la mesure existante, source de juillet 2026) et précisent le plafond de 3 000 € bruts. Nuance : le livret parle de salaires inférieurs à 3 000 € bruts, la page programme de la CSG sur les 3 000 premiers euros ; la formulation de la page programme est reprise. Source_date inconnue (page programme non datée).",
+      "n": 1,
+      "decision": "acceptee",
+      "motif": "Page programme ouverte (mise à jour le 11/12/2026) : CSG supprimée sur les 3 000 premiers euros bruts, « jusqu'à 270 euros nets de plus par mois dès l'été 2027 », aucun coût indiqué. Description fidèle ; elle remplace le chiffre de 250 € de juillet 2026 par celui, plus récent, du programme. source_date null acceptable (page non datée, seulement mise à jour)."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-retraites-05",
+        "theme": "retraites",
+        "title": "Opposition à la revalorisation générale des pensions et stabilisation des dépenses sociales",
+        "description": "Gabriel Attal critique la décision du Gouvernement de revaloriser l'ensemble des pensions de retraite (coût cité : 6 Md€, contre 700 M€ pour les mesures en faveur de la jeunesse). Il propose de stabiliser les dépenses sociales sans hausse d'impôts, afin d'investir dans l'éducation, la jeunesse et la transition écologique.",
+        "source_type": "officiel",
+        "source_title": "Revalorisation des retraites : Gabriel Attal appelle à rompre avec la « gérontocratie » (site de campagne, invité de franceinfo)",
+        "source_url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel",
+        "source_date": "2026-12-09",
+        "source_page": null,
+        "precision": "orientation_generale",
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/actualites/revalorisation-des-retraites-gabriel-attal-appelle-a-rompre-avec-la-gerontocratie-du-systeme-actuel",
+          "excerpt": "appelle à rompre avec la gérontocratie du système actuel"
+        }
+      ],
+      "reason": "Nouvelle prise de position datée du 9 décembre 2026 (franceinfo). Le montant de 6 Md€ est celui de la revalorisation décidée par le Gouvernement, pas un coût de la mesure du candidat : pas de cost. À vérifier par le contre-vérificateur : chiffres 6 Md€ / 700 M€ et « stabiliser » reprennent le résumé de la page ; l'article ne donne pas de plafond ni de mesure détaillée.",
+      "n": 2,
+      "decision": "rejetee",
+      "motif": "Attribution et fidélité : la page critique le choix du Gouvernement de « revaloriser l'ensemble des pensions », mais Attal ne propose pas de l'annuler ni de s'y opposer pour l'avenir ; le titre « Opposition à la revalorisation générale des pensions » va au-delà de la source. Le volet « stabiliser les dépenses sociales sans hausse d'impôts » fait doublon avec attal-fiscalite-02 (aucune hausse d'impôts) et recoupe attal-fiscalite-03 (année blanche sur les prestations)."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "id": "attal-international-09",
+        "theme": "international",
+        "title": "Effort de défense porté à 3 % du PIB en 2032 puis 3,5 % en 2035",
+        "description": "Porter l'effort de défense de la France à 3 % du PIB en 2032, puis à 3,5 % du PIB en 2035. Aucun montant en euros n'est indiqué sur la page.",
+        "source_type": "officiel",
+        "source_title": "Programme – Mesure : effort de défense à 3 % du PIB en 2032 et 3,5 % en 2035 (site de campagne)",
+        "source_url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+        "source_date": "2026-12-02",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+          "excerpt": "Porter l'effort de défense à 3 % du PIB en 2032"
+        }
+      ],
+      "reason": "Mesure du livret des 74 engagements (2 décembre 2026) absente des mesures existantes. Pas d'indicator defense_pib proposé car deux valeurs à deux échéances (3 puis 3,5) : au contre-vérificateur de trancher.",
+      "n": 3,
+      "decision": "acceptee",
+      "motif": "Page mesure officielle ouverte (datée du 2/12/2026, mise à jour le 12/12) : « Porter l'effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035 », aucun montant en euros. Pas de doublon (international-01 à 08). Sans indicateur : c'est correct, puisque deux valeurs à deux échéances ne donnent pas de valeur littérale unique."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "id": "philippe-logement-08",
+        "theme": "logement",
+        "title": "Construire 4 millions de logements de plus en dix ans",
+        "description": "Dans un entretien au Parisien, Édouard Philippe fixe l'objectif de construire 4 millions de logements supplémentaires en dix ans, avec des normes simplifiées et des incitations fiscales, en priorisant les zones où les besoins sont les plus forts.",
+        "source_type": "declaration",
+        "source_title": "Le Parisien – Édouard Philippe fait du pouvoir d'achat une priorité (entretien du 15 novembre 2026, repris sur le site de campagne)",
+        "source_url": "https://www.edouardphilippe.fr/actualites/le-parisien-edouard-philippe-fait-du-pouvoir-d-achat-une-priorite",
+        "source_date": "2026-11-15",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/le-parisien-edouard-philippe-fait-du-pouvoir-d-achat-une-priorite",
+          "excerpt": "Construire 4 millions de logements de plus en dix ans."
+        }
+      ],
+      "reason": "Page apparue dans la veille ; objectif chiffré absent des 7 mesures logement existantes. Les autres mesures de l'entretien (taux zéro, frais de notaire, 350 €, heures sup.) existent déjà. Le détail normes simplifiées / incitations fiscales / zones prioritaires vient du résumé de la page : à confirmer par le contre-vérificateur ; l'entretien original du Parisien n'a pas été ouvert (paywall probable).",
+      "n": 4,
+      "decision": "acceptee",
+      "motif": "Page du site de campagne (15/11/2026) ouverte : « Construire 4 millions de logements de plus en dix ans ». Batiweb rapporte lui aussi l'entretien au Parisien du 15 novembre. Pas de doublon dans philippe-logement-01 à 07. Description corrigée pour reprendre les termes exacts de la page (« fiscalité avantageuse », urgence), car « incitations fiscales » et « zones prioritaires » n'y figurent pas."
+    },
+    {
+      "candidate": "bertrand",
+      "kind": "update_candidate",
+      "data": {
+        "status_note": "Intention de candidature annoncée le 3 février 2024 et réaffirmée à plusieurs reprises. Le 27 août 2026, à l'université de rentrée du Medef, il a répondu « Je le serai » à la question d'une candidature, tout en précisant que « le moment n'est pas venu » de la déclarer officiellement. Il indique qu'il se déclarera en « candidat indépendant » (Les Républicains ayant désigné Bruno Retailleau le 19 avril 2026) et refuse toute primaire. Dans un entretien à La Voix du Nord du 7 décembre 2026 relayé par le site Nous France, il annonce qu'il se déclarera en janvier. Au 14 décembre 2026, aucune déclaration officielle n'a été identifiée ; il reste adhérent LR et président de la région Hauts-de-France.",
+        "last_verified": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nousfrance.fr/2026/12/etre-le-candidat-de-plus-aujourdhui-ce-serait-une-erreur-pourquoi-xavier-bertrand-attend-son-heure-pour-se-declarer-a-la-presidentielle-la-voix-du-nord/",
+          "excerpt": "pourquoi Xavier Bertrand attend son heure pour se déclarer à la présidentielle"
+        }
+      ],
+      "reason": "Le statut reste « probable » (aucune déclaration officielle). Mise à jour du calendrier annoncé (janvier au lieu de « fin d'année »). Source : page du site Nous France relayant l'entretien de La Voix du Nord ; l'article original n'a pas été ouvert et la recherche web n'a pas fourni de second média : à ne publier que si le contre-vérificateur accepte une note factuelle sur une intention annoncée, sinon ne rien changer.",
+      "n": 5,
+      "decision": "rejetee",
+      "motif": "Fiabilité et recoupement : seule source, nousfrance.fr, site rattaché à un mouvement politique qui ne reprend qu'un extrait de La Voix du Nord. L'article original renvoie une erreur 403 (non confirmé) et aucun second média ne mentionne une déclaration en janvier. La note existante reste inchangée."
+    },
+    {
+      "candidate": "zemmour",
+      "kind": "add_measure",
+      "data": {
+        "id": "zemmour-fiscalite-03",
+        "theme": "fiscalite",
+        "title": "Supprimer l'impôt sur la fortune",
+        "description": "La page des priorités du candidat annonce la fin de l'impôt sur la fortune, en complément de la suppression de la CSG sur les revenus du travail, de la baisse de 40 centimes des taxes sur les carburants et de la fin des droits de succession. La page ne précise pas de quel impôt (IFI) il s'agit, ni le coût ou le calendrier.",
+        "source_type": "officiel",
+        "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+        "source_url": "https://www.ericzemmour.fr/priorites",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis",
+        "cost": null,
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.ericzemmour.fr/priorites",
+          "excerpt": "la fin des droits de succession et de l’impôt sur la fortune"
+        }
+      ],
+      "reason": "Report de la semaine dernière : mesure confirmée sur la page officielle des priorités, absente des mesures existantes (fiscalite-02 ne couvre que les droits de succession). Pas d'indicateur isf : la valeur n'est pas littérale.",
+      "n": 6,
+      "decision": "acceptee",
+      "motif": "Page officielle des priorités ouverte : « la fin des droits de succession et de l'impôt sur la fortune ». Ni IFI, ni coût, ni calendrier, comme l'indique la description. Pas de doublon (zemmour-fiscalite-02 ne vise que les successions)."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-logement-06",
+        "theme": "logement",
+        "title": "Relever de 100 000 € par enfant le plafond des donations exonérées et réduire le délai à 10 ans",
+        "description": "Pour encourager la transmission des biens immobiliers, relever de 100 000 € supplémentaires par enfant ou petit-enfant le plafond des donations exonérées de droits et ramener de 15 à 10 ans le délai minimum entre deux donations.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Logement",
+        "source_url": "https://www.debout-la-france.fr/projet/logement/",
+        "source_date": "2026-12-03",
+        "source_page": null,
+        "precision": "chiffre",
+        "cost": null,
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/logement/",
+          "excerpt": "augmentant le plafond des donations exonérées de droits de 100 000 euros supplémentaires par enfant ou petit-enfant"
+        }
+      ],
+      "reason": "Report de la semaine dernière : confirmé sur la page Logement (modifiée le 2026-12-03). La mesure existante dupont-aignan-fiscalite-04 ne mentionne que le doublement des plafonds (page Économie), sans le chiffre de 100 000 € ni le délai de 10 ans ; à juger par la contre-vérification si doublon. Note : la page Retraites du même projet évoque un doublement des abattements et un délai de 10 ans (62 000 € contre 31 000 € pour les grands-parents), formulation distincte.",
+      "n": 7,
+      "decision": "rejetee",
+      "motif": "Doublon partiel : la hausse de 100 000 € par enfant du plafond exonéré équivaut au « doublement des plafonds d'exonération des donations » déjà présent dans dupont-aignan-fiscalite-04. Le texte est confirmé sur la page Logement (modifiée le 03/12/2026), mais ce complément, comme le délai ramené de 15 à 10 ans, doit être proposé en update_measure de fiscalite-04, pas comme nouvelle mesure."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "add_measure",
+      "data": {
+        "id": "dupont-aignan-logement-07",
+        "theme": "logement",
+        "title": "Ramener à 10 ans le délai lié à l'impôt sur les plus-values immobilières",
+        "description": "Ramener à 10 ans l'impôt sur les plus-values immobilières et les prélèvements sociaux, pour fluidifier le marché immobilier. La page indique qu'aujourd'hui la plus-value immobilière est exonérée d'impôt sur le revenu après 22 ans.",
+        "source_type": "officiel",
+        "source_title": "Projet de Debout la France – Logement",
+        "source_url": "https://www.debout-la-france.fr/projet/logement/",
+        "source_date": "2026-12-03",
+        "source_page": null,
+        "precision": "chiffre",
+        "cost": null,
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/logement/",
+          "excerpt": "Ramener à 10 ans l’impôt sur les plus-values immobilières et les prélèvements sociaux"
+        }
+      ],
+      "reason": "Report de la semaine dernière : confirmé sur la page Logement ; aucune mesure existante ne traite des plus-values immobilières (grep).",
+      "n": 8,
+      "decision": "acceptee",
+      "motif": "Page Logement de Debout la France ouverte (dateModified 2026-12-03) : « Ramener à 10 ans l'impôt sur les plus-values immobilières et les prélèvements sociaux » ; exonération actuelle après 22 ans, citée telle quelle. Aucune mesure existante sur les plus-values."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "id": "lisnard-immigration-08",
+        "theme": "immigration",
+        "title": "Assumer la question de la déchéance de nationalité",
+        "description": "Lors du meeting de Lyon du 13 décembre 2026, le candidat a déclaré assumer pleinement la question de la déchéance de nationalité, que la presse décrit comme un élargissement de ses possibilités.",
+        "source_type": "declaration",
+        "source_title": "franceinfo – Immigration, fonctionnaires, retraite... En meeting, David Lisnard durcit le ton",
+        "source_url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+        "source_date": "2026-12-13",
+        "source_page": null,
+        "precision": "orientation_generale",
+        "cost": null,
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.franceinfo.fr/elections/immigration-fonctionnaires-retraite-en-meeting-david-lisnard-durcit-le-ton_8328036.html",
+          "excerpt": "j'assume pleinement la question de la déchéance de nationalité"
+        },
+        {
+          "url": "https://www.lyonmag.com/article/155440/presidentielle-a-lyon-david-lisnard-defend-sa-candidature-de-rupture-pour-2027",
+          "excerpt": "un élargissement des possibilités de déchéance de nationalité"
+        }
+      ],
+      "reason": "Nouveauté du meeting de Lyon (13 décembre) ; deux médias indépendants concordants ; aucune mesure existante sur la déchéance de nationalité.",
+      "n": 9,
+      "decision": "rejetee",
+      "motif": "Recoupement et fidélité : franceinfo ne rapporte que « j'assume pleinement la question de la déchéance de nationalité », sans contenu de mesure. Seul LyonMag parle d'« élargissement des possibilités de déchéance » : un seul média pour le contenu de la mesure, et la description généralise (« la presse décrit ») à partir de ce seul article. Sans ce passage, il ne reste aucune proposition identifiable."
+    },
+    {
+      "candidate": "tondelier",
+      "kind": "update_candidate",
+      "data": {
+        "status": "retire",
+        "status_note": "Candidature annoncée le 22 octobre 2025, puis désignation par Les Écologistes le 8 décembre 2025 pour une primaire de la gauche abandonnée en juillet 2026. Le référendum interne des adhérents du 10 au 13 décembre 2026 a approuvé à 67 % des suffrages exprimés (participation 75 %) l'accord de coalition avec La France insoumise, qui prévoit une campagne commune autour de Jean-Luc Mélenchon. Le 13 décembre 2026, Marine Tondelier a annoncé quitter la course à l'Élysée.",
+        "status_source_url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france"
+      },
+      "evidence": [
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+          "excerpt": "les militant·es des Écologistes ont approuvé à 67% des suffrages exprimés"
+        },
+        {
+          "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-67-des-adherents-ecologistes-approuvent-la-coalition-avec-lfi-et-jean-luc-melenchon",
+          "excerpt": "Les Écologistes ne disparaissent pas de cette campagne présidentielle."
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "excerpt": "Je quitte la course à l'Elysée"
+        }
+      ],
+      "reason": "Résultat du vote confirmé par trois médias (LCP, Public Sénat, franceinfo), pages ouvertes. Le retrait lui-même est explicite dans le direct de franceinfo ; Public Sénat le décrit comme la conséquence de l'accord (formulation au conditionnel) et LCP ne le dit pas explicitement. ATTENTION : la valeur « retire » n'existe pas dans SCHEMA (declare|probable|hypothese) ; le coordinateur doit étendre l'enum, ou retirer la fiche des candidats actifs, ou choisir la valeur adaptée. Contre-vérification recommandée d'un communiqué officiel des Écologistes (non trouvé).",
+      "n": 10,
+      "decision": "rejetee",
+      "motif": "Valeur de status « retire » hors enum (declare|probable|hypothese, SCHEMA.md), donc rejet du changement tel que proposé. (a) Le fait est sourcé et recoupé : franceinfo (direct du 13/12/2026) cite Tondelier, « Je quitte la course à l'Elysée » ; Public Sénat indique que l'accord prévoit qu'elle « renonce à se présenter en 2027 » ; LCP et Public Sénat donnent 67 % des exprimés et 75 % de participation, vote du 10 au 13 décembre. (b) Le texte de status_note est exact et neutre ; il peut être repris tel quel si le coordinateur règle le traitement du retrait (extension du schéma ou retrait de la fiche)."
+    },
+    {
+      "candidate": "melenchon",
+      "kind": "update_candidate",
+      "data": {
+        "status_note": "Candidature annoncée le 3 mai 2026 au journal de 20 heures de TF1, après une réunion le même jour des élus insoumis chargée de désigner le candidat du mouvement. Quatrième candidature consécutive après 2012, 2017 et 2022. Le 13 décembre 2026, les adhérents des Écologistes ont approuvé à 67 % l'accord de coalition prévoyant une campagne commune autour de sa candidature ; Marine Tondelier a quitté la course."
+      },
+      "evidence": [
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-les-ecologistes-approuvent-leur-accord-de-coalition-avec-la-france",
+          "excerpt": "approuvé à 67% des suffrages exprimés"
+        },
+        {
+          "url": "https://www.franceinfo.fr/elections/direct-presidentielle-2027-les-militants-ecologistes-votent-pour-ou-contre-l-accord-de-coalition-et-le-soutien-a-jean-luc-melenchon_8327415.html",
+          "excerpt": "Cette convergence autour de ma candidature"
+        }
+      ],
+      "reason": "Statut « declare » inchangé ; seule la note est complétée (le soutien des Écologistes n'est pas un changement de statut). Facultatif, à la discrétion du coordinateur.",
+      "n": 11,
+      "decision": "acceptee",
+      "motif": "Complément de note confirmé par LCP (accord prévoyant une campagne commune pour Mélenchon, approuvé à 67 % des exprimés, résultat proclamé le 13/12/2026) et par franceinfo (Tondelier quitte la course ; Mélenchon parle d'une « convergence autour de ma candidature »). Statut inchangé."
+    },
+    {
+      "candidate": "ruffin",
+      "kind": "update_candidate",
+      "data": {
+        "status": "retire",
+        "status_note": "Candidature annoncée le 1er avril 2025 lors d'un meeting à Montreuil, campagne lancée à Lyon le 25 avril 2026, conditionnée à une primaire de toute la gauche. Le 21 novembre 2026, François Ruffin a annoncé retirer sa candidature à l'élection présidentielle, constatant « l'impasse » faute de primaire, sans soutenir aucun candidat.",
+        "status_source_url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de"
+      },
+      "evidence": [
+        {
+          "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+          "excerpt": "les appareils ont rejeté cette grande primaire"
+        },
+        {
+          "url": "https://www.sudradio.fr/societe/presidentielle-ruffin-renonce-le-paysage-se-clarifie-a-gauche",
+          "excerpt": "Ruffin retire sa candidature, sans soutenir aucun candidat (article du 21 novembre 2026)"
+        }
+      ],
+      "reason": "Fait de statut trouvé en recherche web : fiche toujours « declare » alors que deux médias indépendants (LCP, Sud Radio, pages ouvertes, 21 nov. 2026) rapportent le retrait. Même remarque sur la valeur « retire » absente du SCHEMA. Le second extrait est un résumé, non une citation littérale.",
+      "n": 12,
+      "decision": "rejetee",
+      "motif": "Valeur de status « retire » hors enum (declare|probable|hypothese), donc rejet du changement tel que proposé. (a) Le fait est recoupé par deux médias indépendants ouverts, LCP et Sud Radio (21/11/2026) : retrait de la candidature, « l'impasse » faute de grande primaire, aucun soutien. Aucune source plus récente ne le contredit. (b) Le texte de status_note est exact et neutre, réutilisable une fois le traitement des retraits tranché. Le statut « declare » actuel est donc devenu inexact : à signaler en priorité au coordinateur."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-economie-10",
+        "theme": "economie",
+        "title": "Porter le SMIC à 2 200 euros brut et indexer les salaires sur les prix",
+        "description": "Fabien Roussel rappelle sa proposition de relever le SMIC à 2 200 euros brut par mois et d'indexer l'ensemble des salaires sur les prix.",
+        "source_type": "declaration",
+        "source_title": "Invité de la matinale BFMTV-RMC, Fabien Roussel a défendu les salaires et une énergie moins chère (site de campagne, 7 déc. 2026)",
+        "source_url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+        "source_date": "2026-12-07",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+          "excerpt": "porter le SMIC à 2 200 euros brut"
+        }
+      ],
+      "reason": "Aucune mesure SMIC/salaires dans le fichier. Pas d'indicateur smic_net : la valeur est exprimée en brut.",
+      "n": 13,
+      "decision": "acceptee",
+      "motif": "Page du site de campagne (datePublished 2026-12-07) ouverte : « porter le SMIC à 2 200 euros brut et d'indexer tous les salaires sur les prix ». Proposition déjà avancée en novembre, d'où « rappelle ». « Par mois » ne figure pas dans la source et a été retiré. Pas de doublon ; pas d'indicateur (valeur en brut), ce qui est correct."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-economie-11",
+        "theme": "economie",
+        "title": "Ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
+        "description": "Pour viser une baisse de 30 % des factures, Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %, de réduire les taxes sur l'essence et de créer un pôle public de l'énergie.",
+        "source_type": "declaration",
+        "source_title": "Invité de la matinale BFMTV-RMC, Fabien Roussel a défendu les salaires et une énergie moins chère (site de campagne, 7 déc. 2026)",
+        "source_url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+        "source_date": "2026-12-07",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+          "excerpt": "ramener la TVA sur le gaz et l'électricité de 20% à 5,5%"
+        }
+      ],
+      "reason": "Le levier fiscal (TVA 5,5 %) n'est pas dans les mesures existantes (economie-01 = baisse de 30 % des tarifs, sans ce levier). Pas de cost : aucun chiffrage de la mesure.",
+      "n": 14,
+      "decision": "acceptee",
+      "motif": "Même page officielle : « ramener la TVA sur le gaz et l'électricité de 20% à 5,5% », pour baisser de 30 % les factures, avec une baisse de la fiscalité sur le carburant et un pôle public de l'énergie. Le levier TVA n'apparaît dans aucune mesure existante (economie-01, energie-01). Aucun coût annoncé."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "id": "roussel-logement-08",
+        "theme": "logement",
+        "title": "Construire deux millions de logements en cinq ans, dont un million de logements sociaux",
+        "description": "Lors du débat de la FNAIM, Fabien Roussel propose deux millions de logements en cinq ans (un million dans le parc social, un million dans le privé), 5 milliards d'euros de plus par an pour la rénovation, des prêts à taux zéro pour les salariés et l'encadrement des loyers en zones tendues.",
+        "source_type": "declaration",
+        "source_title": "Au grand oral de la FNAIM, Fabien Roussel s'est engagé à construire deux millions de logements en cinq ans (site de campagne, 9 déc. 2026)",
+        "source_url": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans",
+        "source_date": "2026-12-09",
+        "source_page": null,
+        "precision": "chiffre",
+        "last_verified": "2026-12-14",
+        "added": "2026-12-14"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans",
+          "excerpt": "un million dans le parc social et un million dans le privé"
+        }
+      ],
+      "reason": "Objectif global de production incluant le privé, distinct de logement-01 (200 000 logements publics par an). Débat du 8 déc. 2026.",
+      "n": 15,
+      "decision": "acceptee",
+      "motif": "Page officielle (9/12/2026, débat FNAIM du 8/12 sur BFM Business) ouverte : deux millions de logements en cinq ans, dont un million dans le parc social et un million dans le privé ; 5 Md€ de plus par an pour la rénovation ; PTZ ; encadrement des loyers en zones tendues. L'objectif est cohérent avec logement-01 (200 000 logements publics par an pendant cinq ans) et n'en'est pas un doublon, car il couvre aussi le privé. cost vide, ce qui est correct (les 5 Md€ concernent la rénovation, pas la mesure)."
+    }
+  ],
+  "journal": {
+    "nouvelles_candidatures": {
+      "liste": [],
+      "recherche": "Une recherche web (2026-12-14) : aucune nouvelle candidature déclarée depuis le 7 décembre 2026 et testée dans les sondages nationaux de premier tour n'a été identifiée.",
+      "sources_ouvertes": []
+    },
+    "attal": "Veille riche (172 pages nouvelles, majorité de pages programme/mesures déjà couvertes jusqu'au 24 novembre). Six pages ouvertes : retraites (9 déc.), laïcité loi 1905 (9 déc., aucune mesure concrète, écarté), maire (25 nov., pas de chiffre et recoupe services_publics-02, écarté), livret 74 engagements (2 déc.), programme travail-salaires, mesure défense 3 %/3,5 %. Retenus : maj du droit au brut (270 €), opposition à la revalorisation générale des pensions, objectif de défense. Recherche web : livret présenté le 2 décembre (aucune annonce nouvelle ce jour), primaire du centre et de la droite avec échéance à Noël (LCP) ; aucun retrait ni changement de statut. Non traités faute de budget de pages : mesures santé/justice/immigration/outre-mer du livret (cf. reported_next_week).",
+    "philippe": "Veille : actualités du 25 nov. au 8 déc. (Congrès des maires, grand oral presse présidentielle, FNAIM, débat IA) et une page nouvelle (entretien Le Parisien du 15 nov.). Page Parisien ouverte : seul l'objectif de 4 millions de logements est nouveau, le reste est déjà en base ; les vidéos de décembre (YouTube) n'ont pas été exploitées. Recherche web : rien de daté après le 11 décembre, programme volume 1 du 18 nov. déjà intégré ; pas de volume 2 annoncé ni changement de statut.",
+    "retailleau": "Pas de fichier de veille. Recherche web unique : aucune annonce datée du 11 au 14 décembre 2026 ; derniers éléments (plan d'économies de 197 Md€ du 12 octobre, réforme constitutionnelle) antérieurs et déjà connus. Statut inchangé (désigné candidat LR le 19 avril 2026).",
+    "bertrand": "Deux pages nouvelles du site Nous France ouvertes (relais de L'Opinion, non daté, et de La Voix du Nord, entretien du 7 décembre) : pas de déclaration officielle, annonce d'une déclaration en janvier, programme et site de campagne en préparation, aucune proposition détaillée. Recherche web : aucune déclaration officielle trouvée ; statut « probable » maintenu, mise à jour de la note proposée.",
+    "villepin": "Pas de fichier de veille. Recherche web unique : candidature déclarée le 20 novembre 2026 (déjà en base), environ 300 promesses de parrainage annoncées ; rien de nouveau depuis le 11 décembre trouvé (programme évoqué à 230 ou 258 propositions selon les sources, non exploité).",
+    "lisnard": "Pages ouvertes : article LEGEND (10/12), articles Grand Oral tourisme et France Industrie (déjà couverts par economie-09/10), compte rendus du meeting de Lyon du 13/12 (franceinfo, lyonmag ; cnews en 403). Presque tout (35 h, contrat unique, droit du sol, titres de séjour, regroupement, CSG, 200 Md€) est déjà couvert ; seule la déchéance de nationalité est retenue. Âge de retraite à 65 ans cité par une seule source de recherche, non retrouvé dans les articles ouverts : écarté.",
+    "le-pen": "Une seule page nouvelle utile : discours de Rome du 6/12 sur marinelepen.com (Europe des nations, alliance Italie-France-Espagne), ouverte et confirmée. Aucune proposition retenue : reste d'orientation générale proche de le-pen-europe-02 ; retraites (17/11) et outre-mer déjà couverts (retraites-05/06, outre_mer-07/08). Recherche web : uniquement des sites interdits ou agrégateurs, rien de plus.",
+    "zemmour": "Report traité : ISF confirmé sur ericzemmour.fr/priorites, proposé (fiscalite-03). Tracts PDF (avenir-est-a-nous, programme-pour-la-france, verite-pouvoir-achat) téléchargés : pas de mention de l'impôt sur la fortune. budget2027.fr (plan de Sarah Knafo, 280 Md€) écarté : site de Sarah Knafo, pas un document de campagne du candidat (attribution). Recherche web : annonce de candidature formelle du 10/11 sur TF1 évoquée par un résumé non vérifié, aucune source primaire ouverte ; statut inchangé.",
+    "dupont-aignan": "Deux reports confirmés sur debout-la-france.fr/projet/logement/ (modifiée le 03/12/2026) et proposés (logement-06 et -07). Pages économie, famille et retraites ouvertes aussi (donations : formulation distincte). Veille du site de campagne : bruit d'actualité sans nouvelle proposition. Recherche web : seulement des agrégateurs, rien de nouveau.",
+    "arthaud": "Article 'Un système insoutenable !' (lutte-ouvriere.org, 09/12) ouvert : SMIC à 2 200 € net et liberté de circulation, déjà couverts (economie-01, immigration-02). Brochure PDF signalée modifiée sans passage nouveau. Recherche web : candidature et parrainages, aucun fait nouveau.",
+    "melenchon": "Pages ouvertes : LCP, Public Sénat et franceinfo (résultat du vote écologiste du 13 déc.), plan pauvreté et plan enfance de melenchon2027.fr (publiés 16 et 19 nov., sans nouveauté : SMIC 1 700 € et blocage des prix déjà présents, plan enfance sans montant ni PDF lié). Le reste de la veille est du bruit (réunions publiques). Seule proposition : complément facultatif de status_note.",
+    "roussel": "Pages ouvertes : posts du site de campagne du 7 déc. (BFMTV-RMC) et du 9 déc. (FNAIM) ; trois mesures nouvelles retenues. Non ouverts : meeting d'Avion, France 2, RCF, pages pcf.fr (archives/documents anciens). La recherche web dédiée n'a pas été faite (budget), à reporter. Recherche web d'actualité faite par la routine principale (2026-12-14) : candidature maintenue (France 2, 3 déc.), aucune proposition ou changement de statut supplémentaire identifié.",
+    "ruffin": "Pas de veille. Recherche web : retrait de candidature annoncé le 21 nov. 2026, confirmé par LCP et Sud Radio (pages ouvertes) ; la fiche indique toujours « declare ». Mise à jour de statut proposée, avec réserve sur l'enum.",
+    "tondelier": "Pages ouvertes : LCP, Public Sénat, franceinfo (direct) : 67 % pour l'accord, participation 75 %, scrutin clos le 13 déc. 2026, retrait annoncé (explicite chez franceinfo seulement). Veille : blog pourlecologie.fr sans proposition datée de décembre ; rien retenu, la candidature étant terminée.",
+    "glucksmann": "Pages de veille non ouvertes : les pages revolution-ecologique (200 milliards, vie chère...) correspondent au livret du 9 nov. déjà couvert par glucksmann-ecologie-01, -07 et -08 ; le reste est du bruit place-publique.eu (statuts, chartes). Recherche web d'actualité non faite (budget), à reporter. Recherche web d'actualité faite par la routine principale (2026-12-14) : aucun élément daté de décembre 2026 (résultats antérieurs ou agrégateurs) ; aucun changement."
+  },
+  "reported_next_week": [
+    {
+      "candidate": "attal",
+      "title": "Pages programme/mesures du livret non encore traitées (santé : réponse médicale en 48 h, données de santé en 30 jours, financement santé sur cinq ans ; immigration : 3 000 places de rétention supplémentaires d'ici 2030, interdiction du territoire ; sécurité : reservistes, drones, vidéoprotection algorithmique ; logement : deux ans sans impôt sur la plus-value immobilière ; outre-mer : ministre d'État, plan d'investissement sur dix ans ; fertilité/endométriose)",
+      "motif": "Plafond de 6 pages ouvertes par candidat atteint"
+    },
+    {
+      "candidate": "villepin",
+      "title": "Programme de 230 à 258 propositions présenté le 20 novembre : vérifier mesures non encore en base",
+      "motif": "Pas de fichier de veille, une seule recherche autorisée"
+    },
+    {
+      "candidate": "philippe",
+      "title": "Propos de décembre (santé : « dépenser moins », grand oral de l'Association de la presse présidentielle du 7 déc.)",
+      "motif": "Seulement disponibles en vidéo YouTube, non exploitables sans transcription officielle"
+    },
+    {
+      "candidate": "glucksmann",
+      "title": "Détail des pages revolution-ecologique/vie-chere, souverainete, adaptation",
+      "motif": "Non ouvertes ; vérifier si des mesures au-delà du livret du 9 nov. y figurent"
+    },
+    {
+      "candidate": "roussel",
+      "title": "Meeting d'Avion (6 déc.) et passages France 2 / RCF",
+      "motif": "Non ouverts ; recherche web d'actualité à faire"
+    },
+    {
+      "candidate": "ruffin",
+      "title": "Retrait de candidature du 21 novembre 2026 (LCP, Sud Radio) : statut « declare » devenu inexact",
+      "motif": "Fait confirmé par la contre-vérification, mais la valeur « retire » n'est pas dans l'enum de status (src/data/schema.ts) ; décision du responsable requise (évolution du schéma ou retrait de la fiche), interdite à la routine."
+    },
+    {
+      "candidate": "tondelier",
+      "title": "Retrait annoncé le 13 décembre 2026 après l'approbation (67 %) de l'accord avec LFI",
+      "motif": "Même blocage que pour Ruffin : status_note prêt (proposition n°10), valeur de statut à trancher par le responsable."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "title": "Mettre à jour dupont-aignan-fiscalite-04 (100 000 € par enfant, délai de 15 à 10 ans, page Logement du 03/12/2026)",
+      "motif": "Proposé en ajout, rejeté comme doublon ; à reproposer en update_measure."
+    }
+  ]
+}

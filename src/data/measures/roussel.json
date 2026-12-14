@@ -1286,5 +1286,47 @@
     "precision": "precis",
     "last_verified": "2026-12-07",
     "added": "2026-12-07"
+  },
+  {
+    "id": "roussel-economie-10",
+    "theme": "economie",
+    "title": "Porter le SMIC à 2 200 euros brut et indexer les salaires sur les prix",
+    "description": "Fabien Roussel rappelle sa proposition de porter le SMIC à 2 200 euros brut et d'indexer tous les salaires sur les prix.",
+    "source_type": "declaration",
+    "source_title": "Invité de la matinale BFMTV-RMC, Fabien Roussel a défendu les salaires et une énergie moins chère (site de campagne, 7 déc. 2026)",
+    "source_url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+    "source_date": "2026-12-07",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "roussel-economie-11",
+    "theme": "economie",
+    "title": "Ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %",
+    "description": "Pour viser une baisse de 30 % des factures, Fabien Roussel propose de ramener la TVA sur le gaz et l'électricité de 20 % à 5,5 %, de réduire les taxes sur l'essence et de créer un pôle public de l'énergie.",
+    "source_type": "declaration",
+    "source_title": "Invité de la matinale BFMTV-RMC, Fabien Roussel a défendu les salaires et une énergie moins chère (site de campagne, 7 déc. 2026)",
+    "source_url": "https://www.fabienroussel2027.fr/posts/4JnQjJgJZkg0O1LGocTFKi/invite-dans-la-matinale-de-bfmtv-et-rmc-fabien-roussel-a-defendu-les-salaires-et-une-energie-moins-chere",
+    "source_date": "2026-12-07",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
+  },
+  {
+    "id": "roussel-logement-08",
+    "theme": "logement",
+    "title": "Construire deux millions de logements en cinq ans, dont un million de logements sociaux",
+    "description": "Lors du débat de la FNAIM, Fabien Roussel propose deux millions de logements en cinq ans (un million dans le parc social, un million dans le privé), 5 milliards d'euros de plus par an pour la rénovation, des prêts à taux zéro pour les salariés et l'encadrement des loyers en zones tendues.",
+    "source_type": "declaration",
+    "source_title": "Au grand oral de la FNAIM, Fabien Roussel s'est engagé à construire deux millions de logements en cinq ans (site de campagne, 9 déc. 2026)",
+    "source_url": "https://www.fabienroussel2027.fr/posts/7dySoYRRdmbof82HLam3LJ/au-grand-oral-de-la-fnaim-fabien-roussel-s-est-engage-a-construire-deux-millions-de-logements-en-cinq-ans",
+    "source_date": "2026-12-09",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
   }
 ]

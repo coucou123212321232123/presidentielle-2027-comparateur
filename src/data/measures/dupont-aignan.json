@@ -1822,5 +1822,20 @@
     "precision": "precis",
     "last_verified": "2026-12-07",
     "added": "2026-12-07"
+  },
+  {
+    "id": "dupont-aignan-logement-07",
+    "theme": "logement",
+    "title": "Ramener à 10 ans le délai lié à l'impôt sur les plus-values immobilières",
+    "description": "Ramener à 10 ans l'impôt sur les plus-values immobilières et les prélèvements sociaux, pour fluidifier le marché immobilier. La page indique qu'aujourd'hui la plus-value immobilière est exonérée d'impôt sur le revenu après 22 ans.",
+    "source_type": "officiel",
+    "source_title": "Projet de Debout la France – Logement",
+    "source_url": "https://www.debout-la-france.fr/projet/logement/",
+    "source_date": "2026-12-03",
+    "source_page": null,
+    "precision": "chiffre",
+    "cost": null,
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
   }
 ]

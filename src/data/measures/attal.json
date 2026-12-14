@@ -2,15 +2,15 @@
   {
     "id": "attal-economie-01",
     "theme": "economie",
-    "title": "« Choc des salaires » : +250 € net par mois au salaire médian",
-    "description": "Objectif d'une hausse de 250 € nets mensuels pour un salarié au salaire médian (présentée comme l'équivalent d'un 13e mois), obtenue par la suppression de cotisations salariales financée par des économies sur le modèle social et par des gains de productivité.",
+    "title": "« Droit au brut » : suppression de la CSG sur les 3 000 premiers euros bruts, jusqu'à +270 € nets par mois",
+    "description": "Supprimer la CSG sur les revenus d'activité, dans la limite des 3 000 premiers euros bruts de chaque salaire, pour un gain annoncé pouvant atteindre 270 € nets par mois dès l'été 2027 ; la page du programme ne chiffre pas le coût de la mesure.",
     "source_type": "officiel",
-    "source_title": "Dans Le Télégramme, Gabriel Attal veut un « choc de salaires » (site de campagne)",
-    "source_url": "https://attalpresident.fr/actualites/dans-le-telegramme-gabriel-attal-veut-un-choc-de-salaires-et-instaurer-le-droit-au-brut",
-    "source_date": "2026-07-22",
+    "source_title": "Programme – Travail et salaires : « Le droit au brut » (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/travail-salaires",
+    "source_date": null,
     "source_page": null,
     "precision": "chiffre",
-    "last_verified": "2026-10-15",
+    "last_verified": "2026-12-14",
     "added": "2026-10-15"
   },
   {
@@ -1755,5 +1755,19 @@
     "precision": "chiffre",
     "last_verified": "2026-12-07",
     "added": "2026-12-07"
+  },
+  {
+    "id": "attal-international-09",
+    "theme": "international",
+    "title": "Effort de défense porté à 3 % du PIB en 2032 puis 3,5 % en 2035",
+    "description": "Porter l'effort de défense de la France à 3 % du PIB en 2032, puis à 3,5 % du PIB en 2035. Aucun montant en euros n'est indiqué sur la page.",
+    "source_type": "officiel",
+    "source_title": "Programme – Mesure : effort de défense à 3 % du PIB en 2032 et 3,5 % en 2035 (site de campagne)",
+    "source_url": "https://attalpresident.fr/programme/mesures/effort-de-defense-3-pour-cent-2032-3-5-pour-cent-2035",
+    "source_date": "2026-12-02",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
   }
 ]

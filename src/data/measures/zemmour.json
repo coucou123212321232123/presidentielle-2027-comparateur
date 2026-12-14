@@ -674,5 +674,20 @@
     "precision": "precis",
     "last_verified": "2026-12-07",
     "added": "2026-12-07"
+  },
+  {
+    "id": "zemmour-fiscalite-03",
+    "theme": "fiscalite",
+    "title": "Supprimer l'impôt sur la fortune",
+    "description": "La page des priorités du candidat annonce la fin de l'impôt sur la fortune, en complément de la suppression de la CSG sur les revenus du travail, de la baisse de 40 centimes des taxes sur les carburants et de la fin des droits de succession. La page ne précise pas de quel impôt (IFI) il s'agit, ni le coût ou le calendrier.",
+    "source_type": "officiel",
+    "source_title": "Nos priorités pour les Français (site ericzemmour.fr)",
+    "source_url": "https://www.ericzemmour.fr/priorites",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "cost": null,
+    "last_verified": "2026-12-14",
+    "added": "2026-12-14"
   }
 ]

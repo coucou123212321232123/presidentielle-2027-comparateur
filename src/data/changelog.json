@@ -768,5 +768,45 @@
         "text": "Débat ajouté : débat sur l'intelligence artificielle, BFMTV, 4 décembre 2026. « Le Grand Oral de la Jeunesse » prévu le 7 décembre 2026 retiré : reporté au 15 janvier 2027 selon LCP."
       }
     ]
+  },
+  {
+    "date": "2026-12-14",
+    "summary": "Candidats : 8 mesures ajoutées ou mises à jour et 1 fiche complétée ; 6 propositions écartées.",
+    "accepted": 9,
+    "rejected": 6,
+    "changes": [
+      {
+        "candidate": "attal",
+        "text": "« Droit au brut » mis à jour d'après la page programme (CSG supprimée sur les 3 000 premiers euros bruts, jusqu'à 270 € nets par mois) ; ajout : effort de défense à 3 % du PIB en 2032 puis 3,5 % en 2035 ; 1 ajout écarté (fidélité)."
+      },
+      {
+        "candidate": "philippe",
+        "text": "Ajout : objectif de 4 millions de logements de plus en dix ans (entretien au Parisien relayé par le site de campagne)."
+      },
+      {
+        "candidate": "zemmour",
+        "text": "Ajout : suppression de l'impôt sur la fortune (page des priorités du site de campagne)."
+      },
+      {
+        "candidate": "dupont-aignan",
+        "text": "Ajout : délai lié à l'impôt sur les plus-values immobilières ramené à 10 ans (projet de Debout la France) ; 1 ajout écarté (déjà couvert par une mesure existante)."
+      },
+      {
+        "candidate": "melenchon",
+        "text": "Fiche : précision sur l'accord de coalition approuvé par les adhérents des Écologistes le 13 décembre 2026."
+      },
+      {
+        "candidate": "roussel",
+        "text": "Ajouts : SMIC à 2 200 € brut et indexation des salaires, TVA à 5,5 % sur le gaz et l'électricité, deux millions de logements en cinq ans (site de campagne)."
+      },
+      {
+        "candidate": "bertrand",
+        "text": "1 précision écartée (source unique non recoupée) ; statut inchangé."
+      },
+      {
+        "candidate": "lisnard",
+        "text": "1 ajout écarté (contenu non recoupé)."
+      }
+    ]
   }
 ]
