@@ -1,6 +1,442 @@
 {
   "since": "2026-12-14",
-  "generated": "2026-12-14",
+  "generated": "2026-12-15",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
-  "candidates": {}
+  "candidates": {
+    "arthaud": {
+      "changed_pages": [
+        {
+          "url": "https://www.nathalie-arthaud.info",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 2,
+          "added": [
+            "L'éditorial en vidéo : Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs…",
+            "LCI : Jean-Pierre Mercier intervient dans l'émission de Sarah Knafo"
+          ]
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/portail/index.html",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 4,
+          "added": [
+            "L'éditorial en vidéo : Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs…",
+            "Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs !",
+            "LCI : Jean-Pierre Mercier intervient dans l'émission de Sarah Knafo",
+            "Contre le racisme et pour la régularisation !"
+          ]
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=15",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": []
+    },
+    "attal": {
+      "changed_pages": [
+        {
+          "url": "https://attalpresident.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://attalpresident.fr/programme",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": []
+    },
+    "bertrand": {
+      "changed_pages": [],
+      "new_pages": [
+        {
+          "url": "https://www.nousfrance.fr/delegues/seine-saint-denis/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.nousfrance.fr/delegues/bouches-du-rhone/",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "dupont-aignan": {
+      "changed_pages": [
+        {
+          "url": "https://www.dupontaignan.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 24,
+          "added": [
+            "Protéger les enfants est une nécessité absolue. Mais cette protection ne peut servir de justification à un contrôle généralisé de l’identité numérique. À quelques mois de l’élection présidentielle, les Français méritent un véritable débat sur les conséquences de cette loi pour leurs libertés. Bruxelles n’a pas à décider à la place de la France. Nos libertés et notre souveraineté ne sont pas à géom",
+            "Les concessionnaires autoroutiers menacent d’augmenter les péages jusqu’à 60 % alors qu’ils engrangent des profits considérables depuis la privatisation. Je propose de supprimer les péages à la fin des concessions, entre 2031 et 2036, et de financer l’entretien par une vignette sur les camions étrangers. Les autoroutes doivent servir les Français, pas enrichir les concessionnaires !",
+            "SCANDALEUX ! Des parents doivent enquêter eux-mêmes, engager des détectives privés et se battre pour que les violences commises sur leurs enfants soient prises au sérieux. Pendant ce temps, où sont ceux qui ont la responsabilité de les protéger ? Comment accepter que des familles soient ainsi abandonnées face à de tels faits ? C’est une faillite inacceptable de la mairie de Paris.",
+            "Concernant la guerre en Ukraine, l’Arcom reproche notamment à CNews d’avoir diffusé des interventions de Xenia Fedorova et d’autres invités reprenant « une grande partie du discours officiel des autorités russes », et sort de son rôle en demandant à la chaîne : « C’est à CNews de prendre ses responsabilités et de corriger le tir ».",
+            "Mais depuis quand un régulateur doit-il décider de la manière dont une chaîne doit mettre en perspective les opinions exprimées sur son antenne ? À force de juger de la présentation des points de vue, L’ARCOM S’ATTAQUE DIRECTEMENT À LA LIBERTÉ D’EXPRESSION ET MENACE NOTRE DÉMOCRATIE. ... Voir plus Voir moins",
+            "La protection de l’enfance sera au cœur de mon projet présidentiel pour 2027. C’est pourquoi j’ai signé le Pacte citoyen contre la pédocriminalité, porté par Karl Zéro. Ses 15 mesures d’urgence seront au cœur de mon projet. Face à la pédocriminalité, aucune complaisance, aucune impunité !",
+            "L’accès au numérique est devenu indispensable pour travailler, entreprendre et accéder aux services publics. L’État doit aussi faire de l’aménagement de nos territoires une priorité. Les habitants des campagnes ont les mêmes droits que ceux des grandes villes !",
+            "Pour interdire les réseaux sociaux aux moins de 15 ans, il faudra vérifier l’âge des utilisateurs et donc contrôler l’identité numérique des français qui s’informent sur les réseaux sociaux. Et demain l’ARCOM tracera-t-il les opinions de chaque Français ?",
+            "Je veux que ce principe soit appliqué partout en France. L’argent des contribuables n’est pas inconditionnel. La solidarité nationale doit aller de pair avec le respect des règles, de l’autorité publique et des autres citoyens.",
+            "Alors que le continent européen regorge de bâtiments magnifiques et historiques, l’Union européenne a choisi pour ses billets ses propres édifices, froids, laids et à l’image de cette technocratie déconnectée.",
+            "Qui l’eût cru ! 3,5 % dans les sondages malgré une invisibilisation médiatique. Imaginez un peu si j’avais le même temps de parole qu’Éric Zemmour, que Fabien Roussel ou que Raphaël Glucksmann...",
+            "À Yerres, nous avons fait un choix : les aides municipales ne peuvent pas être considérées comme un dû lorsque leurs bénéficiaires commettent des actes de délinquance dans la commune.",
+            "Lui qui est est incapable de lutter efficacement contre la pédocriminalité, et refuse la création d’une commission d’enquête parlementaire sur l’affaire Epstein.",
+            "On ne peut pas réclamer des droits sans accepter de devoirs. C’est aussi une question de justice et de respect envers tous ceux qui contribuent par leurs impôts.",
+            "📺 Retrouvez-moi demain à 21:00, dans l’émission \"Objectif Elysée 2027\" sur CNEWS et Europe 1 , au micro de Laurence Ferrari 🎙️ ... Voir plus Voir moins",
+            "81 695 km de câbles et 100 % du territoire couvert. C’est la preuve que les territoires ruraux ne sont pas condamnés à rester à l’écart du progrès.",
+            "La Bretagne a achevé le déploiement de la fibre optique sur l’ensemble de son territoire, avec quatre ans d’avance sur le calendrier initial !",
+            "À quelques mois de l’élection présidentielle, le gouvernement veut censurer les réseaux sociaux sous le faux prétexte de protéger la jeunesse.",
+            "📺 Retrouvez-moi demain à 21:00, dans l’émission « Objectif Elysée 2027 » sur @cnews et @europe1, au micro de @laurenceferrarioff 🎙️",
+            "www.leparisien.fr/essonne-91/a-yerres-nicolas-dupont-aignan-suspend-les-aides-aux-jeunes-delinqua... ... Voir plus Voir moins",
+            "650 000 euros d’amendes contre CNews pour des soi-disant « manquements répétés à son obligation de maîtrise de l’antenne ».",
+            "Retrouvez mon projet présidentiel pour 2027 : un projet pour rétablir l’autorité de l’État et redresser la France👇",
+            "Voir les commentaires Like reaction Sad reaction Angry reaction Reactions: 28 Partages : 10 Commentaires : 2",
+            "Voir les commentaires Like reaction Angry reaction Reactions: 89 Partages : 42 Commentaires : 10",
+            "Il n’y a décidément pas un seul domaine où cette institution réussisse… ... Voir plus Voir moins"
+          ]
+        },
+        {
+          "url": "https://www.debout-la-france.fr/projet/economie-travail/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": [
+            "Cette politique s’est notamment traduite par la disparition de 1,4 millions d’emplois industriels dans l’Hexagone depuis 1989 et par une explosion de notre déficit commercial sur les biens qui a atteint 69 milliards d’euros en 2025 et la somme incroyable de 400 milliards d’euros sur la période 2022-2025. À noter qu’en moyenne annuelle, entre 2007 et 2024, le solde de la France avec l’UE s’établit ",
+            "Ceux qui passent leur vie à donner des leçons de bonne gestion et de réalisme aux Français ont tout simplement ruiné la France pour rien ! Les pseudo « réformes » des gouvernements successifs ont abîmé l’État et le service public sans jamais rétablir l’équilibre des comptes ou réduire la pression fiscale, qui l’un et l’autre, battent de tristes records. Notre pays est en quasi-faillite avec un déf",
+            "Notre projet sera financé par une lutte implacable contre les gaspillages (fraude sociale massive, coût de l’immigration illégale, financement de la dette, contribution versée à Bruxelles, économie des intérêts d’emprunt, subventions aux énergies intermittentes…) ainsi que des recettes fiscales supplémentaires issues de la lutte contre la fraude fiscale et de l’optimisation illégitime de certaines",
+            "Ces 100 milliards d’euros d’économies et ces 40 milliards d’euros de recettes nouvelles, soit 140 milliards de ressources supplémentaires, nous permettent de financer 90 milliards d’euros de baisse d’impôt et de dépenses nouvelles et ainsi de réduire le déficit budgétaire de 50 milliards d’euros sans compter l’effet de la croissance. Le déficit budgétaire sera inférieur à 100 milliards d’euros à t",
+            "Nous intégrons également les gains de cotisations et de fiscalité d’un montant total de 50 milliards d’euros supplémentaires permis par la relance de la croissance et 2 millions d’emplois supplémentaires : dans le détail, nous prenons comme hypothèse qu’un point de croissance équivaut à 10 milliards de recettes fiscales supplémentaires. Notre plan de relance vise à créer 2 millions d’emplois en 5 ",
+            "Alléger les impôts des particuliers de 9 milliards d’euros immédiatement et de 12,5 milliards à l’issue du quinquennat avec des mesures très concrètes pour baisser les prix des carburants, promouvoir la famille, faciliter la natalité et les transmissions : supprimer les droits de succession sur la résidence principale, les droits de mutation pour les primo-accédants, revenir sur le matraquage fisc",
+            "Doter chaque nouveau-né français d’un capital de 10 000 euros qui sera bloqué jusqu’à sa retraite et qui sera géré par un fonds public de capitalisation français, inspiré du modèle du fonds souverain norvégien. À 60 ans, le bénéficiaire disposerait ainsi d’un socle de retraite par capitalisation, qui viendrait en complément de la retraite par répartition. Avec un rendement net de 4 %, le citoyen f",
+            "Faute de stratégie de patriotisme économique cohérente pour défendre nos intérêts face à la mondialisation déloyale et notre incapacité à corriger notre dérive bureaucratique, notre tissu industriel s’est effondré, notre déficit commercial a explosé, entraînant une crise profonde et durable qui alimente le chômage de masse structurel et la faiblesse de nos recettes fiscales et sociales.",
+            "Nous appliquerons un projet économique, budgétaire et fiscal qui sort complètement du cadre inefficace dans lequel est piégée la France. Nous remplacerons le cercle vicieux de l’appauvrissement collectif par un cercle vertueux combinant la relance de la production en France, la juste récompense du travail et des investissements pour préparer l’avenir.",
+            "La lutte contre les fraudes à la sécurité sociale qui nous permettra d’économiser 20 milliards d’€ par an, cette estimation constituant une fourchette plutôt basse des travaux d’estimation de ce type de fraude. Nous ajoutons l’arrêt des pompes aspirantes migratoires pour atteindre un chiffre global de 25 milliards d’€ par an à récupérer.",
+            "Les gouvernements passés cherchent à acheter la paix sociale par la dépense publique. Or sans stratégie commerciale et industrielle pour créer de la richesse sur le sol français, l’argent public finance en pure perte une consommation qui se nourrit des importations à bas coûts des pays émergents et de nos principaux concurrents.",
+            "Garantir l’égalité des territoires avec 4 milliards d’€ d’investissements supplémentaires pour nos territoires. Avec les subsides du fonds pour la relocalisation qui sont accordés en échange d’une implantation de nature à rééquilibrer notre territoire, ce sont plus de 7 milliards par an qui seront octroyés à la ruralité.",
+            "Supprimer progressivement les agences d’État : ADEME, ARS, ANAH, AFITF, INERIS, VNF… qui coûtent 80 milliards d’euros par an avec des frais de structures alors que leurs missions pourraient être reprises dans le cadre de leurs ministères de tutelle, avec un objectif de 20 milliards d’euros par an au bout de 3 ans.",
+            "Créer un système de congé parental optionnel, complémentaire aux congés maternité et paternité existants, paritaire et rémunéré : les couples se partageraient ainsi 360 jours – trois mois chacun et six à se répartir – avec prise en charge par l’État de près de 50 % du salaire avec un plafond à 3 000 € nets",
+            "La santé des Français (2 milliards d’€ par an) : sauver l’hôpital, la médecine de ville, lutter contre les déserts médicaux, revaloriser la consultation généraliste, développer les maisons et les camions de santé lesquels apportent un local de soins dans des communes isolées géographiquement.",
+            "Supprimer l’échelon régional, le mandat de conseiller régional, les intercommunalités inutiles, le Conseil économique, social et environnemental (CESE) tout en renforçant le pouvoir des maires et des conseils départementaux avec un objectif de 10 milliards d’euros par an au bout de 3 ans.",
+            "16 milliards d’€ de baisses d’impôts et charges et de soutien pour les entreprises qui produisent en France : créer un million d’emplois en allégeant les charges, en donnant un bonus fiscal et en assurant des subventions aux entreprises qui relocalisent ou s’installent en France.",
+            "Supprimer les subventions aux associations clientélistes et immigrationnistes, contraires à l’intérêt général avec un objectif de 10 milliards d’euros par an au bout de 3 ans (le total des subventions publiques accordées aux associations est de 23 milliards d’euros par an).",
+            "Les finances publiques de la France ont été considérablement détériorées par les politiques contreproductives menées depuis trente ans. Notre pays est piégé dans une spirale infernale de récession économique, de dégradation des comptes publics et de racket fiscal.",
+            "La famille (3 milliards d’€ par an) : retrouver un dynamisme démographique est crucial, aussi nous souhaitons créer un système de congé parental optionnel (1,5 milliard d’€) et revenir sur les politiques anti-familles des gouvernements Hollande et Macron.",
+            "3 milliards d’€ pour préparer la France à relever les défis de demain : investir massivement dans la recherche scientifique afin de convertir les inventions en innovations industrielles et se doter d’une vraie stratégie maritime.",
+            "Les mesures radicales prises pour réaliser d’importantes économies et faire rentrer des recettes qui ne pèsent pas sur les forces vives dès le début du quinquennat permettent d’amorcer dès 2028 la réduction des déficits publics.",
+            "Patrimoine : supprimer les droits de succession sur la résidence principale et faciliter les donations en doublant l’ensemble des plafonds d’exonération et en divisant par 2 l’ensemble des durées permettant d’être exonéré",
+            "Faciliter la transmission d’entreprises en les exonérant de droits de succession et de donation sur 90 % de leur valeur (75 % aujourd’hui) et suppression pour les 100 premiers hectares de terres agricoles et viticoles",
+            "Revaloriser les salaires des professeurs en deux temps : 20 % d’augmentation automatique pour tous les professeurs, et 20 % supplémentaires en contrepartie d’heures de soutien scolaire auprès des élèves en difficulté"
+          ]
+        },
+        {
+          "url": "https://www.debout-la-france.fr/projet/sante/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 120,
+          "added": [
+            "Dans le même temps, notre pays a perdu une part importante de son indépendance pharmaceutique. Entre 60 et 80 % des principes actifs utilisés en Europe sont fabriqués hors de l’Union européenne. En 2025, 3 887 ruptures ou risques de rupture de médicaments ont été signalés en France. Une telle dépendance expose directement la santé de nos concitoyens aux décisions et aux difficultés de production d",
+            "Ce déclassement sanitaire n’est pas une fatalité. Il est le résultat de choix politiques qui ont progressivement affaibli notre appareil de soins : limitation excessive du nombre de médecins formés, fermetures de lits et d’établissements, ultra-concentration des moyens, multiplication et empilement des structures administratives, dégradation des conditions de travail et abandon progressif de notre",
+            "Le financement et la mise en œuvre de ces engagements reposeront d’abord sur une meilleure organisation des dépenses existantes, la réduction des structures administratives inutiles, la lutte contre les fraudes, la suppression des actes redondants et une évaluation rigoureuse de l’efficacité des dépenses de santé. Les économies effectivement réalisées seront réinvesties dans les soins, la formatio",
+            "Former davantage de médecins et de soignants. Redonner à la médecine de ville les moyens de couvrir le territoire. Sauver l’hôpital public. Faire de la prévention une priorité. Simplifier l’organisation administrative. Combattre les conflits d’intérêts. Produire à nouveau en France les médicaments indispensables à notre population.",
+            "La santé ne se construit pas uniquement à l’hôpital. Elle dépend aussi de l’alimentation, de l’activité physique, de l’environnement, des conditions de travail et de la prévention. Chacun doit pouvoir devenir acteur de sa santé, avec l’accompagnement des professionnels et les moyens que la collectivité doit lui donner.",
+            "La France ne peut pas continuer à former trop peu de médecins, puis à dépendre de praticiens formés à l’étranger et dont on ne connaît pas toujours précisément le niveau, au risque d’ailleurs de priver certains pays, notamment les plus pauvres, de professionnels dont ils ont eux-mêmes un besoin vital.",
+            "Réexaminer l’aide médicale de l’État afin de recentrer son dispositif sur les urgences sanitaires, les maladies contagieuses et les situations médicales qui nécessitent une prise en charge indispensable, dans le respect des obligations humanitaires, constitutionnelles et internationales de la France.",
+            "Il faut également mettre fin à une situation dans laquelle des étudiants et des internes, souvent mal rémunérés et soumis à des conditions de travail éprouvantes, sont indispensables au fonctionnement quotidien des hôpitaux sans bénéficier de la reconnaissance et de l’accompagnement nécessaires.",
+            "Pendant que les grandes structures se développent, les territoires ruraux perdent leurs médecins. Pendant que les prix des médicaments étaient tirés vers le bas sans toujours tenir suffisamment compte de la sécurité des approvisionnements, notre production industrielle partait à l’étranger.",
+            "Augmenter significativement les capacités d’accueil des instituts de formation en soins infirmiers, en demandant aux régions d’engager rapidement un plan de développement des places ou en reprenant la main, notamment pour les infirmiers anesthésistes et les infirmiers de bloc opératoire.",
+            "Le système de santé français, conçu à la Libération et profondément modernisé lors du retour au pouvoir du général de Gaulle, notamment par la réorganisation hospitalière et le développement d’une médecine de qualité, a longtemps constitué l’une des grandes fiertés de notre pays.",
+            "Adapter également l’offre hospitalière aux besoins de chaque territoire : certains établissements pourront être réorientés, lorsque cela est médicalement pertinent, vers des activités de soins de proximité, de rééducation, de réadaptation ou d’accompagnement de la dépendance.",
+            "Renforcer les stages cliniques, l’apprentissage des gestes médicaux, le diagnostic, l’observation et la relation avec le patient. Réintroduire des enseignements d’histoire de la médecine pour transmettre aux futurs praticiens la profondeur et l’héritage de leur discipline.",
+            "Organiser des consultations avancées régulières de généralistes et de spécialistes venant de territoires mieux dotés vers les zones sous-médicalisées. Les frais de déplacement et de fonctionnement seront pris en charge afin que ces consultations puissent être pérennes.",
+            "Or, nous manquons de médecins, d’infirmiers, d’aides-soignants et de nombreux autres professionnels. Cette pénurie est d’autant plus préoccupante qu’elle résulte en partie de décisions politiques qui ont durablement limité les capacités de formation de notre pays.",
+            "Fixer une progression de l’objectif national des dépenses d’assurance maladie (ONDAM) qui tienne réellement compte du vieillissement de la population, des besoins sanitaires, des progrès médicaux et des capacités nécessaires au fonctionnement des établissements.",
+            "Il était l’expression concrète d’une certaine idée de la France : celle d’une Nation qui soigne et protège ses citoyens, qui garantit à chacun l’accès aux soins et qui considère que la santé est un droit qui ne dépend ni de la fortune ni du lieu où l’on habite.",
+            "Pour les soins programmés des personnes étrangères qui ne relèvent d’aucun régime d’assurance maladie applicable en France, mettre en place une garantie préalable de paiement des frais médicaux, sous réserve des situations d’urgence et des obligations légales.",
+            "Fixer un objectif de mobilisation d’une part des budgets de recherche et développement des grands groupes en faveur des partenariats avec les entreprises innovantes françaises, notamment pour les transferts de technologie et les mises à l’échelle industrielle.",
+            "Permettre aux diplômés en pharmacie, kinésithérapie, maïeutique et soins infirmiers de candidater, sur dossier et concours spécifique, à des admissions directes en deuxième ou troisième année de médecine, selon leur parcours et les compétences déjà acquises.",
+            "Améliorer les conditions matérielles des étudiants et des internes : rémunération, logement, restauration, accompagnement psychologique et conditions de travail. Les hôpitaux devront notamment disposer de lieux de repos adaptés pour les personnels de garde.",
+            "Développer les places en établissements spécialisés afin de mettre fin aux départs contraints de personnes handicapées françaises vers la Belgique. Reconnaître enfin le rôle essentiel des aidants familiaux en leur garantissant un véritable droit au répit.",
+            "Obliger les mutuelles et les assurances complémentaires à présenter clairement, sur leurs devis et leurs documents annuels, la répartition des cotisations entre remboursements de soins, frais de gestion, publicité, communication et sponsoring.",
+            "Supprimer les épreuves redondantes et simplifier les modalités d’accès à la médecine générale, notamment le passage obligatoire par des épreuves qui ne doivent pas constituer une sélection supplémentaire sans réelle justification pédagogique.",
+            "À l’inverse, les médicaments présentant une véritable innovation thérapeutique devront bénéficier d’une procédure d’accès et de remboursement plus rapide, avec un objectif de réduction du délai entre autorisation et remboursement à 180 jours."
+          ]
+        }
+      ],
+      "new_pages": []
+    },
+    "le-pen": {
+      "changed_pages": [
+        {
+          "url": "https://marinelepen.com/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 0,
+          "added": [
+            "Le samedi 16 janvier à 15h, venez nombreux au Chorus, au Parc des Expositions de Vannes, pour le grand meeting de Marine Le Pen et Jordan Bardella.",
+            "Le Chorus, Parc des Expositions de Vannes"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://marinelepen.com/materiel-de-campagne/01a2756b-4baa-792f-af91-a0b322d7ffd3/telecharger",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://marinelepen.com/materiel-de-campagne/affiche-de-noel/01a2756b-4baa-792f-af91-a0b322d7ffd3",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "lisnard": {
+      "changed_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": [
+            "Prochains rendez-vous : Washington (états-Unis), Calvi, Briançon et Alès"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 9,
+          "added": [
+            "🇫🇷 Prochaine rencontre Nouvelle Énergie à Washington : retrouvons-nous autour d un verre pour faire connaissance et échanger entre adhérents et sympathisants. Mercredi 16 décembre à 18h (heure de Washington) Continental Pool Lounge, 1911 Fort Myer Drive, Arlington, VA 22209 Inscription : https://luma.com/9u81gybl – Infos et contact : etatsunis@unenouvelleenergie.fr",
+            "Les relais Nouvelle Énergie Hautes-Alpes invitent les adhérents et sympathisants de Briançon et des alentours à un afterwork pour échanger, se rencontrer et répondre à toutes vos questions. Mercredi 16 décembre, 18h, à Briançon Circus Casino Briançon, 7 avenue Maurice Petsche, 05100 Briançon Inscription via le lien de cette page",
+            "Pierre Alessandrini, relais Nouvelle Énergie pour la Corse, vous invite à une réunion publique en Balagne, l occasion d échanger sur l actualité politique et le projet de David Lisnard. Mercredi 16 décembre, 18h, à Calvi Centre social de Cardellu, route de Santore Inscription via le lien de cette page",
+            "Benoît Rautureau et Joyce Gicquel, de Nouvelle Énergie Gironde, vous invitent à une soirée conviviale pour échanger autour des idées et du projet de David Lisnard. Mercredi 16 décembre, 18h30, à Gradignan Salle de Saint-Géry, allée Fernand Lataste Inscription via le lien de cette page",
+            "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE HAUTE-CORSE : CALVI",
+            "AFTERWORK NOUVELLE ÉNERGIE HAUTES-ALPES : BRIANÇON",
+            "AFTERWORK NOUVELLE ÉNERGIE ÉTATS-UNIS : WASHINGTON",
+            "Continental Pool Lounge, Washington (États-Unis)",
+            "Circus Casino Briançon, BRIANÇON, HAUTES-ALPES",
+            "Centre social de Cardellu, CALVI, HAUTE-CORSE",
+            "SOIRÉE NOUVELLE ÉNERGIE GIRONDE : GRADIGNAN"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-daccueil-des-nouveaux-adherents-montreuil-2026-12-16/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/apero-habdo-jeunes-energies-paris-paris-15eme-2026-12-16/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/tour-des-yvelines-avec-aurelien-duchene-chercheur-chroniqueur-sur-lci-quelle-pui-bois-darcy-2026-12-17/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/apero-rencontre-nouvelle-energie-israel-jerusalem/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/cafe-de-noel-bretigny-sur-orge-2026-12-19-84c81a63/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-houlgate-2026-12-19/",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "melenchon": {
+      "changed_pages": [
+        {
+          "url": "https://lafranceinsoumise.fr/actualites/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": [
+            "Scandale : le Gouvernement sacrifie une deuxième fois l’indemnisation des orphelins de Malgré-Nous par 49-3"
+          ]
+        },
+        {
+          "url": "https://melenchon2027.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-claire-lejeune/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-decreter-letat-durgence-sociale/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-abdelkader-lahmar-mathilde-panot-et-bally-bagayoko/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-gabriel-amard-et-charlene-descollonges/",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "philippe": {
+      "changed_pages": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 8,
+          "added": [
+            "Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) · 12 déc. 2026 Berlin (Allemagne) · 11 déc. 2026 Séance de dédicaces à Lamartine : « Le pari de la vérité » · 9 déc. 2026 Congrès de la FNAIM · 8 déc. 2026 Grand oral de l’Association de la presse présidentielle · 7 déc. 2026 Cérémonie d’hommage national aux victimes de l’attentat terroriste survenu à Trappes et à La Verrière · 4 déc. 2",
+            "15 décembre 2026 BFMTV – Édouard Philippe : « On ne fait pas le match en décembre » 11 décembre 2026 BFMTV – Édouard Philippe sur la dissuasion nucléaire : « Il y a des sujets plus grands que nous » 9 décembre 2026 « Le Pari de la vérité » : le nouveau livre d’Édouard Philippe 9 décembre 2026 BFMTV – Ordre et progrès : Édouard Philippe face à Apolline de Malherbe 8 décembre 2026 C À VOUS – Édouard",
+            "6 décembre 2026 FRANCE INTER - FRANCE 2 – Travailler plus, travailler mieux : Édouard Philippe dans Franc Jeu 26 novembre 2026 Parlons santé, chez vous, avec Édouard Philippe 18 novembre 2026 · Conférence de presse Édouard Philippe présente son programme et dévoile les Voix de la campagne 17 novembre 2026 · Conférence de presse Édouard Philippe présente le premier volume de son programme président",
+            "11 décembre 2026 BFMTV – Édouard Philippe sur la dissuasion nucléaire : « Il y a des sujets plus grands que nous »",
+            "8 décembre 2026 C À VOUS – Édouard Philippe : « Je ne vais pas gagner sur la démagogie »",
+            "9 décembre 2026 BFMTV – Ordre et progrès : Édouard Philippe face à Apolline de Malherbe",
+            "17 photos Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) 12 déc. 2026",
+            "15 décembre 2026 BFMTV – Édouard Philippe : « On ne fait pas le match en décembre »",
+            "11 photos Aux côtés des commerçants et habitants sinistrés (Paris) 20 oct. 2026",
+            "Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne)",
+            "Aux côtés des commerçants et habitants sinistrés (Paris)",
+            "33 photos Charleville-Mézières (Ardennes) 22 oct. 2026",
+            "19 photos Sommet de l’Élevage 9 oct. 2026",
+            "11 photos Mondial de l’Auto 14 oct. 2026",
+            "10 photos Dijon (Côte-d’Or) 11 oct. 2026"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/bfmtv-edouard-philippe-on-ne-fait-pas-le-match-en-decembre",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/bfmtv-dissuasion-nucleaire-il-y-a-des-sujets-plus-grands-que-nous",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/bfmtv-ordre-et-progres-edouard-philippe-face-a-apolline-de-malherbe",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/c-a-vous-je-ne-vais-pas-gagner-sur-la-demagogie",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/rtl-edouard-philippe-j-ai-passe-l-age-d-avoir-peur-d-etre-moi-meme",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/france-inter-france-2-travailler-plus-travailler-mieux-edouard-philippe-dans-franc-jeu",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/franceinfo-edouard-philippe-ecole-justice-etat-sauvons-nos-services-publics",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "roussel": {
+      "changed_pages": [
+        {
+          "url": "https://www.fabienroussel2027.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.pcf.fr/posts/42pTKBzkMPAhDp103K9tql/cuba-une-solidarite-en-actes",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.pcf.fr/resources/yhGVGWjOP209qCWMSBXm0/plan-climat-empreinte-2050-discours-d-introduction-de-fabien-roussel-6-novembre-2023",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "tondelier": {
+      "changed_pages": [
+        {
+          "url": "https://marinetondelier.fr",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 2,
+          "added": [
+            "Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition autour de la candidature de Jean-Luc Mélenchon. Je quitte la course à l'Élysée, pas le débat présidentiel.",
+            "Discours de Marine Tondelier annonçant que la coalition avec La France insoumise est votée par Les Écologistes"
+          ]
+        },
+        {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.pourlecologie.fr/blog/discours-retrait-candidature-tondelier",
+          "first_seen": "2026-12-15"
+        }
+      ]
+    },
+    "zemmour": {
+      "changed_pages": [
+        {
+          "url": "https://www.parti-reconquete.fr/#actualites",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 10,
+          "added": [
+            "Jeune je jouais au football, ailier droit ou avant-centre. Mon panthéon de jeune homme commence par un footballeur : Johan Cruyff. À l’Ajax d’Amsterdam, Rinus Michels et lui ont révolutionné le football. Le Paris Saint-Germain joue encore comme eux. Cruyff est le plus grand joueur de tous les temps. Puis Platini est venu : enfin, la France entrait dans le cercle des grandes nations du foot.",
+            "Un rappeur ne vaut pas Brel, et Brel ne vaut pas Chateaubriand. Brel le savait, et Aznavour lisait Verlaine et Rimbaud. Puis l’idéologie de Jack Lang a imposé le « tout se vaut ». Avec Naulleau, chez Ruquier, nous avons remis de la hiérarchie, et c’est cela qui a choqué. Ceux qui étaient adolescents à l’époque ont aujourd’hui 30 ou 35 ans, et ils me disent que nous les avons formés.",
+            "On me demande de respecter les bienséances de l’époque. Ce ne sont pas des règles de politesse : ce sont des règles de censure idéologique. La gauche a toujours fait ça : sous la Révolution, au XIXe siècle, au XXe avec le communisme. C’est une Église, qui a détruit le catholicisme pour imposer sa religion, son langage et ses règles. Je ne me soumets pas.",
+            "Dans les années 60, ma mère marchait en minijupe et en bottes. C’était Brigitte Bardot sur sa Harley-Davidson. Elle venait d’Algérie, où depuis des siècles les femmes étaient voilées. En France, sa minijupe ne choquait personne. Pas de violence, pas de grilles, pas de codes. La banlieue française, c’était ça.",
+            "L’art de vivre à la française, mes parents en étaient fascinés. En Algérie, les Français avaient reproduit partout la sous-préfecture : l’église, la mairie, la petite place avec ses bistrots. Mon grand-père maternel tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+            "Chers amis, je vous dis : à tout de suite dans l’émission de Darius Rochebin sur LCI. Je vous donne ensuite rendez-vous ce jeudi sur CNews. Puis, ce samedi à Saint-Tropez pour ma dernière dédicace de l’année du Casse du siècle. 👉 Inscrivez-vous : sarahknafo.fr (LIEN EN STORIE)",
+            "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté ! Vos mots me vont droit au cœur. Je les emporte avec moi pour notre campagne.",
+            "J’étais sur la scène de La Nuit de la liberté, devant une salle pleine. Merci pour cet accueil si chaleureux ! En avant avec @ericzemmour_ ! 🚀",
+            "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+            "Sarah Knafo réagit au scandale du périscolaire à Paris. #legend #legendmedia",
+            "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté !",
+            "⚽️ Jeune je jouais au football, ailier droit ou avant-centre."
+          ]
+        },
+        {
+          "url": "https://www.parti-reconquete.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 10,
+          "added": [
+            "Jeune je jouais au football, ailier droit ou avant-centre. Mon panthéon de jeune homme commence par un footballeur : Johan Cruyff. À l’Ajax d’Amsterdam, Rinus Michels et lui ont révolutionné le football. Le Paris Saint-Germain joue encore comme eux. Cruyff est le plus grand joueur de tous les temps. Puis Platini est venu : enfin, la France entrait dans le cercle des grandes nations du foot.",
+            "Un rappeur ne vaut pas Brel, et Brel ne vaut pas Chateaubriand. Brel le savait, et Aznavour lisait Verlaine et Rimbaud. Puis l’idéologie de Jack Lang a imposé le « tout se vaut ». Avec Naulleau, chez Ruquier, nous avons remis de la hiérarchie, et c’est cela qui a choqué. Ceux qui étaient adolescents à l’époque ont aujourd’hui 30 ou 35 ans, et ils me disent que nous les avons formés.",
+            "On me demande de respecter les bienséances de l’époque. Ce ne sont pas des règles de politesse : ce sont des règles de censure idéologique. La gauche a toujours fait ça : sous la Révolution, au XIXe siècle, au XXe avec le communisme. C’est une Église, qui a détruit le catholicisme pour imposer sa religion, son langage et ses règles. Je ne me soumets pas.",
+            "Dans les années 60, ma mère marchait en minijupe et en bottes. C’était Brigitte Bardot sur sa Harley-Davidson. Elle venait d’Algérie, où depuis des siècles les femmes étaient voilées. En France, sa minijupe ne choquait personne. Pas de violence, pas de grilles, pas de codes. La banlieue française, c’était ça.",
+            "L’art de vivre à la française, mes parents en étaient fascinés. En Algérie, les Français avaient reproduit partout la sous-préfecture : l’église, la mairie, la petite place avec ses bistrots. Mon grand-père maternel tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+            "Chers amis, je vous dis : à tout de suite dans l’émission de Darius Rochebin sur LCI. Je vous donne ensuite rendez-vous ce jeudi sur CNews. Puis, ce samedi à Saint-Tropez pour ma dernière dédicace de l’année du Casse du siècle. 👉 Inscrivez-vous : sarahknafo.fr (LIEN EN STORIE)",
+            "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté ! Vos mots me vont droit au cœur. Je les emporte avec moi pour notre campagne.",
+            "J’étais sur la scène de La Nuit de la liberté, devant une salle pleine. Merci pour cet accueil si chaleureux ! En avant avec @ericzemmour_ ! 🚀",
+            "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+            "Sarah Knafo réagit au scandale du périscolaire à Paris. #legend #legendmedia",
+            "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté !",
+            "⚽️ Jeune je jouais au football, ailier droit ou avant-centre."
+          ]
+        },
+        {
+          "url": "https://www.budget2027.fr/",
+          "changed_at": "2026-12-15",
+          "removed_blocks": 0,
+          "added": [
+            "Ses priorités pour la France, ses vidéos et toutes les façons d’agir avec lui : rendez-vous sur son site.",
+            "ericzemmour.fr ericzemmour.fr ericzemmour.fr ericzemmour.fr ericzemmour.fr ericzemmour.fr",
+            "★ Découvrez le projet d’Éric Zemmour www.ericzemmour.fr → Sarah Knafo Le Casse du siècle"
+          ]
+        }
+      ],
+      "new_pages": []
+    }
+  }
 }
