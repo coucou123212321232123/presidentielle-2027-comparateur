@@ -1,6 +1,6 @@
 {
   "since": "2026-12-14",
-  "generated": "2026-12-15",
+  "generated": "2026-12-16",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
@@ -16,18 +16,29 @@
         },
         {
           "url": "https://www.lutte-ouvriere.org/portail/index.html",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 4,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 10,
           "added": [
+            "Plusieurs candidats à la présidentielle, dont Lisnard, se sont prononcé pour l’interdiction du syndicat de la magistrature. Édouard Philippe est carrément pour interdire tous les syndicats de magistrats, le RN pour leur interdire toute prise de position politique.",
+            "La justice portugaise vient d’inculper 21 personnes pour trafic d’êtres humains pour le compte d’exploitants agricoles. Les victimes sont des travailleurs en situation irrégulière, originaires du Timor-Oriental, d'Inde et du Bangladesh.",
             "L'éditorial en vidéo : Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs…",
             "Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs !",
             "LCI : Jean-Pierre Mercier intervient dans l'émission de Sarah Knafo",
-            "Contre le racisme et pour la régularisation !"
+            "Contre le racisme et pour la régularisation !",
+            "Pesticides : autorités aveugles et muettes",
+            "Juges : la laisse pourrait se raccourcir",
+            "Portugal : trafic abject d’êtres humains"
           ]
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=15",
           "changed_at": "2026-12-15",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "changed_at": "2026-12-16",
           "removed_blocks": 1,
           "added": []
         }
@@ -44,9 +55,11 @@
         },
         {
           "url": "https://attalpresident.fr/programme",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 1,
-          "added": []
+          "changed_at": "2026-12-16",
+          "removed_blocks": 2,
+          "added": [
+            "les artisans, commerçants et chefs d entreprise Une fiscalité qui ne bouge pas pendant cinq ans, et une administration qui répond dans un délai fixé."
+          ]
         }
       ],
       "new_pages": []
@@ -67,9 +80,17 @@
     "dupont-aignan": {
       "changed_pages": [
         {
+          "url": "https://www.dupontaignan.fr/actualite/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 1,
+          "added": [
+            "Osez penser par vous-mêmes ! · Cnews · Objectif Élysée 2027, 15/12/2026"
+          ]
+        },
+        {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 24,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 66,
           "added": [
             "Protéger les enfants est une nécessité absolue. Mais cette protection ne peut servir de justification à un contrôle généralisé de l’identité numérique. À quelques mois de l’élection présidentielle, les Français méritent un véritable débat sur les conséquences de cette loi pour leurs libertés. Bruxelles n’a pas à décider à la place de la France. Nos libertés et notre souveraineté ne sont pas à géom",
             "Les concessionnaires autoroutiers menacent d’augmenter les péages jusqu’à 60 % alors qu’ils engrangent des profits considérables depuis la privatisation. Je propose de supprimer les péages à la fin des concessions, entre 2031 et 2036, et de financer l’entretien par une vignette sur les camions étrangers. Les autoroutes doivent servir les Français, pas enrichir les concessionnaires !",
@@ -81,21 +102,21 @@
             "Pour interdire les réseaux sociaux aux moins de 15 ans, il faudra vérifier l’âge des utilisateurs et donc contrôler l’identité numérique des français qui s’informent sur les réseaux sociaux. Et demain l’ARCOM tracera-t-il les opinions de chaque Français ?",
             "Je veux que ce principe soit appliqué partout en France. L’argent des contribuables n’est pas inconditionnel. La solidarité nationale doit aller de pair avec le respect des règles, de l’autorité publique et des autres citoyens.",
             "Alors que le continent européen regorge de bâtiments magnifiques et historiques, l’Union européenne a choisi pour ses billets ses propres édifices, froids, laids et à l’image de cette technocratie déconnectée.",
+            "La question migratoire est centrale, je propose un référendum car l’Union européenne est structurellement immigrationniste, il faut reprendre en main notre politique migratoire. ... Voir plus Voir moins",
             "Qui l’eût cru ! 3,5 % dans les sondages malgré une invisibilisation médiatique. Imaginez un peu si j’avais le même temps de parole qu’Éric Zemmour, que Fabien Roussel ou que Raphaël Glucksmann...",
             "À Yerres, nous avons fait un choix : les aides municipales ne peuvent pas être considérées comme un dû lorsque leurs bénéficiaires commettent des actes de délinquance dans la commune.",
             "Lui qui est est incapable de lutter efficacement contre la pédocriminalité, et refuse la création d’une commission d’enquête parlementaire sur l’affaire Epstein.",
             "On ne peut pas réclamer des droits sans accepter de devoirs. C’est aussi une question de justice et de respect envers tous ceux qui contribuent par leurs impôts.",
             "📺 Retrouvez-moi demain à 21:00, dans l’émission \"Objectif Elysée 2027\" sur CNEWS et Europe 1 , au micro de Laurence Ferrari 🎙️ ... Voir plus Voir moins",
             "81 695 km de câbles et 100 % du territoire couvert. C’est la preuve que les territoires ruraux ne sont pas condamnés à rester à l’écart du progrès.",
+            "Je veux investir 20 milliards d’euros dans Mistral. Pas question que ce fleuron français passe dans les mains étrangères. ... Voir plus Voir moins",
             "La Bretagne a achevé le déploiement de la fibre optique sur l’ensemble de son territoire, avec quatre ans d’avance sur le calendrier initial !",
             "À quelques mois de l’élection présidentielle, le gouvernement veut censurer les réseaux sociaux sous le faux prétexte de protéger la jeunesse.",
+            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Sad reaction Reactions: 305 Partages : 53 Commentaires : 15",
             "📺 Retrouvez-moi demain à 21:00, dans l’émission « Objectif Elysée 2027 » sur @cnews et @europe1, au micro de @laurenceferrarioff 🎙️",
             "www.leparisien.fr/essonne-91/a-yerres-nicolas-dupont-aignan-suspend-les-aides-aux-jeunes-delinqua... ... Voir plus Voir moins",
-            "650 000 euros d’amendes contre CNews pour des soi-disant « manquements répétés à son obligation de maîtrise de l’antenne ».",
-            "Retrouvez mon projet présidentiel pour 2027 : un projet pour rétablir l’autorité de l’État et redresser la France👇",
-            "Voir les commentaires Like reaction Sad reaction Angry reaction Reactions: 28 Partages : 10 Commentaires : 2",
-            "Voir les commentaires Like reaction Angry reaction Reactions: 89 Partages : 42 Commentaires : 10",
-            "Il n’y a décidément pas un seul domaine où cette institution réussisse… ... Voir plus Voir moins"
+            "Voir les commentaires Like reaction Love reaction Haha reaction Angry reaction Reactions: 123 Partages : 29 Commentaires : 8",
+            "650 000 euros d’amendes contre CNews pour des soi-disant « manquements répétés à son obligation de maîtrise de l’antenne »."
           ]
         },
         {
@@ -163,7 +184,12 @@
           ]
         }
       ],
-      "new_pages": []
+      "new_pages": [
+        {
+          "url": "https://www.dupontaignan.fr/actualite/osez-penser-par-vous-memes-%c2%b7-cnews-%c2%b7-objectif-elysee-2027-15-12-2026/",
+          "first_seen": "2026-12-16"
+        }
+      ]
     },
     "le-pen": {
       "changed_pages": [
@@ -179,15 +205,15 @@
       ],
       "new_pages": [
         {
-          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
-          "first_seen": "2026-12-15"
-        },
-        {
           "url": "https://marinelepen.com/materiel-de-campagne/01a2756b-4baa-792f-af91-a0b322d7ffd3/telecharger",
           "first_seen": "2026-12-15"
         },
         {
           "url": "https://marinelepen.com/materiel-de-campagne/affiche-de-noel/01a2756b-4baa-792f-af91-a0b322d7ffd3",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
           "first_seen": "2026-12-15"
         }
       ]
@@ -196,16 +222,17 @@
       "changed_pages": [
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-          "changed_at": "2026-12-15",
+          "changed_at": "2026-12-16",
           "removed_blocks": 1,
           "added": [
-            "Prochains rendez-vous : Washington (états-Unis), Calvi, Briançon et Alès"
+            "Prochains rendez-vous : Washington (états-Unis), Calvi, Briançon et Alès",
+            "Revoir le meeting de David Lisnard à Lyon"
           ]
         },
         {
           "url": "https://www.unenouvelleenergie.fr/",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 9,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 10,
           "added": [
             "🇫🇷 Prochaine rencontre Nouvelle Énergie à Washington : retrouvons-nous autour d un verre pour faire connaissance et échanger entre adhérents et sympathisants. Mercredi 16 décembre à 18h (heure de Washington) Continental Pool Lounge, 1911 Fort Myer Drive, Arlington, VA 22209 Inscription : https://luma.com/9u81gybl – Infos et contact : etatsunis@unenouvelleenergie.fr",
             "Les relais Nouvelle Énergie Hautes-Alpes invitent les adhérents et sympathisants de Briançon et des alentours à un afterwork pour échanger, se rencontrer et répondre à toutes vos questions. Mercredi 16 décembre, 18h, à Briançon Circus Casino Briançon, 7 avenue Maurice Petsche, 05100 Briançon Inscription via le lien de cette page",
@@ -217,7 +244,80 @@
             "Continental Pool Lounge, Washington (États-Unis)",
             "Circus Casino Briançon, BRIANÇON, HAUTES-ALPES",
             "Centre social de Cardellu, CALVI, HAUTE-CORSE",
-            "SOIRÉE NOUVELLE ÉNERGIE GIRONDE : GRADIGNAN"
+            "SOIRÉE NOUVELLE ÉNERGIE GIRONDE : GRADIGNAN",
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 0,
+          "added": [
+            "Revoir le meeting de David Lisnard à Lyon"
           ]
         }
       ],
@@ -260,22 +360,24 @@
         },
         {
           "url": "https://melenchon2027.fr/",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 1,
-          "added": []
+          "changed_at": "2026-12-16",
+          "removed_blocks": 2,
+          "added": [
+            "Réunion publique avec Anthony Smith, Gabrielle Cathala et Benjamin Lucas"
+          ]
         }
       ],
       "new_pages": [
-        {
-          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-claire-lejeune/",
-          "first_seen": "2026-12-15"
-        },
         {
           "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-decreter-letat-durgence-sociale/",
           "first_seen": "2026-12-15"
         },
         {
           "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-abdelkader-lahmar-mathilde-panot-et-bally-bagayoko/",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-claire-lejeune/",
           "first_seen": "2026-12-15"
         },
         {
@@ -288,12 +390,13 @@
       "changed_pages": [
         {
           "url": "https://www.edouardphilippe.fr/actualites",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 8,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 9,
           "added": [
             "Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) · 12 déc. 2026 Berlin (Allemagne) · 11 déc. 2026 Séance de dédicaces à Lamartine : « Le pari de la vérité » · 9 déc. 2026 Congrès de la FNAIM · 8 déc. 2026 Grand oral de l’Association de la presse présidentielle · 7 déc. 2026 Cérémonie d’hommage national aux victimes de l’attentat terroriste survenu à Trappes et à La Verrière · 4 déc. 2",
             "15 décembre 2026 BFMTV – Édouard Philippe : « On ne fait pas le match en décembre » 11 décembre 2026 BFMTV – Édouard Philippe sur la dissuasion nucléaire : « Il y a des sujets plus grands que nous » 9 décembre 2026 « Le Pari de la vérité » : le nouveau livre d’Édouard Philippe 9 décembre 2026 BFMTV – Ordre et progrès : Édouard Philippe face à Apolline de Malherbe 8 décembre 2026 C À VOUS – Édouard",
             "6 décembre 2026 FRANCE INTER - FRANCE 2 – Travailler plus, travailler mieux : Édouard Philippe dans Franc Jeu 26 novembre 2026 Parlons santé, chez vous, avec Édouard Philippe 18 novembre 2026 · Conférence de presse Édouard Philippe présente son programme et dévoile les Voix de la campagne 17 novembre 2026 · Conférence de presse Édouard Philippe présente le premier volume de son programme président",
+            "Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) · 12 déc. 2026 Berlin (Allemagne) · 11 déc. 2026 Séance de dédicaces à Lamartine : « Le pari de la vérité » · 9 déc. 2026 Congrès de la FNAIM · 8 déc. 2026 Grand oral de l’Association de la presse présidentielle · 7 déc. 2026 Cérémonie d’hommage national aux victimes de l’attentat terroriste survenu à Trappes et à La Verrière · 4 déc. 2",
             "11 décembre 2026 BFMTV – Édouard Philippe sur la dissuasion nucléaire : « Il y a des sujets plus grands que nous »",
             "8 décembre 2026 C À VOUS – Édouard Philippe : « Je ne vais pas gagner sur la démagogie »",
             "9 décembre 2026 BFMTV – Ordre et progrès : Édouard Philippe face à Apolline de Malherbe",
@@ -302,6 +405,7 @@
             "11 photos Aux côtés des commerçants et habitants sinistrés (Paris) 20 oct. 2026",
             "Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne)",
             "Aux côtés des commerçants et habitants sinistrés (Paris)",
+            "1 photo Annemasse et Annecy (Haute-Savoie) 1er oct. 2026",
             "33 photos Charleville-Mézières (Ardennes) 22 oct. 2026",
             "19 photos Sommet de l’Élevage 9 oct. 2026",
             "11 photos Mondial de l’Auto 14 oct. 2026",
@@ -343,13 +447,97 @@
     "roussel": {
       "changed_pages": [
         {
+          "url": "https://www.pcf.fr/actualites",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 6,
+          "added": [
+            "Défense : contre le bilan désastreux d’Emmanuel Macron, une politique nécessaire de souveraineté nationale",
+            "1re conférence d’examen du TIAN à New York : faire progresser le désarmement nucléaire mondial",
+            "Engageons dès maintenant le plan national de renforcement du parti !",
+            "Lecornu jette des miettes à une jeunesse en colère",
+            "Nous avons besoin de la mobilisation de tous !",
+            "Prolétaires de tous les pays, unissons-nous !",
+            "Un besoin de relations sociales directes"
+          ]
+        },
+        {
           "url": "https://www.fabienroussel2027.fr/",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 1,
-          "added": []
+          "changed_at": "2026-12-16",
+          "removed_blocks": 11,
+          "added": [
+            "Fabien Roussel était en Isère pour une journée consacrée à l'innovation et aux technologies médicales. À Moirans, il a rencontré les salariés de Trixell, qui fabriquent des détecteurs numériques pour la radiologie. Thales, qui détient 51% de l'entreprise aux côtés de Philips et de Siemens, envisagerait de se recentrer sur l'armement. Les salariés s'inquiètent de l'arrivée d'un actionnaire étranger",
+            "Invité d'un grand entretien sur BFMTV, au micro du journaliste Maxime Switek, Fabien Roussel a répondu à David Lisnard, qui veut en finir avec les 35 heures. Avec ce projet, les salariés devront « travailler plus sans gagner plus » . Lui défend la hausse des salaires, des retraites et un État stratège, qui planifie et qui protège. Pour réindustrialiser le pays, il a utilisé l'exemple de la filière",
+            "Trois ans après sa première version, le Plan Climat Empreinte2050 a été présenté au siège du PCF, devant des scientifiques, des syndicalistes et des représentants des entreprises de l'énergie. Pour sortir des énergies fossiles, Fabien Roussel veut doubler la production d'électricité d'ici 2050, en s'appuyant sur le nucléaire et les renouvelables. Au-delà des 14 EPR prévus, il faudra selon les scie",
+            "Fabien Roussel a pris le volant avec Anne-Claire Coudray, de Saint-Amand-les-Eaux jusqu'à une entreprise familiale du ferroviaire à Crespin, dans l'émission Route Nationale, diffusée au 20h de TF1. Face à un dirigeant d'entreprise, Fabien Roussel a défendu la hausse des salaires. La baisse des charges énergétiques donnera aux entreprises des marges de manœuvre, et la commande publique doit servir ",
+            "Dans l’émission Route Nationale sur TF1, Fabien Roussel a défendu la retraite à 60 ans et une hausse des salaires",
+            "Au siège du PCF, Fabien Roussel a présenté ses propositions pour l’énergie et le climat",
+            "En déplacement en Isère, Fabien Roussel a défendu l’innovation dans le secteur médical",
+            "Sur BFMTV, Fabien Roussel veut reconstruire la France du travail",
+            "Lire le résumé du Plan Climat Empreinte2050 (PDF)."
+          ]
         }
       ],
       "new_pages": [
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/44r2VRb4tArkXfJDxdABDr/en-deplacement-en-isere-fabien-roussel-a-defendu-l-innovation-dans-le-secteur-medical",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/6zESk8akawz0YxDtFEvDlp/sur-bfmtv-fabien-roussel-veut-reconstruire-la-france-du-travail",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/6AwVIiXVdx385n9Dzcybjp/au-siege-du-pcf-fabien-roussel-a-presente-ses-propositions-pour-l-energie-et-le-climat",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/posts/38o5sPNsKdB7oe3GNajmQq/dans-l-emission-route-nationale-sur-tf1-fabien-roussel-a-defendu-la-retraite-a-60-ans-et-une-hausse-des-salaires",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/25eVDhswSroRu55DntU5oR/defense-contre-le-bilan-desastreux-d-emmanuel-macron-une-politique-necessaire-de-souverainete-nationale",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/NBCPUXJLO8M0M2iG88voO/1re-conference-d-examen-du-tian-a-new-york-faire-progresser-le-desarmement-nucleaire-mondial",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/1oh76TLTamdX8I34eCf7JF/lecornu-jette-des-miettes-a-une-jeunesse-en-colere",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/1iXyoZTpNSLZZ723nDIjaS/nous-avons-besoin-de-la-mobilisation-de-tous",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/4zIT1EWWCtm1zozXOk1p1l/proletaires-de-tous-les-pays-unissons-nous",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/GEKdwuKaFyhDcQ6cr9fBx/serie-1936-au-jour-le-jour-44",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/5m628AoScgaumd7Gce40Lr/un-besoin-de-relations-sociales-directes",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/pkPwmQ5XAUXcPDpMIKv1C/valeurs-communes",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/3BK98vBGMFnEmAEOy4sGVD/un-espoir-pour-la-fraternite",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/1n4BgfTncefjxNOMuM3E3J/engageons-des-maintenant-le-plan-national-de-renforcement-du-parti",
+          "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/4QDzfZ36gbzHfdb3Z1IWS5/priorite-le-billet-de-gerard-streiff",
+          "first_seen": "2026-12-16"
+        },
         {
           "url": "https://www.pcf.fr/posts/42pTKBzkMPAhDp103K9tql/cuba-une-solidarite-en-actes",
           "first_seen": "2026-12-15"
@@ -360,12 +548,30 @@
         }
       ]
     },
+    "ruffin": {
+      "changed_pages": [
+        {
+          "url": "https://francoisruffin.fr/category/actu/blog/",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 1,
+          "added": [
+            "Klégé : l’Etat doit se tenir aux côtés des salariés"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://francoisruffin.fr/klege-letat-doit-se-tenir-aux-cotes-des-salaries/",
+          "first_seen": "2026-12-16"
+        }
+      ]
+    },
     "tondelier": {
       "changed_pages": [
         {
           "url": "https://marinetondelier.fr",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 3,
           "added": [
             "Aujourd'hui, les Ecologistes ont décidé de rejoindre la coalition autour de la candidature de Jean-Luc Mélenchon. Je quitte la course à l'Élysée, pas le débat présidentiel.",
             "Discours de Marine Tondelier annonçant que la coalition avec La France insoumise est votée par Les Écologistes"
@@ -373,8 +579,8 @@
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 2,
           "added": []
         }
       ],
@@ -389,39 +595,51 @@
       "changed_pages": [
         {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 10,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 16,
           "added": [
+            "Le droit d’asile est devenu une véritable filière d’immigration. 150 000 étrangers chaque année ! Et même quand on leur refuse l’asile, on n’arrive plus à les expulser. Aujourd’hui, désolée, on n’accueille pas Victor Hugo et Soljenitsyne ! On reçoit des dossiers copiés-collés où, d’un demandeur à l’autre, revient la même histoire, mot pour mot. Demain ce sera oui à l’asile pour les combattants de…",
             "Jeune je jouais au football, ailier droit ou avant-centre. Mon panthéon de jeune homme commence par un footballeur : Johan Cruyff. À l’Ajax d’Amsterdam, Rinus Michels et lui ont révolutionné le football. Le Paris Saint-Germain joue encore comme eux. Cruyff est le plus grand joueur de tous les temps. Puis Platini est venu : enfin, la France entrait dans le cercle des grandes nations du foot.",
+            "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets. Ce soir, face à moi, un syndicaliste qui gagne exactement 2 000 euros par mois. Votre patron a déboursé 4 000 euros pour vous. Entre les deux, la moitié a disparu et vous ne l’avez pas vue passer. À partir du 16 de chaque mois, vous ne travaillez plus pour vous-même, mais pour l’État. Je ne suis ni la…",
             "Un rappeur ne vaut pas Brel, et Brel ne vaut pas Chateaubriand. Brel le savait, et Aznavour lisait Verlaine et Rimbaud. Puis l’idéologie de Jack Lang a imposé le « tout se vaut ». Avec Naulleau, chez Ruquier, nous avons remis de la hiérarchie, et c’est cela qui a choqué. Ceux qui étaient adolescents à l’époque ont aujourd’hui 30 ou 35 ans, et ils me disent que nous les avons formés.",
             "On me demande de respecter les bienséances de l’époque. Ce ne sont pas des règles de politesse : ce sont des règles de censure idéologique. La gauche a toujours fait ça : sous la Révolution, au XIXe siècle, au XXe avec le communisme. C’est une Église, qui a détruit le catholicisme pour imposer sa religion, son langage et ses règles. Je ne me soumets pas.",
             "Dans les années 60, ma mère marchait en minijupe et en bottes. C’était Brigitte Bardot sur sa Harley-Davidson. Elle venait d’Algérie, où depuis des siècles les femmes étaient voilées. En France, sa minijupe ne choquait personne. Pas de violence, pas de grilles, pas de codes. La banlieue française, c’était ça.",
+            "Oui à la déchéance de nationalité pour les criminels. Si même François Hollande a compris, au lendemain du Bataclan, que certains se rendaient indignes de la nationalité française en commettant des crimes, vous comprenez bien que ce n’est ni Reconquête ni Éric Zemmour qui allons reculer sur ce sujet.",
             "L’art de vivre à la française, mes parents en étaient fascinés. En Algérie, les Français avaient reproduit partout la sous-préfecture : l’église, la mairie, la petite place avec ses bistrots. Mon grand-père maternel tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
             "Chers amis, je vous dis : à tout de suite dans l’émission de Darius Rochebin sur LCI. Je vous donne ensuite rendez-vous ce jeudi sur CNews. Puis, ce samedi à Saint-Tropez pour ma dernière dédicace de l’année du Casse du siècle. 👉 Inscrivez-vous : sarahknafo.fr (LIEN EN STORIE)",
             "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté ! Vos mots me vont droit au cœur. Je les emporte avec moi pour notre campagne.",
             "J’étais sur la scène de La Nuit de la liberté, devant une salle pleine. Merci pour cet accueil si chaleureux ! En avant avec @ericzemmour_ ! 🚀",
             "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+            "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets.",
             "Sarah Knafo réagit au scandale du périscolaire à Paris. #legend #legendmedia",
             "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté !",
+            "Sarah Knafo face à un militant communiste et à la rédaction de LCI !",
+            "Le droit d’asile est devenu une véritable filière d’immigration.",
             "⚽️ Jeune je jouais au football, ailier droit ou avant-centre."
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 10,
+          "changed_at": "2026-12-16",
+          "removed_blocks": 16,
           "added": [
+            "Le droit d’asile est devenu une véritable filière d’immigration. 150 000 étrangers chaque année ! Et même quand on leur refuse l’asile, on n’arrive plus à les expulser. Aujourd’hui, désolée, on n’accueille pas Victor Hugo et Soljenitsyne ! On reçoit des dossiers copiés-collés où, d’un demandeur à l’autre, revient la même histoire, mot pour mot. Demain ce sera oui à l’asile pour les combattants de…",
             "Jeune je jouais au football, ailier droit ou avant-centre. Mon panthéon de jeune homme commence par un footballeur : Johan Cruyff. À l’Ajax d’Amsterdam, Rinus Michels et lui ont révolutionné le football. Le Paris Saint-Germain joue encore comme eux. Cruyff est le plus grand joueur de tous les temps. Puis Platini est venu : enfin, la France entrait dans le cercle des grandes nations du foot.",
+            "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets. Ce soir, face à moi, un syndicaliste qui gagne exactement 2 000 euros par mois. Votre patron a déboursé 4 000 euros pour vous. Entre les deux, la moitié a disparu et vous ne l’avez pas vue passer. À partir du 16 de chaque mois, vous ne travaillez plus pour vous-même, mais pour l’État. Je ne suis ni la…",
             "Un rappeur ne vaut pas Brel, et Brel ne vaut pas Chateaubriand. Brel le savait, et Aznavour lisait Verlaine et Rimbaud. Puis l’idéologie de Jack Lang a imposé le « tout se vaut ». Avec Naulleau, chez Ruquier, nous avons remis de la hiérarchie, et c’est cela qui a choqué. Ceux qui étaient adolescents à l’époque ont aujourd’hui 30 ou 35 ans, et ils me disent que nous les avons formés.",
             "On me demande de respecter les bienséances de l’époque. Ce ne sont pas des règles de politesse : ce sont des règles de censure idéologique. La gauche a toujours fait ça : sous la Révolution, au XIXe siècle, au XXe avec le communisme. C’est une Église, qui a détruit le catholicisme pour imposer sa religion, son langage et ses règles. Je ne me soumets pas.",
             "Dans les années 60, ma mère marchait en minijupe et en bottes. C’était Brigitte Bardot sur sa Harley-Davidson. Elle venait d’Algérie, où depuis des siècles les femmes étaient voilées. En France, sa minijupe ne choquait personne. Pas de violence, pas de grilles, pas de codes. La banlieue française, c’était ça.",
+            "Oui à la déchéance de nationalité pour les criminels. Si même François Hollande a compris, au lendemain du Bataclan, que certains se rendaient indignes de la nationalité française en commettant des crimes, vous comprenez bien que ce n’est ni Reconquête ni Éric Zemmour qui allons reculer sur ce sujet.",
             "L’art de vivre à la française, mes parents en étaient fascinés. En Algérie, les Français avaient reproduit partout la sous-préfecture : l’église, la mairie, la petite place avec ses bistrots. Mon grand-père maternel tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
             "Chers amis, je vous dis : à tout de suite dans l’émission de Darius Rochebin sur LCI. Je vous donne ensuite rendez-vous ce jeudi sur CNews. Puis, ce samedi à Saint-Tropez pour ma dernière dédicace de l’année du Casse du siècle. 👉 Inscrivez-vous : sarahknafo.fr (LIEN EN STORIE)",
             "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté ! Vos mots me vont droit au cœur. Je les emporte avec moi pour notre campagne.",
             "J’étais sur la scène de La Nuit de la liberté, devant une salle pleine. Merci pour cet accueil si chaleureux ! En avant avec @ericzemmour_ ! 🚀",
             "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
+            "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets.",
             "Sarah Knafo réagit au scandale du périscolaire à Paris. #legend #legendmedia",
             "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté !",
+            "Sarah Knafo face à un militant communiste et à la rédaction de LCI !",
+            "Le droit d’asile est devenu une véritable filière d’immigration.",
             "⚽️ Jeune je jouais au football, ailier droit ou avant-centre."
           ]
         },
@@ -434,6 +652,12 @@
             "ericzemmour.fr ericzemmour.fr ericzemmour.fr ericzemmour.fr ericzemmour.fr ericzemmour.fr",
             "★ Découvrez le projet d’Éric Zemmour www.ericzemmour.fr → Sarah Knafo Le Casse du siècle"
           ]
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/programme-pour-la-france.pdf",
+          "changed_at": "2026-12-16",
+          "removed_blocks": 1,
+          "added": []
         }
       ],
       "new_pages": []
