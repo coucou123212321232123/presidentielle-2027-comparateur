@@ -808,5 +808,25 @@
         "text": "1 ajout écarté (contenu non recoupé)."
       }
     ]
+  },
+  {
+    "date": "2026-12-16",
+    "summary": "Votes à l'Assemblée : ajout de trois scrutins et de leurs explications.",
+    "accepted": 3,
+    "rejected": 0,
+    "changes": [
+      {
+        "candidate": "Votes à l'Assemblée",
+        "text": "Protection des enfants : texte de la CMP (scrutin du 2026-12-09) : ajouté, explication ajoutée"
+      },
+      {
+        "candidate": "Votes à l'Assemblée",
+        "text": "Fin du devoir conjugal (scrutin du 2026-12-09) : ajouté, explication ajoutée"
+      },
+      {
+        "candidate": "Votes à l'Assemblée",
+        "text": "Épargne salariale et déblocage exceptionnel (scrutin du 2026-12-15) : ajouté, explication ajoutée"
+      }
+    ]
   }
 ]

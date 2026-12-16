@@ -955,6 +955,30 @@
       "short_title": "Relance et décentralisation du logement",
       "theme": "logement",
       "context": "Projet de loi visant la relance et la décentralisation du logement, déposé par le gouvernement. Vote sur l'ensemble du texte en première lecture à l'Assemblée."
+    },
+    {
+      "legislature": 17,
+      "numero": 10382,
+      "date": "2026-12-09",
+      "short_title": "Protection des enfants : texte de la CMP",
+      "theme": "famille",
+      "context": "Projet de loi relatif à la protection des enfants, déposé par le gouvernement. Vote sur l'ensemble du texte de la commission mixte paritaire à l'Assemblée (première lecture le 21 juillet 2026, scrutin n° 8430)."
+    },
+    {
+      "legislature": 17,
+      "numero": 10383,
+      "date": "2026-12-09",
+      "short_title": "Fin du devoir conjugal",
+      "theme": "famille",
+      "context": "Proposition de loi visant à mettre fin au devoir conjugal. Vote sur l'ensemble du texte de la commission mixte paritaire à l'Assemblée."
+    },
+    {
+      "legislature": 17,
+      "numero": 10429,
+      "date": "2026-12-15",
+      "short_title": "Épargne salariale et déblocage exceptionnel",
+      "theme": "economie",
+      "context": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle. Vote sur l'ensemble du texte de la commission mixte paritaire à l'Assemblée."
     }
   ]
 }

@@ -1,8 +1,560 @@
 {
-  "generated_at": "2026-12-09T05:05:12.550Z",
+  "generated_at": "2026-12-16T05:12:21.258Z",
   "source_label": "Assemblée nationale – données ouvertes (scrutins, députés et groupes)",
   "source_url": "https://data.assemblee-nationale.fr/",
   "scrutins": [
+    {
+      "id": "l17-10429",
+      "legislature": 17,
+      "numero": 10429,
+      "date": "2026-12-15",
+      "short_title": "Épargne salariale et déblocage exceptionnel",
+      "theme": "economie",
+      "context": "Proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle. Vote sur l'ensemble du texte de la commission mixte paritaire à l'Assemblée.",
+      "official_title": "L'ensemble de la proposition de loi visant au renforcement de l'attractivité de l'épargne salariale et à la mise en œuvre d'une procédure de déblocage exceptionnelle (texte de la commission mixte paritaire).",
+      "vote_type": "scrutin public solennel",
+      "censure": false,
+      "result": "adopte",
+      "majority_required": 243,
+      "totals": {
+        "pour": 325,
+        "contre": 159,
+        "abstention": 5,
+        "non_votant": 2
+      },
+      "groups": [
+        {
+          "ref": "PO845413",
+          "short": "LFI-NFP",
+          "label": "La France insoumise - Nouveau Front Populaire",
+          "color": "#C00D0D",
+          "members": 70,
+          "pour": 0,
+          "contre": 63,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 7
+        },
+        {
+          "ref": "PO845514",
+          "short": "GDR",
+          "label": "Gauche Démocrate et Républicaine",
+          "color": "#830E21",
+          "members": 17,
+          "pour": 0,
+          "contre": 13,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 4
+        },
+        {
+          "ref": "PO845439",
+          "short": "ECOS",
+          "label": "Écologiste et Social",
+          "color": "#77AA79",
+          "members": 39,
+          "pour": 0,
+          "contre": 30,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 9
+        },
+        {
+          "ref": "PO845419",
+          "short": "SOC",
+          "label": "Socialistes et apparentés",
+          "color": "#F5B4CE",
+          "members": 67,
+          "pour": 0,
+          "contre": 53,
+          "abstention": 2,
+          "non_votant": 0,
+          "absent": 12
+        },
+        {
+          "ref": "PO845485",
+          "short": "LIOT",
+          "label": "Libertés, Indépendants, Outre-mer et Territoires",
+          "color": "#FFD96F",
+          "members": 24,
+          "pour": 24,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 0
+        },
+        {
+          "ref": "PO845454",
+          "short": "DEM",
+          "label": "Les Démocrates",
+          "color": "#F07E26",
+          "members": 37,
+          "pour": 30,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 7
+        },
+        {
+          "ref": "PO845407",
+          "short": "EPR",
+          "label": "Ensemble pour la République",
+          "color": "#7B4591",
+          "members": 89,
+          "pour": 79,
+          "contre": 0,
+          "abstention": 2,
+          "non_votant": 1,
+          "absent": 7
+        },
+        {
+          "ref": "PO845470",
+          "short": "HOR",
+          "label": "Horizons & Indépendants",
+          "color": "#B5E2F9",
+          "members": 35,
+          "pour": 31,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 1,
+          "absent": 3
+        },
+        {
+          "ref": "PO845425",
+          "short": "DR",
+          "label": "Droite Républicaine",
+          "color": "#8CB0DC",
+          "members": 47,
+          "pour": 42,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 5
+        },
+        {
+          "ref": "PO872880",
+          "short": "UDR",
+          "label": "Union des droites pour la République",
+          "color": "#3367A7",
+          "members": 17,
+          "pour": 17,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 0
+        },
+        {
+          "ref": "PO845401",
+          "short": "RN",
+          "label": "Rassemblement National",
+          "color": "#313567",
+          "members": 120,
+          "pour": 98,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 22
+        },
+        {
+          "ref": "PO840056",
+          "short": "NI",
+          "label": "Non inscrit",
+          "color": "#8D949A",
+          "members": 12,
+          "pour": 4,
+          "contre": 0,
+          "abstention": 1,
+          "non_votant": 0,
+          "absent": 7
+        }
+      ],
+      "candidates": [
+        {
+          "candidate": "attal",
+          "group": "EPR",
+          "vote": "pour"
+        },
+        {
+          "candidate": "le-pen",
+          "group": "RN",
+          "vote": "pour"
+        },
+        {
+          "candidate": "ruffin",
+          "group": "ECOS",
+          "vote": "contre"
+        }
+      ],
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10429"
+    },
+    {
+      "id": "l17-10382",
+      "legislature": 17,
+      "numero": 10382,
+      "date": "2026-12-09",
+      "short_title": "Protection des enfants : texte de la CMP",
+      "theme": "famille",
+      "context": "Projet de loi relatif à la protection des enfants, déposé par le gouvernement. Vote sur l'ensemble du texte de la commission mixte paritaire à l'Assemblée (première lecture le 21 juillet 2026, scrutin n° 8430).",
+      "official_title": "L'ensemble du projet de loi relatif à la protection des enfants (texte de la commission mixte paritaire).",
+      "vote_type": "scrutin public solennel",
+      "censure": false,
+      "result": "adopte",
+      "majority_required": 164,
+      "totals": {
+        "pour": 321,
+        "contre": 5,
+        "abstention": 138,
+        "non_votant": 1
+      },
+      "groups": [
+        {
+          "ref": "PO845413",
+          "short": "LFI-NFP",
+          "label": "La France insoumise - Nouveau Front Populaire",
+          "color": "#C00D0D",
+          "members": 70,
+          "pour": 0,
+          "contre": 0,
+          "abstention": 56,
+          "non_votant": 0,
+          "absent": 14
+        },
+        {
+          "ref": "PO845514",
+          "short": "GDR",
+          "label": "Gauche Démocrate et Républicaine",
+          "color": "#830E21",
+          "members": 17,
+          "pour": 4,
+          "contre": 5,
+          "abstention": 4,
+          "non_votant": 0,
+          "absent": 4
+        },
+        {
+          "ref": "PO845439",
+          "short": "ECOS",
+          "label": "Écologiste et Social",
+          "color": "#77AA79",
+          "members": 39,
+          "pour": 1,
+          "contre": 0,
+          "abstention": 27,
+          "non_votant": 0,
+          "absent": 11
+        },
+        {
+          "ref": "PO845419",
+          "short": "SOC",
+          "label": "Socialistes et apparentés",
+          "color": "#F5B4CE",
+          "members": 67,
+          "pour": 2,
+          "contre": 0,
+          "abstention": 51,
+          "non_votant": 0,
+          "absent": 14
+        },
+        {
+          "ref": "PO845485",
+          "short": "LIOT",
+          "label": "Libertés, Indépendants, Outre-mer et Territoires",
+          "color": "#FFD96F",
+          "members": 24,
+          "pour": 18,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 6
+        },
+        {
+          "ref": "PO845454",
+          "short": "DEM",
+          "label": "Les Démocrates",
+          "color": "#F07E26",
+          "members": 37,
+          "pour": 30,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 7
+        },
+        {
+          "ref": "PO845407",
+          "short": "EPR",
+          "label": "Ensemble pour la République",
+          "color": "#7B4591",
+          "members": 90,
+          "pour": 74,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 1,
+          "absent": 15
+        },
+        {
+          "ref": "PO845470",
+          "short": "HOR",
+          "label": "Horizons & Indépendants",
+          "color": "#B5E2F9",
+          "members": 35,
+          "pour": 27,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 8
+        },
+        {
+          "ref": "PO845425",
+          "short": "DR",
+          "label": "Droite Républicaine",
+          "color": "#8CB0DC",
+          "members": 46,
+          "pour": 41,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 5
+        },
+        {
+          "ref": "PO872880",
+          "short": "UDR",
+          "label": "Union des droites pour la République",
+          "color": "#3367A7",
+          "members": 17,
+          "pour": 16,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 1
+        },
+        {
+          "ref": "PO845401",
+          "short": "RN",
+          "label": "Rassemblement National",
+          "color": "#313567",
+          "members": 120,
+          "pour": 102,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 18
+        },
+        {
+          "ref": "PO840056",
+          "short": "NI",
+          "label": "Non inscrit",
+          "color": "#8D949A",
+          "members": 12,
+          "pour": 6,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 6
+        }
+      ],
+      "candidates": [
+        {
+          "candidate": "attal",
+          "group": "EPR",
+          "vote": "pour"
+        },
+        {
+          "candidate": "le-pen",
+          "group": "RN",
+          "vote": "pour"
+        },
+        {
+          "candidate": "ruffin",
+          "group": "ECOS",
+          "vote": "absent"
+        }
+      ],
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10382"
+    },
+    {
+      "id": "l17-10383",
+      "legislature": 17,
+      "numero": 10383,
+      "date": "2026-12-09",
+      "short_title": "Fin du devoir conjugal",
+      "theme": "famille",
+      "context": "Proposition de loi visant à mettre fin au devoir conjugal. Vote sur l'ensemble du texte de la commission mixte paritaire à l'Assemblée.",
+      "official_title": "L'ensemble de la proposition de loi visant à mettre fin au devoir conjugal (texte de la commission mixte paritaire).",
+      "vote_type": "scrutin public solennel",
+      "censure": false,
+      "result": "adopte",
+      "majority_required": 211,
+      "totals": {
+        "pour": 420,
+        "contre": 0,
+        "abstention": 1,
+        "non_votant": 1
+      },
+      "groups": [
+        {
+          "ref": "PO845413",
+          "short": "LFI-NFP",
+          "label": "La France insoumise - Nouveau Front Populaire",
+          "color": "#C00D0D",
+          "members": 70,
+          "pour": 51,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 19
+        },
+        {
+          "ref": "PO845514",
+          "short": "GDR",
+          "label": "Gauche Démocrate et Républicaine",
+          "color": "#830E21",
+          "members": 17,
+          "pour": 13,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 4
+        },
+        {
+          "ref": "PO845439",
+          "short": "ECOS",
+          "label": "Écologiste et Social",
+          "color": "#77AA79",
+          "members": 39,
+          "pour": 26,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 13
+        },
+        {
+          "ref": "PO845419",
+          "short": "SOC",
+          "label": "Socialistes et apparentés",
+          "color": "#F5B4CE",
+          "members": 67,
+          "pour": 40,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 27
+        },
+        {
+          "ref": "PO845485",
+          "short": "LIOT",
+          "label": "Libertés, Indépendants, Outre-mer et Territoires",
+          "color": "#FFD96F",
+          "members": 24,
+          "pour": 12,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 12
+        },
+        {
+          "ref": "PO845454",
+          "short": "DEM",
+          "label": "Les Démocrates",
+          "color": "#F07E26",
+          "members": 37,
+          "pour": 28,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 9
+        },
+        {
+          "ref": "PO845407",
+          "short": "EPR",
+          "label": "Ensemble pour la République",
+          "color": "#7B4591",
+          "members": 90,
+          "pour": 76,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 1,
+          "absent": 13
+        },
+        {
+          "ref": "PO845470",
+          "short": "HOR",
+          "label": "Horizons & Indépendants",
+          "color": "#B5E2F9",
+          "members": 35,
+          "pour": 26,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 9
+        },
+        {
+          "ref": "PO845425",
+          "short": "DR",
+          "label": "Droite Républicaine",
+          "color": "#8CB0DC",
+          "members": 46,
+          "pour": 35,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 11
+        },
+        {
+          "ref": "PO872880",
+          "short": "UDR",
+          "label": "Union des droites pour la République",
+          "color": "#3367A7",
+          "members": 17,
+          "pour": 14,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 3
+        },
+        {
+          "ref": "PO845401",
+          "short": "RN",
+          "label": "Rassemblement National",
+          "color": "#313567",
+          "members": 120,
+          "pour": 95,
+          "contre": 0,
+          "abstention": 0,
+          "non_votant": 0,
+          "absent": 25
+        },
+        {
+          "ref": "PO840056",
+          "short": "NI",
+          "label": "Non inscrit",
+          "color": "#8D949A",
+          "members": 12,
+          "pour": 4,
+          "contre": 0,
+          "abstention": 1,
+          "non_votant": 0,
+          "absent": 7
+        }
+      ],
+      "candidates": [
+        {
+          "candidate": "attal",
+          "group": "EPR",
+          "vote": "pour"
+        },
+        {
+          "candidate": "le-pen",
+          "group": "RN",
+          "vote": "pour"
+        },
+        {
+          "candidate": "ruffin",
+          "group": "ECOS",
+          "vote": "absent"
+        }
+      ],
+      "source_url": "https://www.assemblee-nationale.fr/dyn/17/scrutins/10383"
+    },
     {
       "id": "l17-10102",
       "legislature": 17,

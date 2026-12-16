@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-16",
+  "routine": "votes",
+  "reperage": {
+    "commande": "npm run votes-candidates (après rafraîchissement de l'index par npm run fetch-votes)",
+    "periode": "scrutins postérieurs au 2026-12-07, dernier scrutin indexé : 2026-12-15",
+    "candidats": 3,
+    "ajoutes": [
+      "l17-10382",
+      "l17-10383",
+      "l17-10429"
+    ],
+    "ecartes": [],
+    "remarque": "l17-10382 : adoption du texte de CMP (étape décisive) du projet de loi relatif à la protection des enfants, déjà retenu en première lecture (n° 8430)."
+  },
+  "explications": {
+    "publiees": [
+      "l17-10382",
+      "l17-10383",
+      "l17-10429"
+    ],
+    "rejetees": [],
+    "corrections_contre_verification": [
+      "l17-10382 : « (scrutin n° 8430) » retiré du summary (absent des sources citées) ; argument RN resserré au texte du compte rendu",
+      "l17-10429 : argument LFI-NFP resserré au texte du compte rendu"
+    ],
+    "camps_vides": [
+      "l17-10382 contre : seuls 5 députés GDR ont voté contre, le groupe n'ayant pas voté majoritairement contre",
+      "l17-10383 contre et abstention : aucun vote contre, une abstention NI",
+      "l17-10429 abstention : non notable ; contre : aucun argument sourcé trouvé pour GDR et SOC (compte rendu du 15/12 en cours de finalisation)"
+    ]
+  },
+  "suivi": "research/votes/suivi.json : last_checked 2026-12-07 → 2026-12-15"
+}
