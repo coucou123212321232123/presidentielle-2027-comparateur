@@ -1,6 +1,6 @@
 {
   "since": "2026-12-14",
-  "generated": "2026-12-17",
+  "generated": "2026-12-18",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
@@ -16,21 +16,29 @@
         },
         {
           "url": "https://www.lutte-ouvriere.org/portail/index.html",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 17,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 25,
           "added": [
             "Une carte (Dans mon eau) de la qualité de l'eau courante en France révèle qu'en 2025, 40% des personnes avaient eu au robinet pendant au moins 1 jour une eau non conforme. Mais les seuils de conformité de beaucoup de substances ayant baissé en début d'année, le même comptage avec les nouvelles normes fait diminuer à 20% la part de la population touchée.",
+            "Des manifestations sont de nouveau prévues contre la vie chère, la stagnation des salaires et l’austérité, le 19 décembre. Les prix de l’alimentation, de l’énergie et des loyers continuent de peser lourdement sur le quotidien, tandis que les salaires, les pensions et les allocations ne suivent pas.",
             "Plusieurs candidats à la présidentielle, dont Lisnard, se sont prononcé pour l’interdiction du syndicat de la magistrature. Édouard Philippe est carrément pour interdire tous les syndicats de magistrats, le RN pour leur interdire toute prise de position politique.",
             "Un couple habitant dans le Var exploitait une vingtaine de travailleurs algériens sans papiers, les faisant travailler sur leur exploitation ou pour d’autres agriculteurs. Ils étaient logés dans des caravanes, dans des conditions insalubres, pour 400 € par mois.",
             "Cinquante soldats français ont participé à un exercice militaire conjoint avec l’armée tchadienne. Après avoir été expulsés du pays il y a deux ans, tout comme du Niger, du Burkina et du Mali, les voilà – officiellement - de retour dans la région.",
+            "L’entreprise parapétrolière Technip a été condamnée à 150 000 euros d’amende et 80 000 euros de dommage suite au suicide d’un salarié. Muté en Chine, ce salarié devait travailler tous les jours de 7h00 à 23h00 et subissait une pression colossale.",
             "La justice portugaise vient d’inculper 21 personnes pour trafic d’êtres humains pour le compte d’exploitants agricoles. Les victimes sont des travailleurs en situation irrégulière, originaires du Timor-Oriental, d'Inde et du Bangladesh.",
+            "Un vaste échange de prisonniers entre la Russie et l’Ukraine s’est déroulé en Biélorussie. Pour les familles des soldats captifs, revoir ses proches est un immense soulagement.",
             "L'éditorial en vidéo : Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs…",
             "Contre les porte-voix du patronat que sont Lisnard, Philippe, Le Pen... le camp des travailleurs !",
+            "Contre la vie chère et l'austérité : pas question de baisser la tête",
             "LCI : Jean-Pierre Mercier intervient dans l'émission de Sarah Knafo",
             "Hommage à Ginette Kolinka : ce n’est pas la honte qui les étouffe",
+            "Secteur horloger en crise : De l'or du luxe à l'acier des canons",
             "Travailleurs sans-papiers : exploitation indigne, État complice",
+            "Ukraine : des manœuvres diplomatiques sur le dos des peuples",
+            "Technip : pression criminelle sur les salariés",
             "Contre le racisme et pour la régularisation !",
             "Violences policières : une qui ne passe pas",
+            "Lycéens en colère : Intimidation académique",
             "Pesticides : autorités aveugles et muettes",
             "Tchad : la Françafrique loin d’être finie",
             "Juges : la laisse pourrait se raccourcir",
@@ -62,9 +70,42 @@
       "changed_pages": [
         {
           "url": "https://attalpresident.fr/",
-          "changed_at": "2026-12-15",
-          "removed_blocks": 1,
-          "added": []
+          "changed_at": "2026-12-18",
+          "removed_blocks": 9,
+          "added": [
+            "Alors que la guerre d’agression menée par la Russie se poursuit, Gabriel Attal se rend une nouvelle fois en Ukraine pour réaffirmer son soutien au peuple ukrainien et rappeler une conviction profonde. En défendant sa souveraineté, l’Ukraine défend aussi la sécurité de la France et de toute l’Europe.",
+            "Gabriel Attal dans Le Figaro : « Je continue ma campagne avec un objectif : gagner cette élection »",
+            "Gabriel Attal se rend en Ukraine pour réaffirmer son soutien au peuple ukrainien",
+            "« Chère Ginette Kolinka », la lettre de Rachel-Flore Pardo dans Libération",
+            "Primaire : Gabriel Attal poursuit sa campagne présidentielle",
+            "Noël : la campagne de Gabriel Attal s invite à votre table",
+            "Amende contre TikTok : ce que propose Gabriel Attal",
+            "Fusion nucléaire : ce que propose Gabriel Attal"
+          ]
+        },
+        {
+          "url": "https://attalpresident.fr/actualites",
+          "changed_at": "2026-12-18",
+          "removed_blocks": 17,
+          "added": [
+            "Dans une lettre publiée dans Libération, Rachel-Flore Pardo, porte-parole de Gabriel Attal, rend un hommage personnel et émouvant à Ginette Kolinka, rescapée de la Shoah. À travers l’histoire de sa propre famille, elle lui exprime sa reconnaissance et rappelle notre responsabilité collective de faire vivre la mémoire des déportés.",
+            "Dans un entretien accordé au Figaro ce lundi 14 décembre, Gabriel Attal réaffirme sa détermination à poursuivre sa campagne pour l’élection présidentielle de 2027. Alors que la perspective d’une primaire s’éloigne, il défend la singularité de son projet politique et rappelle les convictions qui fondent sa candidature.",
+            "Alors que la guerre d’agression menée par la Russie se poursuit, Gabriel Attal se rend une nouvelle fois en Ukraine pour réaffirmer son soutien au peuple ukrainien et rappeler une conviction profonde. En défendant sa souveraineté, l’Ukraine défend aussi la sécurité de la France et de toute l’Europe.",
+            "Aujourd hui, sur 100 euros de salaire brut, un salarié n en garde que 54. Gabriel Attal veut réduire cet écart entre le brut et le net, laisser travailler davantage ceux qui le veulent et mieux partager les résultats de l entreprise.",
+            "Gabriel Attal maintient sa candidature : la primaire de la droite et du centre n’aura pas lieu. Au Figaro puis sur RTL, les 14 et 15 décembre, il explique pourquoi il continue à défendre son projet.",
+            "Gabriel Attal était à la Corrida de Noël d’Issy-les-Moulineaux, dimanche 13 décembre. Le député des Hauts-de-Seine est monté sur scène lors de la remise des trophées.",
+            "TikTok est sanctionné par l Europe pour ses fonctionnalités addictives. Gabriel Attal propose, lui, un référendum pour interdire les réseaux sociaux avant 15 ans.",
+            "À l approche des fêtes, Gabriel Attal lance une opération pour parler directement aux Français. Courriers, livret programme, vidéos : voici à quoi elle ressemble.",
+            "Gabriel Attal salue le record du tokamak du CEA à Cadarache. Il veut réunir les meilleurs ingénieurs européens pour développer la fusion nucléaire.",
+            "Gabriel Attal dans Le Figaro : « Je continue ma campagne avec un objectif : gagner cette élection »",
+            "Gabriel Attal se rend en Ukraine pour réaffirmer son soutien au peuple ukrainien",
+            "« Chère Ginette Kolinka », la lettre de Rachel-Flore Pardo dans Libération",
+            "Primaire : Gabriel Attal poursuit sa campagne présidentielle",
+            "Noël : la campagne de Gabriel Attal s invite à votre table",
+            "Amende contre TikTok : ce que propose Gabriel Attal",
+            "Fusion nucléaire : ce que propose Gabriel Attal",
+            "À Issy, Gabriel Attal à la Corrida de Noël"
+          ]
         },
         {
           "url": "https://attalpresident.fr/programme",
@@ -75,11 +116,61 @@
           ]
         }
       ],
-      "new_pages": []
+      "new_pages": [
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-primaire-poursuit-campagne",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/amende-tiktok-propose-gabriel-attal",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/campagne-gabriel-attal-invite-noel",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/lettre-rachel-flore-pardo-ginette-kolinka",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/fusion-nucleaire-ce-que-propose-gabriel-attal",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-corrida-de-noel-issy-les-moulineaux",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-le-figaro-gagner-cette-election",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-se-rend-en-ukraine",
+          "first_seen": "2026-12-18"
+        }
+      ]
     },
     "bertrand": {
-      "changed_pages": [],
+      "changed_pages": [
+        {
+          "url": "https://www.nousfrance.fr/",
+          "changed_at": "2026-12-18",
+          "removed_blocks": 0,
+          "added": [
+            "Nous France, le mouvement de soutien à Xavier Bertrand"
+          ]
+        }
+      ],
       "new_pages": [
+        {
+          "url": "https://www.nousfrance.fr/quiz-xavier-bertrand/",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.nousfrance.fr/donations/",
+          "first_seen": "2026-12-18"
+        },
         {
           "url": "https://www.nousfrance.fr/delegues/seine-saint-denis/",
           "first_seen": "2026-12-15"
@@ -102,8 +193,8 @@
         },
         {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 84,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 120,
           "added": [
             "Protéger les enfants est une nécessité absolue. Mais cette protection ne peut servir de justification à un contrôle généralisé de l’identité numérique. À quelques mois de l’élection présidentielle, les Français méritent un véritable débat sur les conséquences de cette loi pour leurs libertés. Bruxelles n’a pas à décider à la place de la France. Nos libertés et notre souveraineté ne sont pas à géom",
             "Fiscalisation à 50 % des indemnités journalières des malades en affection de longue durée, augmentation de la CSG de 6,2 % à 9,2 % sur les indemnités journalières de maladie, fiscalisation à 100 % des indemnités journalières pour les accidents du travail et les maladies professionnelles… Quelle indignité. Voilà ce que contient le budget de l’État 2027, qui sera adopté après l’échec des motions de ",
@@ -112,24 +203,24 @@
             "Concernant la guerre en Ukraine, l’Arcom reproche notamment à CNews d’avoir diffusé des interventions de Xenia Fedorova et d’autres invités reprenant « une grande partie du discours officiel des autorités russes », et sort de son rôle en demandant à la chaîne : « C’est à CNews de prendre ses responsabilités et de corriger le tir ».",
             "Mais depuis quand un régulateur doit-il décider de la manière dont une chaîne doit mettre en perspective les opinions exprimées sur son antenne ? À force de juger de la présentation des points de vue, L’ARCOM S’ATTAQUE DIRECTEMENT À LA LIBERTÉ D’EXPRESSION ET MENACE NOTRE DÉMOCRATIE. ... Voir plus Voir moins",
             "La protection de l’enfance sera au cœur de mon projet présidentiel pour 2027. C’est pourquoi j’ai signé le Pacte citoyen contre la pédocriminalité, porté par Karl Zéro. Ses 15 mesures d’urgence seront au cœur de mon projet. Face à la pédocriminalité, aucune complaisance, aucune impunité !",
+            "Les eurocrates s’apprêtent à ouvrir les portes de l’Union européenne à un pays en guerre, quitte à condamner nos agriculteurs à une concurrence déloyale, à accélérer le démantèlement de notre industrie et à nous exposer à un affrontement militaire avec la Russie.",
             "L’accès au numérique est devenu indispensable pour travailler, entreprendre et accéder aux services publics. L’État doit aussi faire de l’aménagement de nos territoires une priorité. Les habitants des campagnes ont les mêmes droits que ceux des grandes villes !",
             "Pour interdire les réseaux sociaux aux moins de 15 ans, il faudra vérifier l’âge des utilisateurs et donc contrôler l’identité numérique des français qui s’informent sur les réseaux sociaux. Et demain l’ARCOM tracera-t-il les opinions de chaque Français ?",
             "Je veux que ce principe soit appliqué partout en France. L’argent des contribuables n’est pas inconditionnel. La solidarité nationale doit aller de pair avec le respect des règles, de l’autorité publique et des autres citoyens.",
             "Alors que le continent européen regorge de bâtiments magnifiques et historiques, l’Union européenne a choisi pour ses billets ses propres édifices, froids, laids et à l’image de cette technocratie déconnectée.",
             "Comment justifier ces sacrifices imposés aux Français, alors que l’on gaspille toujours plus dans notre contribution à l’Union européenne, les éoliennes, la guerre en Ukraine ou les fausses cartes vitales ?",
+            "Accords de libre-échange déloyaux de l’UE avec l’Inde, ouverture des négociations d’adhésion de l’Ukraine, fuite en avant vers la guerre, les 3 décisions suicidaires du sommet européen des 27 chefs d’État.",
             "La question migratoire est centrale, je propose un référendum car l’Union européenne est structurellement immigrationniste, il faut reprendre en main notre politique migratoire. ... Voir plus Voir moins",
+            "Généreuse lorsqu’il s’agit d’augmenter sa propre rémunération, mais bien avare lorsqu’il s’agit de défendre nos agriculteurs, de préserver nos industries ou de protéger le pouvoir d’achat des Européens.",
             "Qui l’eût cru ! 3,5 % dans les sondages malgré une invisibilisation médiatique. Imaginez un peu si j’avais le même temps de parole qu’Éric Zemmour, que Fabien Roussel ou que Raphaël Glucksmann...",
             "Signalements non transmis, photographies d’animateurs modifiées par intelligence artificielle, plannings faux, consignes de sécurité non respectées, enquêtes administratives interminables…",
+            "Emmanuel Macron impose à nos producteurs des normes et des contraintes toujours plus intenables, tout en ouvrant nos frontières à des produits qui ne sont pas soumis aux mêmes exigences.",
             "À Yerres, nous avons fait un choix : les aides municipales ne peuvent pas être considérées comme un dû lorsque leurs bénéficiaires commettent des actes de délinquance dans la commune.",
+            "Il est trop facile d’aller réclamer des aides à la mairie après avoir agressé son voisin, commis un vol ou dégradé les biens de la commune, financés par les contribuables.",
             "Les 15 mesures d’urgence du Pacte citoyen contre la pédocriminalité, porté par Karl Zéro, seront au cœur de mon projet présidentiel 2027 ! ... Voir plus Voir moins",
             "Lui qui est est incapable de lutter efficacement contre la pédocriminalité, et refuse la création d’une commission d’enquête parlementaire sur l’affaire Epstein.",
             "On ne peut pas réclamer des droits sans accepter de devoirs. C’est aussi une question de justice et de respect envers tous ceux qui contribuent par leurs impôts.",
-            "📺 Retrouvez-moi demain à 21:00, dans l’émission \"Objectif Elysée 2027\" sur CNEWS et Europe 1 , au micro de Laurence Ferrari 🎙️ ... Voir plus Voir moins",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Sad reaction Angry reaction Reactions: 1649 Partages : 312 Commentaires : 69",
-            "81 695 km de câbles et 100 % du territoire couvert. C’est la preuve que les territoires ruraux ne sont pas condamnés à rester à l’écart du progrès.",
-            "Je veux investir 20 milliards d’euros dans Mistral. Pas question que ce fleuron français passe dans les mains étrangères. ... Voir plus Voir moins",
-            "La Bretagne a achevé le déploiement de la fibre optique sur l’ensemble de son territoire, avec quatre ans d’avance sur le calendrier initial !",
-            "À quelques mois de l’élection présidentielle, le gouvernement veut censurer les réseaux sociaux sous le faux prétexte de protéger la jeunesse."
+            "Notre-Dame appartient à l’histoire de France, pas à Emmanuel Macron, qui n’a pas à y laisser son empreinte personnelle au mépris de notre héritage architectural."
           ]
         },
         {
@@ -173,6 +264,14 @@
           ]
         },
         {
+          "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+          "changed_at": "2026-12-18",
+          "removed_blocks": 1,
+          "added": [
+            "Interdire totalement la circulation des poids lourds sur les autoroutes de 7 h à 22 h les jours de grandes affluence (départ et retour de vacances/week-ends prolongés) afin de lutter contre les bouchons provoqués par les camions en transit."
+          ]
+        },
+        {
           "url": "https://www.debout-la-france.fr/projet/sante/",
           "changed_at": "2026-12-15",
           "removed_blocks": 120,
@@ -209,6 +308,14 @@
         {
           "url": "https://www.dupontaignan.fr/actualite/osez-penser-par-vous-memes-%c2%b7-cnews-%c2%b7-objectif-elysee-2027-15-12-2026/",
           "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/evenement/nicolas-dupont-aignan-sur-lci-le-22-12-26-2/",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/evenement/nicolas-dupont-aignan-sur-lci-le-22-12-26/",
+          "first_seen": "2026-12-18"
         }
       ]
     },
@@ -235,15 +342,15 @@
       ],
       "new_pages": [
         {
-          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
-          "first_seen": "2026-12-15"
-        },
-        {
           "url": "https://marinelepen.com/materiel-de-campagne/01a2756b-4baa-792f-af91-a0b322d7ffd3/telecharger",
           "first_seen": "2026-12-15"
         },
         {
           "url": "https://marinelepen.com/materiel-de-campagne/affiche-de-noel/01a2756b-4baa-792f-af91-a0b322d7ffd3",
+          "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://marinelepen.com/actualites/discours-de-marine-a",
           "first_seen": "2026-12-15"
         }
       ]
@@ -252,9 +359,10 @@
       "changed_pages": [
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 3,
           "added": [
+            "Prochains rendez-vous : Saint-Paul, Ajaccio, Cravant-les-Côteaux et La Rochelle",
             "Prochains rendez-vous : Washington (états-Unis), Calvi, Briançon et Alès",
             "Prochains rendez-vous : Granville, Calvisson, Salles et Dourdan",
             "Revoir le meeting de David Lisnard à Lyon"
@@ -262,10 +370,14 @@
         },
         {
           "url": "https://www.unenouvelleenergie.fr/",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 21,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 31,
           "added": [
+            "Cette première rencontre des adhérents de Nouvelle Énergie à La Réunion, autour d’un pot de l’amitié et de soutien à David Lisnard, sera l’occasion de faire connaissance, d’échanger et de partager nos idées pour le combat à venir. Ce moment convivial permettra également de poser les bases de notre organisation locale, de définir nos prochaines actions et de structurer collectivement notre engageme",
             "🇫🇷 Prochaine rencontre Nouvelle Énergie à Washington : retrouvons-nous autour d un verre pour faire connaissance et échanger entre adhérents et sympathisants. Mercredi 16 décembre à 18h (heure de Washington) Continental Pool Lounge, 1911 Fort Myer Drive, Arlington, VA 22209 Inscription : https://luma.com/9u81gybl – Infos et contact : etatsunis@unenouvelleenergie.fr",
+            "Nouvelle Énergie Indre-et-Loire vous invite à une soirée viticole : dégustation au domaine de la Semellerie et échanges avec des viticulteurs sur les défis de la filière, suivis d un dîner. Vendredi 18 décembre, 18h, à Cravant-les-Côteaux Domaine de la Semellerie, 1 La Semellerie Dégustation 5 €, dîner 30 € – Inscription via le lien de cette page",
+            "Envie de découvrir les propositions de David Lisnard et d’en discuter ? Nouvelle Énergie Moselle vous donne rendez-vous vendredi 18 décembre 2026 à Metz pour une soirée ouverte à tous, adhérents et non-adhérents. Avec Jacqueline Schneider, relais départemental, Philippe Gleser, maire de Lorry-lès-Metz et Michel Onfray, référent entrepreneurs.",
+            "Pierre Alessandrini, relais Nouvelle Énergie Corse, vous invite à une réunion publique avec Michel Cavargini, coordinateur du pôle projet de Nouvelle Énergie, pour échanger sur le projet de David Lisnard. Vendredi 18 décembre, 18h, à Ajaccio Palais des Congrès d Ajaccio, quai l Herminier Infos et contact : corse-du-sud@unenouvelleenergie.fr",
             "Nouvelle Énergie Gironde vous invite à « Un avant-goût de Noël », une soirée conviviale pour se retrouver avant les fêtes et échanger sur l actualité politique et celle de David Lisnard. Jeudi 17 décembre, 18h30, à La Teste-de-Buch La Kantine de Madame, 171 rue Marcel Dassault, 33260 La Teste-de-Buch Inscription via le lien de cette page",
             "Les relais Nouvelle Énergie Hautes-Alpes invitent les adhérents et sympathisants de Briançon et des alentours à un afterwork pour échanger, se rencontrer et répondre à toutes vos questions. Mercredi 16 décembre, 18h, à Briançon Circus Casino Briançon, 7 avenue Maurice Petsche, 05100 Briançon Inscription via le lien de cette page",
             "L équipe Nouvelle Énergie Charente-Maritime et ses élus vous invitent à une rencontre des adhérents pour échanger sur les points essentiels du programme de David Lisnard et préparer les opérations dans le sud du département. Jeudi 17 décembre, 18h30, à Saintes Restaurant Le Point Central, 63 cours National, 17100 Saintes",
@@ -273,20 +385,19 @@
             "Benoît Rautureau et Joyce Gicquel, de Nouvelle Énergie Gironde, vous invitent à une soirée conviviale pour échanger autour des idées et du projet de David Lisnard. Mercredi 16 décembre, 18h30, à Gradignan Salle de Saint-Géry, allée Fernand Lataste Inscription via le lien de cette page",
             "Jérôme et Delphine, référents Nouvelle Énergie Pays de Sommières, vous invitent à une soirée de Noël conviviale, ouverte aux adhérents, sympathisants et curieux. Jeudi 17 décembre, 18h, à Calvisson La Remise, 3 place du Général-de-Gaulle, 30420 Calvisson",
             "Nouvelle Énergie Manche invite les adhérents du secteur de Granville à un afterwork, l occasion d échanger sur l actualité politique et celle de David Lisnard. Jeudi 17 décembre, 18h, à Granville Le Grand Café, rue Lecampion, salle du 1er étage",
+            "SOIRÉE VITICOLE NOUVELLE ÉNERGIE INDRE-ET-LOIRE : CRAVANT-LES-CÔTEAUX",
             "RENCONTRE DES ADHÉRENTS NOUVELLE ÉNERGIE CHARENTE-MARITIME : SAINTES",
             "UN AVANT-GOÛT DE NOËL NOUVELLE ÉNERGIE GIRONDE : LA TESTE-DE-BUCH",
+            "Domaine de la Semellerie, CRAVANT-LES-CÔTEAUX, INDRE-ET-LOIRE",
             "AFTERWORK DES ADHÉRENTS NOUVELLE ÉNERGIE MANCHE : GRANVILLE",
+            "Pot de l amitié et de soutien des adhérents à David Lisnard",
+            "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE CORSE-DU-SUD : AJACCIO",
             "Restaurant Le Point Central, SAINTES, CHARENTE-MARITIME",
             "RÉUNION PUBLIQUE NOUVELLE ÉNERGIE HAUTE-CORSE : CALVI",
+            "Palais des Congrès d Ajaccio, AJACCIO, CORSE-DU-SUD",
             "AFTERWORK NOUVELLE ÉNERGIE HAUTES-ALPES : BRIANÇON",
             "AFTERWORK NOUVELLE ÉNERGIE ÉTATS-UNIS : WASHINGTON",
-            "Continental Pool Lounge, Washington (États-Unis)",
-            "SOIRÉE DE NOËL NOUVELLE ÉNERGIE GARD : CALVISSON",
-            "La Kantine de Madame, LA TESTE-DE-BUCH, GIRONDE",
-            "Circus Casino Briançon, BRIANÇON, HAUTES-ALPES",
-            "Centre social de Cardellu, CALVI, HAUTE-CORSE",
-            "SOIRÉE NOUVELLE ÉNERGIE GIRONDE : GRADIGNAN",
-            "Revoir le meeting de David Lisnard à Lyon"
+            "Continental Pool Lounge, Washington (États-Unis)"
           ]
         },
         {
@@ -331,9 +442,10 @@
         },
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
-          "changed_at": "2026-12-16",
-          "removed_blocks": 0,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 1,
           "added": [
+            "– conserver un socle de pension minimale par répartition pour tous les retraités, attribué à tous sans condition dès l’âge de 65 ans, complété par le minimum vieillesse (ASPA), maintenu à son niveau actuel : 1 043,59 euros par mois pour une personne seule en 2026.",
             "Revoir le meeting de David Lisnard à Lyon"
           ]
         },
@@ -364,16 +476,24 @@
       ],
       "new_pages": [
         {
+          "url": "https://www.unenouvelleenergie.fr/event/galette-party-orthez-2027-01-23/",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/petit-dejeuner-nouvelle-energie-paris-13e-et-14e-arr-ce-samedi-19-decembre-a-9h1-2026-12-19/",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/galette-des-rois-talence-2027-01-15-00387705/",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/galette-des-rois-nouvelle-energie-allemagne-francfort/",
+          "first_seen": "2026-12-18"
+        },
+        {
           "url": "https://www.unenouvelleenergie.fr/event/cocktail-nouvelle-energie-israel-givat-shmuel/",
           "first_seen": "2026-12-17"
-        },
-        {
-          "url": "https://www.unenouvelleenergie.fr/event/afterwork-nouvelle-energie-gironde-salles/",
-          "first_seen": "2026-12-17"
-        },
-        {
-          "url": "https://www.unenouvelleenergie.fr/event/tour-des-yvelines-avec-aurelien-duchene-chercheur-chroniqueur-sur-lci-quelle-pui-bois-darcy-2026-12-17/",
-          "first_seen": "2026-12-15"
         },
         {
           "url": "https://www.unenouvelleenergie.fr/event/apero-rencontre-nouvelle-energie-israel-jerusalem/",
@@ -401,22 +521,37 @@
         },
         {
           "url": "https://melenchon2027.fr/",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 4,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 7,
           "added": [
+            "Réunion publique « Les éco-régions et la planification écologique » avec Claire Lejeune",
             "Réunion publique avec Anthony Smith, Gabrielle Cathala et Benjamin Lucas",
             "Réunion publique avec Mathilde Panot, Louis Boyard et Adel Amara",
-            "Salle des fêtes de l’église Jean 23 (Chennevières-sur-Marne)"
+            "Salle des fêtes de l’église Jean 23 (Chennevières-sur-Marne)",
+            "Réunion publique avec Gabriel Amard et Charlène Descollonges",
+            "Meeting de Jean-Luc Mélenchon à Montpellier"
+          ]
+        },
+        {
+          "url": "https://melenchon2027.fr/programme/livre/",
+          "changed_at": "2026-12-18",
+          "removed_blocks": 2,
+          "added": [
+            "[wpdreams_asp_settings id=14 element='div']"
           ]
         }
       ],
       "new_pages": [
         {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-decreter-letat-durgence-sociale/",
+          "first_seen": "2026-12-15"
+        },
+        {
           "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-claire-lejeune/",
           "first_seen": "2026-12-15"
         },
         {
-          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-decreter-letat-durgence-sociale/",
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-gabriel-amard-et-charlene-descollonges/",
           "first_seen": "2026-12-15"
         },
         {
@@ -424,8 +559,8 @@
           "first_seen": "2026-12-15"
         },
         {
-          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-gabriel-amard-et-charlene-descollonges/",
-          "first_seen": "2026-12-15"
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-les-eco-regions-et-la-planification-ecologique-avec-claire-lejeune/",
+          "first_seen": "2026-12-18"
         }
       ]
     },
@@ -499,6 +634,106 @@
         {
           "url": "https://www.edouardphilippe.fr/actualites/franceinfo-edouard-philippe-ecole-justice-etat-sauvons-nos-services-publics",
           "first_seen": "2026-12-15"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/pret-a-porter",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/accessoires",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/maison-art-de-vivre",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/papeterie",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/t-shirt-2027",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/casquette",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/tote-bag",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/chaussettes-personnalisables",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/briquets",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/porte-cles-cuir-embosse",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/bracelets-personnalisables",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/boutons-de-manchette",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/chargeur-a-induction",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/badge-decapsuleur",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/gants-de-boxe",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/mug",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/gourde",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/eco-cup",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/chope-de-biere",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/tablier",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/sous-bock",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/carnet-avec-edouard",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/stylo",
+          "first_seen": "2026-12-18"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/boutique/crayon",
+          "first_seen": "2026-12-18"
         }
       ]
     },
@@ -506,13 +741,14 @@
       "changed_pages": [
         {
           "url": "https://www.pcf.fr/actualites",
-          "changed_at": "2026-12-16",
-          "removed_blocks": 6,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 7,
           "added": [
             "Défense : contre le bilan désastreux d’Emmanuel Macron, une politique nécessaire de souveraineté nationale",
             "1re conférence d’examen du TIAN à New York : faire progresser le désarmement nucléaire mondial",
             "Engageons dès maintenant le plan national de renforcement du parti !",
             "Lecornu jette des miettes à une jeunesse en colère",
+            "Stop à la criminalisation de l’action politique !",
             "Nous avons besoin de la mobilisation de tous !",
             "Prolétaires de tous les pays, unissons-nous !",
             "Un besoin de relations sociales directes"
@@ -551,6 +787,10 @@
         {
           "url": "https://www.fabienroussel2027.fr/posts/38o5sPNsKdB7oe3GNajmQq/dans-l-emission-route-nationale-sur-tf1-fabien-roussel-a-defendu-la-retraite-a-60-ans-et-une-hausse-des-salaires",
           "first_seen": "2026-12-16"
+        },
+        {
+          "url": "https://www.pcf.fr/posts/2bVggGcut57xxihLHotfN0/stop-a-la-criminalisation-de-l-action-politique",
+          "first_seen": "2026-12-18"
         },
         {
           "url": "https://www.pcf.fr/posts/25eVDhswSroRu55DntU5oR/defense-contre-le-bilan-desastreux-d-emmanuel-macron-une-politique-necessaire-de-souverainete-nationale",
@@ -669,17 +909,31 @@
         {
           "url": "https://www.pourlecologie.fr/journal-de-campagne/en-campagne",
           "first_seen": "2026-12-17"
+        },
+        {
+          "url": "https://www.pourlecologie.fr/journal-de-campagne/data-centers",
+          "first_seen": "2026-12-18"
         }
       ]
     },
     "zemmour": {
       "changed_pages": [
         {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/avenir-est-a-nous.pdf",
+          "changed_at": "2026-12-18",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 21,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 33,
           "added": [
             "Le droit d’asile est devenu une véritable filière d’immigration. 150 000 étrangers chaque année ! Et même quand on leur refuse l’asile, on n’arrive plus à les expulser. Aujourd’hui, désolée, on n’accueille pas Victor Hugo et Soljenitsyne ! On reçoit des dossiers copiés-collés où, d’un demandeur à l’autre, revient la même histoire, mot pour mot. Demain ce sera oui à l’asile pour les combattants de…",
+            "Ne vous laissez pas avoir par la fausse symétrie entre violence d’extrême droite et violence d’extrême gauche. C’est la gauche qui a mis la violence dans la politique, et elle le fait depuis la Révolution française. Elle se croit la nouvelle religion du monde : ceux qui ne se soumettent pas à son dogme doivent mourir. Quand le jeune Quentin a été tué, elle a aussitôt entonné son refrain : « il…",
+            "Le 14 juillet 1789, le gouverneur de la Bastille, M. de Launay, refuse de faire tirer et ouvre les portes. Les émeutiers lui coupent la tête et la promènent dans Paris au bout d’une pique. Le lendemain, à l’Assemblée, Barnave lance : « Ce sang était-il si pur ? » Deux siècles plus tard, on dit du jeune Quentin qu’il était d’extrême droite. C’est toujours la même histoire : la gauche se dit le…",
+            "🤖 À chacune de nos rencontres, une question revient souvent : « Que faire face à l’IA ? » L’IA est à notre génération ce que la révolution industrielle a été pour nos aïeux. Si elle peut légitimement nous inquiéter sur certains aspects, elle est aussi une chance historique. L’Union européenne a choisi de réglementer l’intelligence artificielle avant même de savoir la produire. Nos chercheurs…",
+            "Pour de très nombreux Français, c’est la période du Covid qui a rompu le mythe de l’État protecteur. D’un coup, l’État s’est immiscé dans toutes nos vies : un formulaire pour sortir de chez soi, des commerces décrétés essentiels ou non, des bâches sur certains étalages et pas sur d’autres. Désormais, partout en France, on a le sentiment d’un État implacable avec les honnêtes gens, capable de…",
             "Jeune je jouais au football, ailier droit ou avant-centre. Mon panthéon de jeune homme commence par un footballeur : Johan Cruyff. À l’Ajax d’Amsterdam, Rinus Michels et lui ont révolutionné le football. Le Paris Saint-Germain joue encore comme eux. Cruyff est le plus grand joueur de tous les temps. Puis Platini est venu : enfin, la France entrait dans le cercle des grandes nations du foot.",
             "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets. Ce soir, face à moi, un syndicaliste qui gagne exactement 2 000 euros par mois. Votre patron a déboursé 4 000 euros pour vous. Entre les deux, la moitié a disparu et vous ne l’avez pas vue passer. À partir du 16 de chaque mois, vous ne travaillez plus pour vous-même, mais pour l’État. Je ne suis ni la…",
             "Un rappeur ne vaut pas Brel, et Brel ne vaut pas Chateaubriand. Brel le savait, et Aznavour lisait Verlaine et Rimbaud. Puis l’idéologie de Jack Lang a imposé le « tout se vaut ». Avec Naulleau, chez Ruquier, nous avons remis de la hiérarchie, et c’est cela qui a choqué. Ceux qui étaient adolescents à l’époque ont aujourd’hui 30 ou 35 ans, et ils me disent que nous les avons formés.",
@@ -689,27 +943,29 @@
             "L’art de vivre à la française, mes parents en étaient fascinés. En Algérie, les Français avaient reproduit partout la sous-préfecture : l’église, la mairie, la petite place avec ses bistrots. Mon grand-père maternel tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
             "Chers amis, je vous dis : à tout de suite dans l’émission de Darius Rochebin sur LCI. Je vous donne ensuite rendez-vous ce jeudi sur CNews. Puis, ce samedi à Saint-Tropez pour ma dernière dédicace de l’année du Casse du siècle. 👉 Inscrivez-vous : sarahknafo.fr (LIEN EN STORIE)",
             "Sur les nouveaux billets en euros, il y aura... des oiseaux. On aurait pu y mettre Beethoven, Vinci, Victor Hugo, Rome ou l’Acropole. On a choisi une cigogne et un martin-pêcheur ! En effaçant notre civilisation de nos billets, on déshumanise l’Europe.",
+            "Le problème, ce n’est pas seulement la gauche. C’est qu’elle intimide nos amis qui se croient de droite. Depuis deux siècles, ils sont terrorisés par la gauche, et ils finissent toujours par se soumettre à elle. Vous les entendez encore aujourd’hui.",
+            "Même face à un bolchevik, je ne veux pas parler à un ennemi. Je parle à un homme qu’il faut convaincre. Et s’il refuse de m’entendre, alors je parle à tous les autres, qui nous regardent et qui pourront choisir entre ma vérité et son erreur.",
             "Beaucoup de Français trouvent juste sympa d’aller chanter du Michel Sardou et boire des bières entre gens sympas au Canon français ! Ils en ont ras-le-bol qu’on leur dise qu’ils sont d’extrême droite pour ça.",
+            "Je débats contre un syndicaliste qui se dit ouvertement bolchevik. Rappelons que les premières victimes des bolcheviks furent toujours les travailleurs pauvres qui leur avaient fait confiance. ⤵️",
+            "Aymeric Caron trouve très drôle l’humoriste de Radio Nova qui m’a injuriée. Il est prêt à mourir pour la dignité des moustiques. Pour la dignité des femmes, on repassera !",
             "Merci pour votre accueil ce soir dans le Pays nantais ! Vous êtes l’avenir français face aux « antifas » qui voudraient vous faire taire et voir notre peuple disparaître.",
             "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté ! Vos mots me vont droit au cœur. Je les emporte avec moi pour notre campagne.",
             "J’étais sur la scène de La Nuit de la liberté, devant une salle pleine. Merci pour cet accueil si chaleureux ! En avant avec @ericzemmour_ ! 🚀",
             "Je ne veux pas moins de riches. Je veux moins de pauvres. Voilà ce qui me différencie de ce syndicaliste communiste.",
-            "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
-            "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets.",
-            "Sarah Knafo réagit au scandale du périscolaire à Paris. #legend #legendmedia",
-            "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté !",
-            "En effaçant notre civilisation de nos billets, on déshumanise l’Europe.",
-            "Sarah Knafo face à un militant communiste et à la rédaction de LCI !",
-            "Le droit d’asile est devenu une véritable filière d’immigration.",
-            "⚽️ Jeune je jouais au football, ailier droit ou avant-centre."
+            "📺 À tout de suite sur CNews et Europe 1 ! Et à samedi à Saint-Tropez ! 👉 Rendez-vous sur sarahknafo.fr",
+            "Éric Zemmour avec vous en Loire-Atlantique : Pour la gauche, vous êtes des ennemis de l’humanité"
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-17",
-          "removed_blocks": 21,
+          "changed_at": "2026-12-18",
+          "removed_blocks": 33,
           "added": [
             "Le droit d’asile est devenu une véritable filière d’immigration. 150 000 étrangers chaque année ! Et même quand on leur refuse l’asile, on n’arrive plus à les expulser. Aujourd’hui, désolée, on n’accueille pas Victor Hugo et Soljenitsyne ! On reçoit des dossiers copiés-collés où, d’un demandeur à l’autre, revient la même histoire, mot pour mot. Demain ce sera oui à l’asile pour les combattants de…",
+            "Ne vous laissez pas avoir par la fausse symétrie entre violence d’extrême droite et violence d’extrême gauche. C’est la gauche qui a mis la violence dans la politique, et elle le fait depuis la Révolution française. Elle se croit la nouvelle religion du monde : ceux qui ne se soumettent pas à son dogme doivent mourir. Quand le jeune Quentin a été tué, elle a aussitôt entonné son refrain : « il…",
+            "Le 14 juillet 1789, le gouverneur de la Bastille, M. de Launay, refuse de faire tirer et ouvre les portes. Les émeutiers lui coupent la tête et la promènent dans Paris au bout d’une pique. Le lendemain, à l’Assemblée, Barnave lance : « Ce sang était-il si pur ? » Deux siècles plus tard, on dit du jeune Quentin qu’il était d’extrême droite. C’est toujours la même histoire : la gauche se dit le…",
+            "🤖 À chacune de nos rencontres, une question revient souvent : « Que faire face à l’IA ? » L’IA est à notre génération ce que la révolution industrielle a été pour nos aïeux. Si elle peut légitimement nous inquiéter sur certains aspects, elle est aussi une chance historique. L’Union européenne a choisi de réglementer l’intelligence artificielle avant même de savoir la produire. Nos chercheurs…",
+            "Pour de très nombreux Français, c’est la période du Covid qui a rompu le mythe de l’État protecteur. D’un coup, l’État s’est immiscé dans toutes nos vies : un formulaire pour sortir de chez soi, des commerces décrétés essentiels ou non, des bâches sur certains étalages et pas sur d’autres. Désormais, partout en France, on a le sentiment d’un État implacable avec les honnêtes gens, capable de…",
             "Jeune je jouais au football, ailier droit ou avant-centre. Mon panthéon de jeune homme commence par un footballeur : Johan Cruyff. À l’Ajax d’Amsterdam, Rinus Michels et lui ont révolutionné le football. Le Paris Saint-Germain joue encore comme eux. Cruyff est le plus grand joueur de tous les temps. Puis Platini est venu : enfin, la France entrait dans le cercle des grandes nations du foot.",
             "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets. Ce soir, face à moi, un syndicaliste qui gagne exactement 2 000 euros par mois. Votre patron a déboursé 4 000 euros pour vous. Entre les deux, la moitié a disparu et vous ne l’avez pas vue passer. À partir du 16 de chaque mois, vous ne travaillez plus pour vous-même, mais pour l’État. Je ne suis ni la…",
             "Un rappeur ne vaut pas Brel, et Brel ne vaut pas Chateaubriand. Brel le savait, et Aznavour lisait Verlaine et Rimbaud. Puis l’idéologie de Jack Lang a imposé le « tout se vaut ». Avec Naulleau, chez Ruquier, nous avons remis de la hiérarchie, et c’est cela qui a choqué. Ceux qui étaient adolescents à l’époque ont aujourd’hui 30 ou 35 ans, et ils me disent que nous les avons formés.",
@@ -719,19 +975,17 @@
             "L’art de vivre à la française, mes parents en étaient fascinés. En Algérie, les Français avaient reproduit partout la sous-préfecture : l’église, la mairie, la petite place avec ses bistrots. Mon grand-père maternel tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
             "Chers amis, je vous dis : à tout de suite dans l’émission de Darius Rochebin sur LCI. Je vous donne ensuite rendez-vous ce jeudi sur CNews. Puis, ce samedi à Saint-Tropez pour ma dernière dédicace de l’année du Casse du siècle. 👉 Inscrivez-vous : sarahknafo.fr (LIEN EN STORIE)",
             "Sur les nouveaux billets en euros, il y aura... des oiseaux. On aurait pu y mettre Beethoven, Vinci, Victor Hugo, Rome ou l’Acropole. On a choisi une cigogne et un martin-pêcheur ! En effaçant notre civilisation de nos billets, on déshumanise l’Europe.",
+            "Le problème, ce n’est pas seulement la gauche. C’est qu’elle intimide nos amis qui se croient de droite. Depuis deux siècles, ils sont terrorisés par la gauche, et ils finissent toujours par se soumettre à elle. Vous les entendez encore aujourd’hui.",
+            "Même face à un bolchevik, je ne veux pas parler à un ennemi. Je parle à un homme qu’il faut convaincre. Et s’il refuse de m’entendre, alors je parle à tous les autres, qui nous regardent et qui pourront choisir entre ma vérité et son erreur.",
             "Beaucoup de Français trouvent juste sympa d’aller chanter du Michel Sardou et boire des bières entre gens sympas au Canon français ! Ils en ont ras-le-bol qu’on leur dise qu’ils sont d’extrême droite pour ça.",
+            "Je débats contre un syndicaliste qui se dit ouvertement bolchevik. Rappelons que les premières victimes des bolcheviks furent toujours les travailleurs pauvres qui leur avaient fait confiance. ⤵️",
+            "Aymeric Caron trouve très drôle l’humoriste de Radio Nova qui m’a injuriée. Il est prêt à mourir pour la dignité des moustiques. Pour la dignité des femmes, on repassera !",
             "Merci pour votre accueil ce soir dans le Pays nantais ! Vous êtes l’avenir français face aux « antifas » qui voudraient vous faire taire et voir notre peuple disparaître.",
             "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté ! Vos mots me vont droit au cœur. Je les emporte avec moi pour notre campagne.",
             "J’étais sur la scène de La Nuit de la liberté, devant une salle pleine. Merci pour cet accueil si chaleureux ! En avant avec @ericzemmour_ ! 🚀",
             "Je ne veux pas moins de riches. Je veux moins de pauvres. Voilà ce qui me différencie de ce syndicaliste communiste.",
-            "Mon grand-père tenait même un bistrot dans le 18e arrondissement. J’en étais la petite terreur.",
-            "Le héros de mon livre, Le Casse du siècle, c’est un salarié qui gagne 2 000 euros nets.",
-            "Sarah Knafo réagit au scandale du périscolaire à Paris. #legend #legendmedia",
-            "❤️ Merci à tous pour votre accueil si chaleureux à La Nuit de la liberté !",
-            "En effaçant notre civilisation de nos billets, on déshumanise l’Europe.",
-            "Sarah Knafo face à un militant communiste et à la rédaction de LCI !",
-            "Le droit d’asile est devenu une véritable filière d’immigration.",
-            "⚽️ Jeune je jouais au football, ailier droit ou avant-centre."
+            "📺 À tout de suite sur CNews et Europe 1 ! Et à samedi à Saint-Tropez ! 👉 Rendez-vous sur sarahknafo.fr",
+            "Éric Zemmour avec vous en Loire-Atlantique : Pour la gauche, vous êtes des ennemis de l’humanité"
           ]
         },
         {
