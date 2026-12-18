@@ -828,5 +828,17 @@
         "text": "Épargne salariale et déblocage exceptionnel (scrutin du 2026-12-15) : ajouté, explication ajoutée"
       }
     ]
+  },
+  {
+    "date": "2026-12-18",
+    "summary": "Chiffres de contexte : mise à jour de l'inflation (Insee, novembre 2026).",
+    "accepted": 1,
+    "rejected": 0,
+    "changes": [
+      {
+        "candidate": "Chiffres de contexte",
+        "text": "Inflation sur un an : 2,8 % en novembre 2026 (Insee, résultats définitifs du 11/12/2026), contre 3,4 % en octobre."
+      }
+    ]
   }
 ]

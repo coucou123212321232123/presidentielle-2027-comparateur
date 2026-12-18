@@ -1,14 +1,14 @@
 # Rapport de vérification des liens
 
-Généré le 2026-12-14 à 05:14 UTC — 677 URL uniques testées.
+Généré le 2026-12-18 à 05:18 UTC — 677 URL uniques testées.
 
 | Résultat | Nombre |
 |---|---|
-| ✅ OK | 568 |
-| ↪️ Redirection vers une page valide | 46 |
-| 🛡️ Bloqué par une protection anti-robot (non compté comme cassé) | 50 |
-| ❌ Cassé / timeout / erreur | 13 |
-| 🗄️ dont avec copie archivée (bascule automatique) | 11 |
+| ✅ OK | 565 |
+| ↪️ Redirection vers une page valide | 44 |
+| 🛡️ Bloqué par une protection anti-robot (non compté comme cassé) | 53 |
+| ❌ Cassé / timeout / erreur | 15 |
+| 🗄️ dont avec copie archivée (bascule automatique) | 12 |
 
 ## Liens cassés
 
@@ -21,9 +21,11 @@ Généré le 2026-12-14 à 05:14 UTC — 677 URL uniques testées.
 - https://rassemblementnational.fr/communiques/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen — broken (HTTP 307) → archive : https://web.archive.org/web/20261003112858/https://rassemblementnational.fr/communiques/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen — utilisé par : le-pen · source fiche
 - https://rassemblementnational.fr/communiques/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-2 — broken (HTTP 307) → archive : https://web.archive.org/web/20261010102807/https://rassemblementnational.fr/communiques/nouvelles-nominations-au-sein-de-lequipe-de-campagne-de-marine-le-pen-2 — utilisé par : le-pen · source fiche
 - https://rassemblementnational.fr/communiques/projet-de-loi-de-finances-2027-le-rn-soppose-au-rabotage-des-credits-agricoles-ultramarins-et-depose-un-amendement-de-compensation — broken (HTTP 307) → **Lien indisponible** (aucune archive) — utilisé par : mesure le-pen-outre_mer-06
-- https://rassemblementnational.fr/communiques/rencontre-des-entrepreneurs-de-france-du-medef-andre-rouge-met-en-valeur-le-programme-de-marine-le-pen-pour-les-outremers — broken (HTTP 307) → archive : https://web.archive.org/web/20261003112926/https://rassemblementnational.fr/communiques/rencontre-des-entrepreneurs-de-france-du-medef-andre-rouge-met-en-valeur-le-programme-de-marine-le-pen-pour-les-outremers — utilisé par : le-pen · livret outre_mer, mesure le-pen-outre_mer-01, mesure le-pen-outre_mer-02, mesure le-pen-outre_mer-03
+- https://rassemblementnational.fr/communiques/rencontre-des-entrepreneurs-de-france-du-medef-andre-rouge-met-en-valeur-le-programme-de-marine-le-pen-pour-les-outremers — broken (HTTP 307) → **Lien indisponible** (aucune archive) — utilisé par : le-pen · livret outre_mer, mesure le-pen-outre_mer-01, mesure le-pen-outre_mer-02, mesure le-pen-outre_mer-03
 - https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-buralistes-de-france — broken (HTTP 307) → archive : https://web.archive.org/web/20261003112247/https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-buralistes-de-france — utilisé par : le-pen · livret securite, mesure le-pen-securite-03
 - https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-professionnels-de-limmobilier — broken (HTTP 307) → archive : https://web.archive.org/web/20261015072026/https://rassemblementnational.fr/lettre-ouverte/lettre-ouverte-de-marine-le-pen-aux-professionnels-de-limmobilier — utilisé par : le-pen · livret logement, mesure le-pen-logement-02, mesure le-pen-logement-03, mesure le-pen-logement-04
+- https://www.banquedesterritoires.fr/logement-social-plus-dattributions-en-2025-mais-des-millions-de-demandeurs-toujours-en-attente — broken (HTTP 500) → archive : https://web.archive.org/web/20261012001214/https://www.banquedesterritoires.fr/logement-social-plus-dattributions-en-2025-mais-des-millions-de-demandeurs-toujours-en-attente — utilisé par : contexte logement · Ménages en attente d'un logement social
+- https://www.ecologie.gouv.fr/presse/baisse-emissions-gaz-effet-serre-legere-baisse-2025-mettant-risque-latteinte-objectifs — broken (HTTP 503) → archive : https://web.archive.org/web/20260413075056/https://www.ecologie.gouv.fr/presse/baisse-emissions-gaz-effet-serre-legere-baisse-2025-mettant-risque-latteinte-objectifs — utilisé par : contexte ecologie · Rythme nécessaire pour l'objectif 2030
 - https://www.pcf.fr/cahiers_thematiques — broken (HTTP 404) → archive : https://web.archive.org/web/20261002210122/https://www.pcf.fr/cahiers_thematiques — utilisé par : roussel · source fiche
 
 ## Redirections
@@ -69,10 +71,8 @@ Généré le 2026-12-14 à 05:14 UTC — 677 URL uniques testées.
 - https://www.edouardphilippe.fr/priorites/pour-une-france-plus-sure — → https://www.edouardphilippe.fr/programme — utilisé par : philippe · livret securite, mesure philippe-securite-01, mesure philippe-securite-02, mesure philippe-securite-03, mesure philippe-securite-04, mesure philippe-immigration-02, mesure philippe-immigration-03, mesure philippe-immigration-04, mesure philippe-international-02, mesure philippe-international-03, mesure philippe-outre_mer-01, mesure philippe-outre_mer-02, mesure philippe-outre_mer-03, mesure philippe-securite-05, mesure philippe-securite-06, mesure philippe-securite-07, mesure philippe-securite-08, mesure philippe-immigration-05, mesure philippe-immigration-06, mesure philippe-immigration-07
 - https://www.ici.fr/infos/politique/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318 — → https://www.ici.fr/auvergne-rhone-alpes/drome-26/presidentielle-2027-nathalie-arthaud-annonce-sa-candidature-pour-lutte-ouvriere-8888318 — utilisé par : arthaud · statut, arthaud · source fiche
 - https://www.lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871 — → https://lcp.fr/actualites/presidentielle-2027-eric-zemmour-officialise-sa-candidature-441871 — utilisé par : zemmour · source fiche
-- https://www.linkedin.com/in/raphaelglucksmann/ — → https://www.linkedin.com/in/raphaelglucksmann — utilisé par : glucksmann · LinkedIn
 - https://www.pcf.fr/actualites — → https://www.pcf.fr/posts — utilisé par : roussel · actualités
 - https://www.publicsenat.fr/actualites/politique/je-suis-pret-bruno-retailleau-se-declare-candidat-a-lelection-presidentielle-2027 — → https://www.publicsenat.fr/actualites/politique/https-www-publicsenat-fr-actualites-politique-je-serai-le-president-de-lordre-de-la-justice-et-de-la-fierte-francaise-bruno-retailleau-se-declare-candidat-a-la-presidentielle-de-2027 — utilisé par : retailleau · source fiche
-- https://www.youtube.com/watch?v=DhtIKLvqZqE — → https://www.youtube.com/shorts/DhtIKLvqZqE — utilisé par : mesure zemmour-education-05
 - https://x.com/dupontaignan/ — → https://x.com/dupontaignan — utilisé par : dupont-aignan · X
 
 ## Non vérifiables automatiquement
@@ -122,8 +122,11 @@ Généré le 2026-12-14 à 05:14 UTC — 677 URL uniques testées.
 - https://www.instagram.com/pcfparticommunistefrancais — HTTP 429 — utilisé par : roussel · Instagram (PCF)
 - https://www.instagram.com/raphaelglucksmann/ — HTTP 429 — utilisé par : glucksmann · Instagram
 - https://www.instagram.com/xavier.bertrand/ — HTTP 429 — utilisé par : bertrand · Instagram
-- https://www.institutmontaigne.org/communiques-de-presse/presidentielle-2027-linstitut-montaigne-devoile-les-reperes-de-montaigne-25-recommandations-pour-la — HTTP 403 — utilisé par : évaluation Institut Montaigne
 - https://www.lefigaro.fr/politique/nicolas-dupont-aignan-se-declare-candidat-a-la-prochaine-election-presidentielle-20250308 — HTTP 403 — utilisé par : dupont-aignan · statut, dupont-aignan · source fiche
+- https://www.lejdd.fr/politique/emeutes-lyceennes-il-faut-en-finir-avec-lexcuse-de-minorite-martele-eric-zemmour-185988 — HTTP 403 — utilisé par : mesure zemmour-securite-01, mesure zemmour-securite-02, mesure zemmour-securite-03
+- https://www.lejdd.fr/politique/interdiction-du-voile-dans-lespace-public-eric-zemmour-abonde-dans-le-sens-du-rn-182307 — HTTP 403 — utilisé par : mesure zemmour-famille-01
+- https://www.lejdd.fr/politique/nunez-va-se-coucher-zemmour-exhorte-le-gouvernement-a-traiter-lalgerie-comme-un-pays-ennemi-163623 — HTTP 403 — utilisé par : mesure zemmour-international-01
 - https://www.lemonde.fr/politique/article/2026/04/10/presidentielle-dominique-de-villepin-se-veut-le-candidat-du-rassemblement-en-2027_6679080_823448.html — HTTP 403 — utilisé par : villepin · source fiche
 - https://www.linkedin.com/in/dupontaignan/ — HTTP 999 — utilisé par : dupont-aignan · LinkedIn
+- https://www.linkedin.com/in/raphaelglucksmann/ — HTTP 999 — utilisé par : glucksmann · LinkedIn
 - https://www.tf1info.fr/politique/candidate-a-la-election-presidentielle-2027-marine-le-pen-rn-devoile-son-affiche-de-campagne-pour-la-france-la-renaissance-2451969.html — HTTP 403 — utilisé par : le-pen · slogan

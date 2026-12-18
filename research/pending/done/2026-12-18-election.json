@@ -1,0 +1,61 @@
+{
+ "date": "2026-12-18",
+ "routine": "election-contexte-chiffrages",
+ "results": "Étape R non applicable avant le 2027-04-18.",
+ "hatvp": {
+  "result": "aucun changement",
+  "detail": "liste.csv téléchargée le 2026-12-18 (HTTP 200) : 9 candidats avec page (attal, bertrand, dupont-aignan, glucksmann, le-pen, lisnard, philippe, retailleau, ruffin), mêmes identifiants et mandats ; 9 fiches HTTP 200. Aucune page pour arthaud (Nathalie), melenchon, roussel, tondelier, villepin, zemmour (« Léna Arthaud », adjointe à Villeurbanne, est une autre personne). Type « president » : seulement Emmanuel Macron (2022)."
+ },
+ "changes": [
+  {
+   "id": "context-inflation-2026-11",
+   "kind": "update_context",
+   "file": "src/data/context.json",
+   "theme": "economie",
+   "label": "Inflation sur un an",
+   "data": {
+    "value": "2,8 %",
+    "detail": "Novembre 2026, résultats définitifs ; prix de l'énergie : +18,6 % sur un an.",
+    "date": "2026-12-11",
+    "source_label": "Insee – Indice des prix à la consommation, résultats définitifs, novembre 2026",
+    "source_url": "https://www.insee.fr/fr/statistiques/9189458"
+   },
+   "previous": {
+    "value": "3,4 %",
+    "detail": "Octobre 2026, résultats définitifs ; prix de l'énergie : +24,1 % sur un an.",
+    "date": "2026-11-13",
+    "source_url": "https://www.insee.fr/fr/statistiques/9131332"
+   },
+   "evidence": [
+    {
+     "url": "https://www.insee.fr/fr/statistiques/9189458",
+     "excerpt": "les prix à la consommation augmentent de 2,8 % en novembre 2026"
+    },
+    {
+     "url": "https://www.insee.fr/fr/statistiques/9189458",
+     "excerpt": "prix de l'énergie ralentissent […] +18,6 % en novembre 2026"
+    }
+   ],
+   "reason": "L'Insee a publié le 11/12/2026 les résultats définitifs de novembre, plus récents que ceux d'octobre.",
+   "decision": "accepte"
+  }
+ ],
+ "context_not_proposed": "Détenus au 1er décembre 2026 : PDF pas encore publié (dernier : 1er novembre). Chômage localisé T3 2026 : pas encore publié. Dette T3 2026 : parution Insee prévue le 18/12 à 8 h 45, après la collecte (vérifiée plus tard dans la routine si possible). Remarque reportée : « Chômage à La Réunion » affiche 19 % alors que la source (Insee 9053037) donne 18,8 % au T2 2026 ; la consigne n'autorise un remplacement qu'en cas de valeur plus récente, donc à corriger par relecture humaine ou à la parution du T3.",
+ "debates": {
+  "result": "aucun changement",
+  "detail": "Recherche « débat » pour chacun des 15 candidats (tondelier, ruffin, roussel, villepin et dupont-aignan d'abord en recherches groupées par le sous-agent, puis une recherche individuelle chacun). Aucun nouveau débat annoncé par une chaîne ou deux médias indépendants depuis le 11/12. Débat droite/centre du 12/01/2027 : demandé par des parlementaires (Public Sénat, 07/12), sans chaîne ni heure confirmées, non retenu. Proposition Philippe–Lisnard (LCP, 25/11) : sans chaîne ni date. Grand Oral de la Jeunesse du 15/01/2027 : le communiqué LCP qui donnerait l'heure et le lieu renvoie HTTP 403, participants non annoncés, entrée inchangée. Interviews (Lisnard, L'Heure de vérité 10/12 ; Roussel, France 2027 03/12) : hors du périmètre des débats."
+ },
+ "calendar": {
+  "result": "aucun changement",
+  "detail": "Aucun décret de convocation publié trouvé ; legifrance.gouv.fr et info.gouv.fr : HTTP 403. Un blog d'avocats (non officiel, 15/12) mentionne le décret n° 2026-1137 du 9/12/2026 sur la transmission électronique des parrainages : non retenu sans vérification sur Légifrance."
+ },
+ "parrainages": {
+  "result": "aucun changement",
+  "detail": "conseil-constitutionnel.fr : aucune page présidentielle 2027 ni CSV lié depuis l'accueil ; source.json inchangé ; fetch-parrainages non lancé (csv_url null)."
+ },
+ "independent": {
+  "result": "aucun changement",
+  "detail": "Institut Montaigne (annoncé T1 2027) inchangé. Comparateur iFRAP 2027 : compilation des propositions des candidats, pas une évaluation. OFCE, IPP, Fipeco, Terra Nova, Jean-Jaurès, Molinari, Rexecode, Cour des comptes : rien trouvé (recherches groupées)."
+ },
+ "verification": "Contre-vérification par un sous-agent distinct (même modèle) : context-inflation-2026-11 accepté (critères 1, 4, 5, 7, 8, 9 ; égalité exacte 2,8 % et +18,6 %, parution 11/12/2026). Bilan : 1 accepté, 0 rejeté."
+}
