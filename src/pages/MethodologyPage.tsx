@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { Flag } from 'lucide-react'
-import { candidateById, candidates, changelog, glossary, meta, themes, totalMeasures } from '../data'
+import { candidateById, candidates, changelog, glossary, meta, themes, totalMeasures, withdrawnCandidates } from '../data'
 import { PrecisionBadge, SourceTypeBadge } from '../components/Badges'
 import { ExternalLink } from '../components/ExternalLink'
 import { Card, PageHeader } from '../components/ui'
@@ -72,6 +72,26 @@ export default function MethodologyPage() {
             ))}
           </ul>
         </Card>
+        {withdrawnCandidates.length > 0 && (
+          <Card className="mt-4 p-4">
+            <h3 className="mb-2 text-sm font-semibold text-ink">Candidatures retirées (fiche conservée à titre d'archive)</h3>
+            <ul className="space-y-1 text-sm">
+              {withdrawnCandidates.map((c) => (
+                <li key={c.id}>
+                  <Link to={`/candidats/${c.id}`} className="font-medium text-accent hover:underline">
+                    {fullName(c)}
+                  </Link>{' '}
+                  <span className="text-muted">
+                    · {c.party_short} · retrait le {formatShortDate(c.withdrawal!.date)} ·{' '}
+                  </span>
+                  <ExternalLink href={c.withdrawal!.source_url} className="text-xs text-muted hover:text-ink">
+                    source
+                  </ExternalLink>
+                </li>
+              ))}
+            </ul>
+          </Card>
+        )}
         <p className="text-sm">
           Statuts : <em>déclarée</em> = candidature officiellement annoncée ; <em>probable</em> = intention exprimée sans annonce formelle ;{' '}
           <em>hypothèse</em> = personnalité citée ou testée dans les sondages sans intention déclarée.

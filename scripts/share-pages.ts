@@ -26,7 +26,9 @@ const DIST = join(ROOT, 'dist')
 const SITE = (process.env.SITE_URL ?? 'https://programmes-2027.fr/').replace(/\/?$/, '/')
 const read = <T,>(f: string): T => JSON.parse(readFileSync(join(ROOT, 'src', 'data', f), 'utf8'))
 
-const candidates = read<Candidate[]>('candidates.json').sort((a, b) => a.last_name.localeCompare(b.last_name, 'fr'))
+const allCandidates = read<Candidate[]>('candidates.json').sort((a, b) => a.last_name.localeCompare(b.last_name, 'fr'))
+/** Candidats en lice ; une candidature retirée garde seulement sa fiche (archive). */
+const candidates = allCandidates.filter((c) => !c.withdrawal)
 const themes = read<Theme[]>('themes.json')
 const votes = read<VotesFile>('votes.json')
 const measures: Record<string, Measure[]> = Object.fromEntries(
@@ -87,7 +89,7 @@ function shell(body: string) {
 const measuresOf = (c: Candidate, theme?: string) => (measures[c.id] ?? []).filter((m) => !theme || m.theme === theme)
 /** Page « candidat × thème » à partir de deux mesures : en dessous, la page serait trop maigre (le thème reste sur la fiche). */
 const MIN_THEME_MEASURES = 2
-const hasThemePage = (c: Candidate, t: Theme) => measuresOf(c, t.id).length >= MIN_THEME_MEASURES
+const hasThemePage = (c: Candidate, t: Theme) => !c.withdrawal && measuresOf(c, t.id).length >= MIN_THEME_MEASURES
 const candidateTheme = (c: Candidate, t: Theme) => (hasThemePage(c, t) ? `candidats/${c.id}/${t.id}/` : `candidats/${c.id}/`)
 /** Chiffres de contexte d'un thème (Insee, DREES…), avec leur source. */
 function contextList(t: Theme) {
@@ -291,7 +293,7 @@ page(
     .join('')}</dl>`,
 )
 
-for (const c of candidates) {
+for (const c of allCandidates) {
   const list = measuresOf(c)
   const covered = themes.filter((t) => list.some((m) => m.theme === t.id))
   const p = c.program
@@ -304,7 +306,8 @@ for (const c of candidates) {
       image: `candidat-${c.id}`,
     },
     `<h1>${esc(name(c))} 2027 : programme et mesures</h1>
-<p>${esc(c.party)} (${esc(c.party_short)}) · ${esc(STATUS_LABELS[c.status])} · positionnement indicatif : ${esc(POSITION_LABELS[c.position])}</p>
+${c.withdrawal ? `<p><strong>Candidature retirée le ${shortDate(c.withdrawal.date)}.</strong> ${esc(c.withdrawal.note)} ${ext(c.withdrawal.source_url, c.withdrawal.source_label)}</p>` : ''}
+<p>${esc(c.party)} (${esc(c.party_short)}) · ${esc(c.withdrawal ? 'Candidature retirée' : STATUS_LABELS[c.status])} · positionnement indicatif : ${esc(POSITION_LABELS[c.position])}</p>
 ${c.slogan ? `<p>« ${esc(c.slogan)} »</p>` : ''}
 <h2>Parcours</h2><p>${esc(c.bio_summary)}</p>
 ${axes}
@@ -500,7 +503,7 @@ for (const s of votes.scrutins) {
   const result = voteResult(s)
   const personal = s.candidates
     .map((p) => {
-      const c = candidates.find((x) => x.id === p.candidate)
+      const c = allCandidates.find((x) => x.id === p.candidate)
       const v = { pour: 'pour', contre: 'contre', abstention: 'abstention', non_votant: 'non-votant', absent: s.censure ? 'pas de vote pour la censure' : 'absent' }[p.vote]
       return c ? `${c.last_name} : ${v}` : ''
     })

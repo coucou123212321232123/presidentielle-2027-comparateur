@@ -98,6 +98,11 @@ export const CandidateSchema = z
     status_note: z.string().nullable(),
     status_source_url: httpUrl.nullable(),
     declaration_date: isoDate.nullable(),
+    // Candidature retirée : la fiche reste consultable, mais le candidat sort de l'accueil, du comparateur et des positions.
+    // Champ facultatif (et non un nouveau statut) : les anciennes versions de l'application de bureau l'ignorent sans rejeter les données.
+    withdrawal: z
+      .object({ date: isoDate, note: z.string().min(1), source_label: z.string().min(1), source_url: httpUrl })
+      .optional(),
     photo: z
       .object({
         url: httpUrl,

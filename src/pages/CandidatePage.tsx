@@ -16,7 +16,7 @@ import { Accordion } from '../components/Accordion'
 import { MeasureCard } from '../components/MeasureCard'
 import { MeasureFilters } from '../components/MeasureFilters'
 import { ThemeIcon } from '../components/ThemeIcon'
-import { Card, cx, EmptyState, Skeleton } from '../components/ui'
+import { Badge, Card, cx, EmptyState, Skeleton } from '../components/ui'
 import { useMeasureFilter } from '../lib/store'
 import { newCount, useNovelty } from '../lib/novelty'
 import { ageAt, formatDate, formatShortDate, fullName, plural } from '../lib/format'
@@ -268,7 +268,11 @@ export default function CandidatePage() {
           </motion.div>
           <div className="min-w-0 flex-1 sm:pt-20">
             <div className="mb-2 flex flex-wrap items-center gap-2">
-              <StatusBadge status={candidate.status} />
+              {candidate.withdrawal ? (
+                <Badge tone="rose">Candidature retirée le {formatDate(candidate.withdrawal.date)}</Badge>
+              ) : (
+                <StatusBadge status={candidate.status} />
+              )}
               {candidate.declaration_date && <span className="text-xs text-muted">Déclaration : {formatDate(candidate.declaration_date)}</span>}
             </div>
             <h1 className="font-display text-3xl font-semibold tracking-tight text-ink sm:text-4xl">{fullName(candidate)}</h1>
@@ -290,7 +294,19 @@ export default function CandidatePage() {
             <PositionScale candidate={candidate} showSource />
           </div>
         </div>
-        {candidate.status_note && (
+        {candidate.withdrawal && (
+          <p className="relative border-t border-line bg-rose-50 px-6 py-3 text-sm text-ink dark:bg-rose-950/30 sm:px-8">
+            <strong>Candidature retirée.</strong> {candidate.withdrawal.note}{' '}
+            <ExternalLink href={candidate.withdrawal.source_url} className="text-xs text-muted hover:text-ink">
+              {candidate.withdrawal.source_label}
+            </ExternalLink>
+            <span className="mt-1 block text-xs text-muted">
+              Les propositions restent consultables ci-dessous à titre d'archive ; la fiche n'apparaît plus dans l'accueil, le comparateur ni
+              les positions.
+            </span>
+          </p>
+        )}
+        {candidate.status_note && !candidate.withdrawal && (
           <p className="relative border-t border-line px-6 py-3 text-sm text-ink-2 sm:px-8">
             {candidate.status_note}{' '}
             {candidate.status_source_url && (

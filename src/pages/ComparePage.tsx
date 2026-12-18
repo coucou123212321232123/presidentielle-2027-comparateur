@@ -221,7 +221,7 @@ export default function ComparePage() {
   const [params, setParams] = useSearchParams()
   const themeId = (params.get('theme') as ThemeId) ?? themes[0]?.id
   const theme = themeById[themeId] ?? themes[0]
-  const selectedIds = (params.get('c') ?? '').split(',').filter((id) => candidateById[id]).slice(0, MAX)
+  const selectedIds = (params.get('c') ?? '').split(',').filter((id) => candidateById[id] && !candidateById[id].withdrawal).slice(0, MAX)
   const selected = selectedIds.map((id) => candidateById[id])
   const view: View = params.get('vue') === 'tableau' ? 'tableau' : 'colonnes'
   const { apply } = useMeasureFilter()

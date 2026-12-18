@@ -12,7 +12,9 @@ import type { Candidate, Theme } from '../src/data/schema.ts'
 const ROOT = join(import.meta.dirname, '..')
 const OUT = join(ROOT, 'public', 'og')
 const read = <T,>(f: string): T => JSON.parse(readFileSync(join(ROOT, 'src', 'data', f), 'utf8'))
-const candidates = read<Candidate[]>('candidates.json').sort((a, b) => a.last_name.localeCompare(b.last_name, 'fr'))
+const allCandidates = read<Candidate[]>('candidates.json').sort((a, b) => a.last_name.localeCompare(b.last_name, 'fr'))
+/** Candidats en lice ; une candidature retirée garde seulement sa fiche (archive). */
+const candidates = allCandidates.filter((c) => !c.withdrawal)
 const themes = read<Theme[]>('themes.json')
 
 const W = 1200
@@ -96,7 +98,7 @@ render(
   ),
 )
 
-for (const c of candidates) {
+for (const c of allCandidates) {
   const fg = luminance(c.color) > 0.4 ? INK : '#ffffff'
   const name = wrap(`${c.first_name} ${c.last_name}`, 84, 760, 2)
   const party = wrap(c.party, 36, 760, 2)

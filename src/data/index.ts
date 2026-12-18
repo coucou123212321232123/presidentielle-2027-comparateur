@@ -37,12 +37,17 @@ export const linkStatus: LinkStatus = cached?.link_status ?? (linkStatusRaw as L
 export const changelog: Changelog = cached?.changelog ?? (changelogRaw as Changelog)
 export const glossary: GlossaryEntry[] = cached?.glossary ?? (glossaryRaw as GlossaryEntry[])
 
-export const candidates: Candidate[] = (cached?.candidates ?? (candidatesRaw as Candidate[]))
+const everyCandidate: Candidate[] = (cached?.candidates ?? (candidatesRaw as Candidate[]))
   .slice()
   .sort((a, b) => a.last_name.localeCompare(b.last_name, 'fr'))
 
+/** Candidats en lice : accueil, comparateur, positions, thèmes… */
+export const candidates: Candidate[] = everyCandidate.filter((c) => !c.withdrawal)
+/** Candidatures retirées : fiche toujours consultable (débats, entretiens, votes passés, liens partagés). */
+export const withdrawnCandidates: Candidate[] = everyCandidate.filter((c) => c.withdrawal)
+
 export const themeById = Object.fromEntries(themes.map((t) => [t.id, t])) as Record<ThemeId, Theme>
-export const candidateById: Record<string, Candidate> = Object.fromEntries(candidates.map((c) => [c.id, c]))
+export const candidateById: Record<string, Candidate> = Object.fromEntries(everyCandidate.map((c) => [c.id, c]))
 
 /** Nombre de mesures par candidat et par thème, disponible immédiatement. */
 export const summary: MeasureSummary = cached ? summarize(cached.measures) : embeddedSummary
@@ -60,7 +65,7 @@ interface MeasureStore {
 }
 
 const useMeasureStore = create<MeasureStore>(() => ({
-  loaded: cached ? Object.fromEntries(candidates.map((c) => [c.id, cached.measures[c.id] ?? []])) : {},
+  loaded: cached ? Object.fromEntries(everyCandidate.map((c) => [c.id, cached.measures[c.id] ?? []])) : {},
   failed: false,
 }))
 
