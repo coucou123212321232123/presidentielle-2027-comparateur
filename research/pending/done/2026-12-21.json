@@ -1,0 +1,213 @@
+{
+ "date": "2026-12-21",
+ "routine": "candidats",
+ "status": "publie",
+ "signalements": [],
+ "journal": {
+  "arthaud": "Digest examiné (éditoriaux, agenda Antilles 4-5 janvier, actualités LO) et recherche web : aucun changement programmatique nouveau sourcé ; aucun changement.",
+  "attal": "Pages nouvelles examinées (fusion nucléaire du 15/12, TikTok/référendum du 17/12) : antérieures au 18/12 ou déjà couvertes (attal-numerique-03, Messmer II) ; recherche web sans nouveauté sourcée ouverte ; aucun changement.",
+  "bertrand": "Digest limité à la page du mouvement Nous France (quiz, dons, délégués départementaux) ; recherche web : statut de candidature non confirmé par source officielle ni deux médias datés après le 18/12 ; aucun changement.",
+  "dupont-aignan": "Digest examiné : suppression des péages (message de réseau social sans URL permanente, non retenue ; mesure existante services_publics-02) ; page programme transport : interdiction des poids lourds aux jours d'affluence retenue ; recherche web sans nouveauté.",
+  "glucksmann": "Digest limité à un article sur l'euro numérique (Aurore Lalucq, pas le candidat) et un meeting à Toulouse ; recherche web sans nouveauté sourcée ; aucun changement.",
+  "le-pen": "Digest examiné : meeting à Vannes le 16/01 et nouveaux visuels de campagne (images sans texte exploitable, page jeunesse ouverte : PNG) ; la CFE est déjà couverte (le-pen-fiscalite-02) ; recherche web sans fait nouveau vérifiable ; aucun changement.",
+  "lisnard": "Digest : meeting de Lyon (13/12), passage RTL (15/12), entretiens L'Express et Valeurs actuelles ; pages RTL (site officiel) et LCP ouvertes ; seule mesure nouvelle retenue : extension de la déchéance de nationalité (santé, retraites, précaution, nucléaire déjà couverts) ; programme officiel toujours qualifié de non présenté par LCP.",
+  "melenchon": "Digest : réunions publiques seulement. Accord de coalition Écologistes–LFI (Public Sénat, 01/12/2026 : pas de candidat écologiste, 95 circonscriptions, Ukraine) ouvert : aucun changement de programme ni d'équipe de campagne documenté pour Mélenchon ; vote des adhérents du 13/12 non confirmé par la page ouverte (annonce d'un vote du 10 au 13/12) ; aucun changement proposé.",
+  "philippe": "Digest : tournée de meetings, interviews, livre « Le Pari de la vérité » ; recherche web sans information de décembre ; aucun changement.",
+  "retailleau": "Pas de digest ; recherche web : aucun fait nouveau depuis le 18/12 (candidature du 12/02/2026 déjà connue) ; aucun changement.",
+  "roussel": "Digest et 1 page ouverte (publication 19/12) : 3 mesures nouvelles issues de la réunion d'Échirolles (15/12) ; BFMTV/Route Nationale et Plan Climat déjà couverts (salaires, énergie, retraite 60 ans) ; recherche web sans source utilisable (seulement sites interdits).",
+  "ruffin": "Digest : seule nouveauté un billet sur l'entreprise Klégé (cas d'entreprise, pas de proposition programmatique) ; recherche web : aucun changement de statut ni nouveau programme. Retrait du 21/11/2026 (reporté le 14/12 faute de champ adapté) appliqué via le champ withdrawal après contre-vérification.",
+  "tondelier": "Digest : page d'accueil du site de campagne indique que Les Écologistes rejoignent la coalition autour de Jean-Luc Mélenchon et qu'elle quitte la course à l'Élysée (retrait déjà enregistré) ; aucune autre évolution de statut signalée ; recherche web sans confirmation supplémentaire.",
+  "villepin": "Pas de digest ; recherche web : programme de 258 propositions (20/11/2026) déjà enregistré, aucun fait nouveau depuis le 18/12.",
+  "zemmour": "Digest : publications réseaux/site sur peines planchers, juge d'application des peines, déchéance de nationalité, visas (déjà couverts) ; recherche web : aucun fait nouveau depuis le 18/12 (parrainages 300-350 selon déclarations du 26/11, hors période).",
+  "nouvelles_candidatures": "Recherche web : aucune nouvelle candidature déclarée depuis le 18/12/2026.",
+  "tondelier_fusion": "Champ withdrawal recopié dans research/candidates/tondelier.json pour qu’il soit conservé par merge-research."
+ },
+ "proposals": [
+  {
+   "candidate": "roussel",
+   "kind": "add_measure",
+   "data": {
+    "id": "roussel-economie-12",
+    "theme": "economie",
+    "title": "Attribuer 50 % des droits de vote aux salariés dans les conseils d'administration",
+    "description": "Le candidat propose d'attribuer aux salariés 50 % des droits de vote dans les conseils d'administration, pour qu'ils puissent s'opposer à toute décision négative pour l'entreprise.",
+    "source_type": "officiel",
+    "source_title": "À Échirolles, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants",
+    "source_url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+    "source_date": "2026-12-19",
+    "source_page": null,
+    "precision": "precis"
+   },
+   "evidence": [
+    {
+     "url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+     "excerpt": "50 % des droits de vote dans les conseils d'administration"
+    }
+   ],
+   "reason": "Proposition énoncée par le candidat lors de sa réunion publique du 15/12/2026, publiée sur son site de campagne le 19/12/2026.",
+   "decision": "acceptee",
+   "motif": "Acceptée avec correction : compte rendu officiel du 19/12/2026 ; « aux salariés » (non « aux représentants »), « décision négative »."
+  },
+  {
+   "candidate": "roussel",
+   "kind": "add_measure",
+   "data": {
+    "id": "roussel-securite-04",
+    "theme": "securite",
+    "title": "Plus d'enquêteurs, de magistrats et de douaniers contre le narcotrafic",
+    "description": "Interpellé sur le narcotrafic, le candidat souhaite plus d'enquêteurs, de magistrats et de douaniers.",
+    "source_type": "officiel",
+    "source_title": "À Échirolles, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants",
+    "source_url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+    "source_date": "2026-12-19",
+    "source_page": null,
+    "precision": "orientation_generale"
+   },
+   "evidence": [
+    {
+     "url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+     "excerpt": "plus d'enquêteurs, de magistrats et de douaniers"
+    }
+   ],
+   "reason": "Proposition énoncée par le candidat lors de sa réunion publique du 15/12/2026, publiée sur son site de campagne le 19/12/2026.",
+   "decision": "acceptee",
+   "motif": "Acceptée avec correction : la source ne mentionne que « plus d'enquêteurs, de magistrats et de douaniers » ; passage sur les commissariats retiré."
+  },
+  {
+   "candidate": "roussel",
+   "kind": "add_measure",
+   "data": {
+    "id": "roussel-institutions-05",
+    "theme": "institutions",
+    "title": "Loi d'amnistie pour les jeunes poursuivis pour avoir manifesté",
+    "description": "Le candidat a promis une loi d'amnistie pour les jeunes poursuivis pour avoir manifesté.",
+    "source_type": "officiel",
+    "source_title": "À Échirolles, Fabien Roussel a répondu pendant près de deux heures aux questions des habitants",
+    "source_url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+    "source_date": "2026-12-19",
+    "source_page": null,
+    "precision": "precis"
+   },
+   "evidence": [
+    {
+     "url": "https://www.fabienroussel2027.fr/posts/5ZizB0ZFNmO6DJKtM9X0kg/a-echirolles-fabien-roussel-a-repondu-pendant-pres-de-deux-heures-aux-questions-des-habitants",
+     "excerpt": "une loi d'amnistie pour les jeunes poursuivis pour avoir manifesté"
+    }
+   ],
+   "reason": "Proposition énoncée par le candidat lors de sa réunion publique du 15/12/2026, publiée sur son site de campagne le 19/12/2026.",
+   "decision": "acceptee",
+   "motif": "Acceptée avec correction : formulation littérale « jeunes poursuivis pour avoir manifesté »."
+  },
+  {
+   "candidate": "lisnard",
+   "kind": "add_measure",
+   "data": {
+    "id": "lisnard-immigration-08",
+    "theme": "immigration",
+    "title": "Étendre la déchéance de nationalité aux binationaux récemment naturalisés",
+    "description": "David Lisnard propose d'élargir l'article 25 du Code civil pour permettre la déchéance de nationalité de binationaux récemment naturalisés en cas d'actes criminels ou délictuels graves et répétés, et d'instaurer une période probatoire liée au respect des lois de la République, dont les modalités seraient fixées avec juristes et Parlement.",
+    "source_type": "declaration",
+    "source_title": "Sur RTL, David Lisnard précise son projet (Nouvelle Énergie, entretien du 15 décembre 2026)",
+    "source_url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+    "source_date": "2026-12-18",
+    "source_page": null,
+    "precision": "orientation_generale"
+   },
+   "evidence": [
+    {
+     "url": "https://www.unenouvelleenergie.fr/sur-rtl-david-lisnard-precise-son-projet-liberer-le-travail-sauver-notre-modele-social-et-restaurer-lautorite/",
+     "excerpt": "extension de l'article 25 du Code civil, déchéance pour binationaux récemment naturalisés"
+    },
+    {
+     "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+     "excerpt": "élargir les critères de l'article 25 du Code civil"
+    }
+   ],
+   "reason": "Mesure absente des fiches existantes (immigration-01 à 07) ; deux sources concordantes (site officiel et LCP du 14/12/2026).",
+   "decision": "acceptee",
+   "motif": "Acceptée avec correction : recoupée par LCP (14/12) ; source_date = date de publication de la page (18/12/2026)."
+  },
+  {
+   "candidate": "dupont-aignan",
+   "kind": "add_measure",
+   "data": {
+    "id": "dupont-aignan-services_publics-06",
+    "theme": "services_publics",
+    "title": "Interdire les poids lourds sur autoroute aux jours de grande affluence",
+    "description": "Interdire la circulation des poids lourds sur les autoroutes de 7 h à 22 h les jours de départs et retours de vacances et de week-ends prolongés, afin de réduire les bouchons liés aux camions en transit.",
+    "source_type": "officiel",
+    "source_title": "Debout la France – Projet : transport et automobilistes",
+    "source_url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis"
+   },
+   "evidence": [
+    {
+     "url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+     "excerpt": "Interdire totalement la circulation des poids lourds sur les autoroutes"
+    }
+   ],
+   "reason": "Passage ajouté à la page programme du parti depuis le 14/12/2026 ; absent des mesures existantes. Page non datée.",
+   "decision": "acceptee",
+   "motif": "Acceptée : mesure reprise de la page projet actuelle de DLF (non datée, source_date null), également présente dans le livret de janvier 2026 ; pas de doublon."
+  },
+  {
+   "candidate": "ruffin",
+   "kind": "update_candidate",
+   "data": {
+    "withdrawal": {
+     "date": "2026-11-21",
+     "note": "Le 21 novembre 2026, François Ruffin a annoncé retirer sa candidature à l'élection présidentielle, faute de primaire de toute la gauche, sans apporter son soutien à aucun des candidats de gauche encore en lice.",
+     "source_label": "LCP – François Ruffin se retire de la présidentielle 2027 sans soutenir aucun des candidats de gauche encore en lice (21/11/2026)",
+     "source_url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de"
+    }
+   },
+   "evidence": [
+    {
+     "url": "https://lcp.fr/actualites/francois-ruffin-se-retire-de-la-presidentielle-2027-sans-soutenir-aucun-des-candidats-de",
+     "excerpt": "François Ruffin se retire de la présidentielle 2027"
+    },
+    {
+     "url": "https://www.sudradio.fr/societe/presidentielle-ruffin-renonce-le-paysage-se-clarifie-a-gauche",
+     "excerpt": "François Ruffin candidature présidentielle : il se retire"
+    }
+   ],
+   "reason": "Fait de statut (retrait) : deux médias indépendants du 21/11/2026. Enregistré via le champ withdrawal (fiche consultable avec bandeau sourcé), comme pour Marine Tondelier.",
+   "decision": "acceptee",
+   "motif": "Acceptée : LCP et Sud Radio (21/11/2026) confirment l'annonce du candidat, le motif et l'absence de soutien ; aucune source plus récente contraire."
+  }
+ ],
+ "reported_next_week": [
+  {
+   "candidate": "attal",
+   "title": "Pages programme/mesures du livret non encore traitées (santé : réponse médicale en 48 h, données de santé en 30 jours, financement santé sur cinq ans ; immigration : 3 000 places de rétention supplémentaires d'ici 2030, interdiction du territoire ; sécurité : reservistes, drones, vidéoprotection algorithmique ; logement : deux ans sans impôt sur la plus-value immobilière ; outre-mer : ministre d'État, plan d'investissement sur dix ans ; fertilité/endométriose)",
+   "motif": "Reporté à nouveau le 2026-12-21 (budget de la routine consacré aux pages modifiées de la semaine)."
+  },
+  {
+   "candidate": "villepin",
+   "title": "Programme de 230 à 258 propositions présenté le 20 novembre : vérifier mesures non encore en base",
+   "motif": "Reporté à nouveau le 2026-12-21 (budget de la routine consacré aux pages modifiées de la semaine)."
+  },
+  {
+   "candidate": "philippe",
+   "title": "Propos de décembre (santé : « dépenser moins », grand oral de l'Association de la presse présidentielle du 7 déc.)",
+   "motif": "Reporté à nouveau le 2026-12-21 (budget de la routine consacré aux pages modifiées de la semaine)."
+  },
+  {
+   "candidate": "glucksmann",
+   "title": "Détail des pages revolution-ecologique/vie-chere, souverainete, adaptation",
+   "motif": "Reporté à nouveau le 2026-12-21 (budget de la routine consacré aux pages modifiées de la semaine)."
+  },
+  {
+   "candidate": "roussel",
+   "title": "Meeting d'Avion (6 déc.) et passages France 2 / RCF",
+   "motif": "Reporté à nouveau le 2026-12-21 (budget de la routine consacré aux pages modifiées de la semaine)."
+  },
+  {
+   "candidate": "dupont-aignan",
+   "title": "Mettre à jour dupont-aignan-fiscalite-04 (100 000 € par enfant, délai de 15 à 10 ans, page Logement du 03/12/2026)",
+   "motif": "Reporté à nouveau le 2026-12-21 (budget de la routine consacré aux pages modifiées de la semaine)."
+  }
+ ]
+}

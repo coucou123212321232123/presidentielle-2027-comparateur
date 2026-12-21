@@ -11,6 +11,12 @@
   "status_note": "Candidature annoncée le 22 octobre 2025 dans un entretien au Nouvel Obs, puis désignation par Les Écologistes le 8 décembre 2025 (86 % des voix) pour les représenter à une primaire de la gauche, finalement abandonnée en juillet 2026. Le 21 septembre 2026, le conseil fédéral du parti a adopté (69,44 % des exprimés) une motion qui maintient sa candidature jusqu'à un référendum interne des adhérents du 10 au 13 décembre 2026, appelé à choisir entre sa candidature et le ralliement à un candidat d'une autre formation de gauche. Le 21 septembre 2026 correspond donc à ce report et non à une désignation ; sa candidature reste suspendue au vote de décembre.",
   "status_source_url": "https://lcp.fr/actualites/candidature-a-la-presidentielle-pas-de-choix-definitif-des-ecologistes-avant-la-mi",
   "declaration_date": "2025-10-22",
+  "withdrawal": {
+    "date": "2026-12-13",
+    "note": "Le 13 décembre 2026, 67 % des adhérents des Écologistes (participation de 75 %, selon le parti) ont approuvé l'accord de coalition avec La France insoumise, qui met fin à la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon. Les Écologistes ne présentent pas de candidat à la présidentielle.",
+    "source_label": "Reporterre – Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon (14/12/2026)",
+    "source_url": "https://reporterre.net/Un-choix-historique-pourquoi-Les-Ecologistes-rallient-Jean-Luc-Melenchon"
+  },
   "photo": {
     "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Huma2023MarineTondelier_%28cropped%29.jpg/500px-Huma2023MarineTondelier_%28cropped%29.jpg",
     "commons_page": "https://commons.wikimedia.org/wiki/File:Huma2023MarineTondelier_(cropped).jpg",

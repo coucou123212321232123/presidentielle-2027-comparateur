@@ -1647,6 +1647,20 @@
     "added": "2026-11-30"
   },
   {
+    "id": "dupont-aignan-services_publics-06",
+    "theme": "services_publics",
+    "title": "Interdire les poids lourds sur autoroute aux jours de grande affluence",
+    "description": "Interdire la circulation des poids lourds sur les autoroutes de 7 h à 22 h les jours de départs et retours de vacances et de week-ends prolongés, afin de réduire les bouchons liés aux camions en transit.",
+    "source_type": "officiel",
+    "source_title": "Debout la France – Projet : transport et automobilistes",
+    "source_url": "https://www.debout-la-france.fr/projet/transport-automobilistes/",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-21",
+    "added": "2026-12-21"
+  },
+  {
     "id": "dupont-aignan-economie-07",
     "theme": "economie",
     "title": "Porter le SMIC à 1 600 euros net en baissant les cotisations salariales",

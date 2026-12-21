@@ -847,5 +847,29 @@
     "accepted": 0,
     "rejected": 0,
     "changes": []
+  },
+  {
+    "date": "2026-12-21",
+    "summary": "Candidats : François Ruffin retiré des candidats en lice (retrait annoncé le 21 novembre 2026, fiche conservée à titre d'archive) ; 5 mesures ajoutées (Fabien Roussel, David Lisnard, Nicolas Dupont-Aignan) ; aucun changement relevé pour les autres candidats.",
+    "accepted": 6,
+    "rejected": 0,
+    "changes": [
+      {
+        "candidate": "François Ruffin",
+        "text": "Retrait de candidature annoncé le 21 novembre 2026 (LCP, Sud Radio), sans soutien à un autre candidat : la fiche reste consultable mais ne figure plus dans l'accueil, le comparateur ni les positions."
+      },
+      {
+        "candidate": "Fabien Roussel",
+        "text": "3 mesures ajoutées (compte rendu de la réunion publique d'Échirolles publié le 19/12/2026) : 50 % des droits de vote aux salariés dans les conseils d'administration ; plus d'enquêteurs, de magistrats et de douaniers contre le narcotrafic ; loi d'amnistie pour les jeunes poursuivis pour avoir manifesté."
+      },
+      {
+        "candidate": "David Lisnard",
+        "text": "Mesure ajoutée : extension de la déchéance de nationalité aux binationaux récemment naturalisés (entretien sur RTL du 15/12/2026)."
+      },
+      {
+        "candidate": "Nicolas Dupont-Aignan",
+        "text": "Mesure ajoutée : interdiction des poids lourds sur autoroute aux jours de grande affluence (page projet de Debout la France)."
+      }
+    ]
   }
 ]
