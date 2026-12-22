@@ -1,6 +1,486 @@
 {
   "since": "2026-12-21",
-  "generated": "2026-12-21",
+  "generated": "2026-12-22",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
-  "candidates": {}
+  "candidates": {
+    "arthaud": {
+      "changed_pages": [
+        {
+          "url": "https://www.lutte-ouvriere.org/portail/index.html",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 11,
+          "added": [
+            "Le gouvernement n’a pas lésiné sur les moyens pour tenter d’éteindre la contestation avant les fêtes de fin d’année. Mais les 70 000 policiers déployés pour interdire les manifestations, le quadrillage des rues, les tirs de lacrymogènes et les centaines d’interpellations n’ont pas suffi à décourager les dizaines de milliers de jeunes et moins jeunes qui ont manifesté coûte que coûte samedi 19 déce",
+            "Depuis le jeudi 10 décembre, des travailleurs d’OVHcloud se mobilisent pour exiger de meilleurs salaires (dont 200 € d’augmentation générale) et dénoncent leurs mauvaises conditions de travail (jusqu’à 50° en été dans les Data Center). Parti de Gravelines ou plusieurs dizaines de travailleurs se sont mis en grève, le mouvement a gagné les sites de Strasbourg, Rennes, Paris… et Roubaix, le siège so",
+            "Macron va fêter Noël avec les 750 soldats français membres de la Force intérimaire des Nations Unies au Liban (FINUL), alors qu’elle s’apprête à quitter le pays. Créée en 1978, cette mini-armée de 7500 soldats était censée « garantir la paix » au Liban.",
+            "Grève chez OVHcloud : L’hébergeur « français » réputé à la pointe du modernisme, exploiteur à l’ancienne !",
+            "L'éditorial en vidéo : Pas de père Noël pour les travailleurs !",
+            "SALAIRES, EMPLOIS, VIE CHÈRE : RIEN DANS LA HOTTE DU PÈRE NOËL",
+            "Le « permis de tuer » est constitutionnel"
+          ]
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=20",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": []
+    },
+    "attal": {
+      "changed_pages": [
+        {
+          "url": "https://attalpresident.fr/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 6,
+          "added": [
+            "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
+            "Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, est disponible dans l application Attal Président",
+            "Hugo Weber : « Pourquoi je m engage aux côtés de Gabriel Attal sur l intelligence artificielle »",
+            "Comparattal : comparez le programme de Gabriel Attal à celui des autres candidats",
+            "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti",
+            "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes"
+          ]
+        },
+        {
+          "url": "https://attalpresident.fr/actualites",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 10,
+          "added": [
+            "Il vous aide pendant les débats des repas de fin d année : Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, vous attend 24 heures sur 24 dans l application Attal Président.",
+            "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
+            "Spécialiste des politiques publiques du numérique et de l intelligence artificielle, Hugo Weber est l ambassadeur thématique Tech et IA de Gabriel Attal. Il explique pourquoi il s engage dans la campagne.",
+            "Après les courriers et Joël, l intelligence artificielle de la campagne, Gabriel Attal prépare une autre surprise pour les fêtes : un jeu vidéo de Noël. Sortie très bientôt.",
+            "Quatre Noëls en famille, dix choix pour le pays et le Noël que ça donne en 2030 : le jeu vidéo de la campagne de Gabriel Attal se joue gratuitement sur noel.attal.app.",
+            "Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, est disponible dans l application Attal Président",
+            "Hugo Weber : « Pourquoi je m engage aux côtés de Gabriel Attal sur l intelligence artificielle »",
+            "Comparattal : comparez le programme de Gabriel Attal à celui des autres candidats",
+            "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti",
+            "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://attalpresident.fr/actualites/hugo-weber-ambassadeur-tech-ia-gabriel-attal",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/jeu-de-noel-campagne-gabriel-attal",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/joel-robot-ia-application-attal-president",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/noel-du-futur-jeu-video-campagne-gabriel-attal",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/comparattal-comparateur-programme-gabriel-attal-presidentielle-2027",
+          "first_seen": "2026-12-22"
+        }
+      ]
+    },
+    "bertrand": {
+      "changed_pages": [
+        {
+          "url": "https://www.nousfrance.fr/les-actualites/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 4,
+          "added": [
+            "Face au RN et à LFI : « Je n’ai jamais confondu les dirigeants politiques avec leurs électeurs »",
+            "Finances publiques : « Nous ne redresserons pas la France sans croissance forte »",
+            "La République des territoires : faire enfin confiance aux maires et aux régions",
+            "Santé : « On ne redressera pas la France en renonçant à soigner les Français »"
+          ]
+        },
+        {
+          "url": "https://www.nousfrance.fr/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 2,
+          "added": [
+            "Face au RN et à LFI : « Je n’ai jamais confondu les dirigeants politiques avec leurs électeurs »",
+            "Santé : « On ne redressera pas la France en renonçant à soigner les Français »"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-rn-lfi-electeurs/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-sante-priorite-nationale/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-finances-publiques-croissance/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-republique-des-territoires/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-faites-aux-femmes-25-novembre/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-inondations-pas-de-calais/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-familles-monoparentales/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-interdiction-de-fumer-decret-2006/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-congres-maires-aisne/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-violences-femmes-seance-pleniere-region/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-gaullisme-general-de-gaulle/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-culture-ia-droit-auteur/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-euronaval-puissance-maritime/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/2026/10/xavier-bertrand-reseaux-sociaux-anonymat/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/qui-est-xavier-bertrand/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.nousfrance.fr/category/prises-de-parole/",
+          "first_seen": "2026-12-22"
+        }
+      ]
+    },
+    "dupont-aignan": {
+      "changed_pages": [
+        {
+          "url": "https://www.dupontaignan.fr/actualite/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 3,
+          "added": [
+            "Présidentielle 2027 : parlons enfin des vrais sujets ! · BFM TV, 18/12/2026",
+            "Quand est-ce que la campagne va enfin commencer ? · Sud Radio, 21/12/2026",
+            "Les conversations de Paul-Marie Coûteaux"
+          ]
+        },
+        {
+          "url": "https://www.dupontaignan.fr/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 26,
+          "added": [
+            "Je suis aujourd’hui le seul candidat souverainiste gaulliste qui peut avoir les 500 parrainages nécessaires, même si rien n’est encore acquis. La dispersion des souverainistes serait une faute. Face aux décisions de Bruxelles qui menacent notre agriculture, notre industrie et notre indépendance, nous devons nous rassembler pour rendre à la France sa liberté. ... Voir plus Voir moins",
+            "Je suis candidat pour défendre une vision gaulliste et souverainiste : rendre à la France sa liberté et aux Français la maîtrise de leur destin. Au-delà des partis et des ambitions personnelles, l’enjeu est d’éviter que notre pays ne devienne un protectorat, soumis aux décisions de Bruxelles et au scénario à la grecque. Il n’y a aucune fatalité ! ... Voir plus Voir moins",
+            "À moins de quatre mois de la présidentielle, où est passé le débat sur l’avenir de la France ? Production, pouvoir d’achat, paix en Europe, souveraineté : les grands enjeux sont trop souvent éclipsés par les sondages et les petites phrases. Français, ne laissez personne penser à votre place. Osez penser par vous-mêmes ! ... Voir plus Voir moins",
+            "Sans reprendre notre liberté face à Bruxelles, comment défendre nos agriculteurs, réduire les prix de l’énergie et réindustrialiser la France ? L’enjeu de cette présidentielle est de notre souveraineté. ... Voir plus Voir moins",
+            "Il faut changer de cap : protéger nos producteurs, soutenir nos fermes et faire de la France une grande puissance agricole. Nous devons pouvoir nous nourrir grâce à notre propre production !",
+            "Nos usines, nos entreprises, nos agriculteurs et nos emplois doivent passer avant les interminables négociations de Bruxelles. Défendons notre industrie et nos savoir-faire français !",
+            "Pendant que nos agriculteurs se battent pour maintenir leurs exploitations, la France importe toujours davantage de produits qu’elle pourrait produire elle-même.",
+            "Pendant que l’Union européenne peine à se mettre d’accord sur le « Made in Europe », la France doit se donner les moyens de produire chez elle.",
+            "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 1045 Partages : 197 Commentaires : 56",
+            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Angry reaction Reactions: 248 Partages : 46 Commentaires : 14",
+            "Pas étonnant puisque, six mois après le Mercosur, les importations de viande sud-américaine ont augmenté de 32 %.",
+            "« Après la France sans usine, voici venir la France sans ferme » : tel est le titre d’un article des Échos.",
+            "Les sociétés d’autoroutes se sont assez gavées… je supprimerai les péages en France !",
+            "Retrouvez mon programme présidentiel pour 2027 afin de sauver notre agriculture 👇",
+            "Nous avons pourtant des terres, des agriculteurs et un savoir-faire exceptionnel.",
+            "Récompensons plutôt les jeunes apprentis méritants ! ... Voir plus Voir moins",
+            "Présidentielle 2027 : parlons enfin des vrais sujets ! · BFM TV, 18/12/2026",
+            "Quand est-ce que la campagne va enfin commencer ? · Sud Radio, 21/12/2026",
+            "www.debout-la-france.fr/projet/agriculture/ ... Voir plus Voir moins",
+            "Le cas « Hamza la douane » c’est l’inversion complète des valeurs…",
+            "Vidéo YouTube VVVmQTVEbkNEWDNJeHk1UU9BTUd0QmxBLkkxeG91T3djSGVV",
+            "Vidéo YouTube VVVmQTVEbkNEWDNJeHk1UU9BTUd0QmxBLllqelllekhKMVo4",
+            "Vidéo YouTube VVVmQTVEbkNEWDNJeHk1UU9BTUd0QmxBLmxvSE82dF9YUEFj",
+            "\"Quand est-ce que la campagne va enfin commencer ?\"",
+            "https://www.debout-la-france.fr/projet/agriculture/"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.dupontaignan.fr/actualite/presidentielle-2027-parlons-enfin-des-vrais-sujets-%c2%b7-bfm-tv-18-12-2026/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/actualite/les-conversations-de-paul-marie-couteaux/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/actualite/quand-est-ce-que-la-campagne-va-enfin-commencer-%c2%b7-sud-radio-21-12-2026/",
+          "first_seen": "2026-12-22"
+        }
+      ]
+    },
+    "lisnard": {
+      "changed_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": [
+            "Prochains rendez-vous : Gevrey-Chambertin, Péronnas, Givat Shmuel (israël) et Metz"
+          ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 4,
+          "added": [
+            "Les Jeunes Énergies de la Moselle vous invitent à une réunion publique pour échanger sur l actualité politique et le projet de David Lisnard pour la jeunesse et pour la France. Lundi 28 décembre, 18h30, à Metz Hôtel Mercure Metz Centre, 29 place Saint-Thiébault",
+            "Nouvelle Énergie Israël vous invite à un cocktail avec Boris Janicek, représentant de David Lisnard en Israël. Samedi 26 décembre, 20h (heure d Israël), à Givat Shmuel 12 Yitzhak Shamir Inscriptions : contacter Itzik Iaïch (WhatsApp) au +972 55-771-4276",
+            "COCKTAIL NOUVELLE ÉNERGIE ISRAËL : GIVAT SHMUEL",
+            "RÉUNION PUBLIQUE JEUNES ÉNERGIES MOSELLE : METZ",
+            "Hôtel Mercure Metz Centre, METZ, MOSELLE"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/partageons-la-galette-des-rois-avec-nouvelle-energie-liban-beyrouth-2027-01-15/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/voeux-des-adherents-ne-de-coutances-littoral-agon-coutainville-2027-01-13/",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-avec-yves-damecourt-montaigu-2027-01-14/",
+          "first_seen": "2026-12-22"
+        }
+      ]
+    },
+    "philippe": {
+      "changed_pages": [
+        {
+          "url": "https://www.edouardphilippe.fr/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 6,
+          "added": [
+            "« Je ne suis pas candidat pour être le président de Noël » 16 déc. « Une campagne, c’est une flamme, pas la recherche de boucs émissaires » 15 déc. L’apprentissage, c’est la voie royale vers l’emploi. 17 déc. Remettre en cause la Sécurité sociale, c’est non. 16 déc. Je vais me battre et continuer de présenter mes idées aux Français. 15 déc.",
+            "L’application « Avec Édouard » est disponible sur l’App Store et Google Play : actualités, événements près de chez vous, programme d’Édouard Philippe, album photo… Toute la campagne dans votre poche !",
+            "La campagne affrète des trains et des cars pour vous emmener au meeting. Une fois inscrit, réservez votre place au départ de :",
+            "Lancement de l’application « Avec Édouard »"
+          ]
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 6,
+          "added": [
+            "Templeuve-en-Pévèle et Douai (Nord) · 19 déc. 2026 Bordeaux et Pessac (Gironde) · 16 déc. 2026 Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) · 12 déc. 2026 Berlin (Allemagne) · 11 déc. 2026 Séance de dédicaces à Lamartine : « Le pari de la vérité » · 9 déc. 2026 Congrès de la FNAIM · 8 déc. 2026 Grand oral de l’Association de la presse présidentielle · 7 déc. 2026 Cérémonie d’homma",
+            "17 décembre 2026 Lancement de l’application « Avec Édouard » 15 décembre 2026 BFMTV – Édouard Philippe : « On ne fait pas le match en décembre » 11 décembre 2026 BFMTV – Édouard Philippe sur la dissuasion nucléaire : « Il y a des sujets plus grands que nous » 9 décembre 2026 « Le Pari de la vérité » : le nouveau livre d’Édouard Philippe 9 décembre 2026 BFMTV – Ordre et progrès : Édouard Philippe f",
+            "8 décembre 2026 RTL – Édouard Philippe : « J’ai passé l’âge d’avoir peur d’être moi-même » 6 décembre 2026 FRANCE INTER - FRANCE 2 – Travailler plus, travailler mieux : Édouard Philippe dans Franc Jeu 26 novembre 2026 Parlons santé, chez vous, avec Édouard Philippe 18 novembre 2026 · Conférence de presse Édouard Philippe présente son programme et dévoile les Voix de la campagne 17 novembre 2026 · ",
+            "« Je ne suis pas candidat pour être le président de Noël » 16 déc. « Une campagne, c’est une flamme, pas la recherche de boucs émissaires » 15 déc. L’apprentissage, c’est la voie royale vers l’emploi. 17 déc. Remettre en cause la Sécurité sociale, c’est non. 16 déc. Je vais me battre et continuer de présenter mes idées aux Français. 15 déc.",
+            "2 déc. Devant France Industrie, Édouard Philippe veut redonner aux industriels un cadre stable et favorable Édouard Philippe était l’invité de France Industrie le 2 décembre. Il y a présenté ses propositions pour donner aux industriels la stabilité dont ils ont besoin pour investir.",
+            "17 décembre 2026 Lancement de l’application « Avec Édouard » L’application « Avec Édouard » est disponible sur l’App Store et Google Play : actualités, événements près de chez vous, programme d’Édouard Philippe, album photo… Toute la campagne dans votre poche !",
+            "26 nov. À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé Édouard Philippe s’est rendu à l’Institut Curie le 26 novembre, jour où il a présenté ses cinq mesures phares pour la santé.",
+            "Le vocal d’Édouard, les mini-jeux, les rendez-vous près de chez vous : toute la campagne dans votre poche.",
+            "9 décembre 2026 « Le Pari de la vérité » : le nouveau livre d’Édouard Philippe",
+            "25 photos Templeuve-en-Pévèle et Douai (Nord) 19 déc. 2026",
+            "Télécharger dans l’App Store Disponible sur Google Play"
+          ]
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/retraites-la-reforme-que-je-propose-aux-francais",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": [
+            "« Je ne suis pas candidat pour être le président de Noël » 16 déc. « Une campagne, c’est une flamme, pas la recherche de boucs émissaires » 15 déc. L’apprentissage, c’est la voie royale vers l’emploi. 17 déc. Remettre en cause la Sécurité sociale, c’est non. 16 déc. Je vais me battre et continuer de présenter mes idées aux Français. 15 déc.",
+            "Le vocal d’Édouard, les mini-jeux, les rendez-vous près de chez vous : toute la campagne dans votre poche.",
+            "Télécharger dans l’App Store Disponible sur Google Play"
+          ]
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/trois-principales-annonces-dedouard-philippe-a-lheure-de-verite",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": [
+            "« Je ne suis pas candidat pour être le président de Noël » 16 déc. « Une campagne, c’est une flamme, pas la recherche de boucs émissaires » 15 déc. L’apprentissage, c’est la voie royale vers l’emploi. 17 déc. Remettre en cause la Sécurité sociale, c’est non. 16 déc. Je vais me battre et continuer de présenter mes idées aux Français. 15 déc.",
+            "Le vocal d’Édouard, les mini-jeux, les rendez-vous près de chez vous : toute la campagne dans votre poche.",
+            "Télécharger dans l’App Store Disponible sur Google Play"
+          ]
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/grand-meeting-edouard-philippe-adidas-arena",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": [
+            "« Je ne suis pas candidat pour être le président de Noël » 16 déc. « Une campagne, c’est une flamme, pas la recherche de boucs émissaires » 15 déc. L’apprentissage, c’est la voie royale vers l’emploi. 17 déc. Remettre en cause la Sécurité sociale, c’est non. 16 déc. Je vais me battre et continuer de présenter mes idées aux Français. 15 déc.",
+            "Le vocal d’Édouard, les mini-jeux, les rendez-vous près de chez vous : toute la campagne dans votre poche.",
+            "Télécharger dans l’App Store Disponible sur Google Play"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/lancement-de-l-application-avec-edouard",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/devant-france-industrie-edouard-philippe-veut-redonner-aux-industriels-un-cadre-stable-et-favorable",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+          "first_seen": "2026-12-22"
+        }
+      ]
+    },
+    "roussel": {
+      "changed_pages": [],
+      "new_pages": [
+        {
+          "url": "https://www.fabienroussel2027.fr/ressources",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/670YBmg1Zt1qDG5JOhnpVb/tract-plan-climat-empreinte2050",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/3y9HsSIrQCluO3eM2i7Rr7/a-celles-et-ceux-qui-s-appretent-a-voter-rn",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/5f0yBoJyKyXC46XlzETXiX/affiche-vivre",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/lettre-aux-pme",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/IdiUTVGGCC1Ui5x7rccEi/lettre-aux-retraite-es",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/41WSEsfaLREoUSwEFOVoKU/autocollant-l-energie-est-notre-avenir",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/3ZV73F5Q9mAXyHEsDM3q5t/autocollant-plus-de-moyens-pour-nos-lycees",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/mS2raoA5PwpHwVuaTcexF/affiche-blocage-des-prix",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/6qKMqQQVQFK03QReE39PUR/affiche-l-energie-est-notre-avenir",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/3SQn17Yzs6v8cQECyrbdt0/plan-jeunesse-2027-2032",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/6KNwdaoqbnmAW9DfXFY92V/service-public-notre-richesse-notre-avenir",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/6BDBAWbOU0BVjGSeY6KTSu/la-jeunesse-merite-des-reponses",
+          "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/tQ96wibziGLI0GbGcB5Dy/des-moyens-pour-nos-pompiers",
+          "first_seen": "2026-12-22"
+        }
+      ]
+    },
+    "tondelier": {
+      "changed_pages": [
+        {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        }
+      ],
+      "new_pages": []
+    },
+    "zemmour": {
+      "changed_pages": [
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/verite-pouvoir-achat.pdf",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/avenir-est-a-nous.pdf",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/sante.pdf",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.parti-reconquete.fr/#actualites",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 6,
+          "added": [
+            "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
+            "⚡️« Duo de choc à Saint-Tropez » : Var-Matin nous a mis en Une dimanche, Michel Sardou et moi. Pour moi, c’est surtout un honneur de l’avoir eu à mes côtés pour la dernière dédicace de ma tournée. Merci Monsieur ! ❤️",
+            "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou ! J’habite en France, il l’a chantée mieux que personne. Ma tournée s’achève donc en chantant. Merci Monsieur ! ❤️",
+            "900 000 à me suivre sur Instagram, quel beau cadeau de Noël. En route vers le million. Joyeux Noël à tous ! ❤️🎄",
+            "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
+            "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
+          ]
+        },
+        {
+          "url": "https://www.parti-reconquete.fr/",
+          "changed_at": "2026-12-22",
+          "removed_blocks": 6,
+          "added": [
+            "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
+            "⚡️« Duo de choc à Saint-Tropez » : Var-Matin nous a mis en Une dimanche, Michel Sardou et moi. Pour moi, c’est surtout un honneur de l’avoir eu à mes côtés pour la dernière dédicace de ma tournée. Merci Monsieur ! ❤️",
+            "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou ! J’habite en France, il l’a chantée mieux que personne. Ma tournée s’achève donc en chantant. Merci Monsieur ! ❤️",
+            "900 000 à me suivre sur Instagram, quel beau cadeau de Noël. En route vers le million. Joyeux Noël à tous ! ❤️🎄",
+            "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
+            "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
+          ]
+        }
+      ],
+      "new_pages": []
+    }
+  }
 }
