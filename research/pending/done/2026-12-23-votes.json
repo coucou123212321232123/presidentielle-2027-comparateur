@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-23",
+  "routine": "votes",
+  "reperage": {
+    "commande": "npm run votes-candidates (après rafraîchissement de l'index par npm run fetch-votes)",
+    "periode": "scrutins postérieurs au 2026-12-15, dernier scrutin indexé : 2026-12-18",
+    "candidats": 1,
+    "ajoutes": [],
+    "ecartes": [
+      {
+        "id": "l17-10502",
+        "motif": "Étape intermédiaire : nouvelle lecture du projet de loi visant la relance et la décentralisation du logement, déjà retenu en première lecture (l17-10102). Étape non décisive au sens de V.1 (ni texte de CMP, ni lecture définitive, ni rejet, ni nouvelle lecture après censure du Conseil constitutionnel)."
+      }
+    ]
+  },
+  "explications": {
+    "publiees": [],
+    "rejetees": [],
+    "remarque": "Aucun scrutin ajouté ; tous les scrutins de la sélection ont une explication. Les camps vides restants correspondent à des camps de moins de 10 voix (vérification mécanique sur src/data/votes.json) : pas de recherche supplémentaire cette semaine."
+  },
+  "suivi": "research/votes/suivi.json avancé au 2026-12-18"
+}
