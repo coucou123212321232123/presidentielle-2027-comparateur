@@ -1,30 +1,33 @@
 {
   "since": "2026-12-21",
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
       "changed_pages": [
         {
           "url": "https://www.lutte-ouvriere.org/portail/index.html",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 11,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 14,
           "added": [
             "Le gouvernement n’a pas lésiné sur les moyens pour tenter d’éteindre la contestation avant les fêtes de fin d’année. Mais les 70 000 policiers déployés pour interdire les manifestations, le quadrillage des rues, les tirs de lacrymogènes et les centaines d’interpellations n’ont pas suffi à décourager les dizaines de milliers de jeunes et moins jeunes qui ont manifesté coûte que coûte samedi 19 déce",
             "Depuis le jeudi 10 décembre, des travailleurs d’OVHcloud se mobilisent pour exiger de meilleurs salaires (dont 200 € d’augmentation générale) et dénoncent leurs mauvaises conditions de travail (jusqu’à 50° en été dans les Data Center). Parti de Gravelines ou plusieurs dizaines de travailleurs se sont mis en grève, le mouvement a gagné les sites de Strasbourg, Rennes, Paris… et Roubaix, le siège so",
+            "L’usine Stellantis de Rennes la Janais qui compte 2 000 travailleurs (dont 380 intérimaires) est donc fermée 4 semaines, du mercredi 16 décembre jusqu’au 18 janvier. Le mardi 22 décembre, la direction a en plus annoncé que l’usine serait fermée également tout le mois de février ! Si la direction invoquait lors des périodes précédentes de chômage partiel un manque d’approvisionnement de pièces, ell",
             "Macron va fêter Noël avec les 750 soldats français membres de la Force intérimaire des Nations Unies au Liban (FINUL), alors qu’elle s’apprête à quitter le pays. Créée en 1978, cette mini-armée de 7500 soldats était censée « garantir la paix » au Liban.",
             "Conseil municipal de Saint-Martin-le-Vinoux (Isère) : Interventiion de Christine Tulipe sur le Débat d'Orientation Budg…",
             "Conseil municipal de Saint-Martin-le-Vinoux (Isère) : Intervention de Christine Tulipe sur les salaires horaires en des…",
             "Grève chez OVHcloud : L’hébergeur « français » réputé à la pointe du modernisme, exploiteur à l’ancienne !",
+            "Rennes (35) : Stellantis La Janais - Ce n’est pas aux travailleurs de payer !",
             "L'éditorial en vidéo : Pas de père Noël pour les travailleurs !",
             "SALAIRES, EMPLOIS, VIE CHÈRE : RIEN DANS LA HOTTE DU PÈRE NOËL",
+            "Iveco bus Annonay (Ardèche) : Mobilisation pour les salaires",
             "Le « permis de tuer » est constitutionnel"
           ]
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
-          "changed_at": "2026-12-22",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 2,
           "added": []
         },
         {
@@ -40,15 +43,18 @@
       "changed_pages": [
         {
           "url": "https://attalpresident.fr/",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 9,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 16,
           "added": [
             "Mamie retraitée Avec ma facture d’électricité, je vais finir le réveillon en doudoune. Le cousin étudiant Attal propose de construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables. Papa entrepreneur L’Europe, très bien. Mais à la fin du mois, c’est la fiche de paie qui compte. La sœur ingénieure Le Pen propose d’exonérer de cotisations patronales, pendant cinq ans, les ha",
+            "Plus d âge légal, les mêmes règles pour tous et un complément par capitalisation dès la naissance : Gabriel Attal veut changer de modèle plutôt que retoucher une fois de plus les paramètres. Son projet pour les retraites, expliqué en cinq questions.",
             "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
             "Mardi 15 décembre, Gabriel Attal a réuni ses ambassadeurs thématiques au siège de Renaissance pour une soirée de Noël, avant une année décisive pour le pays.",
             "Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, est disponible dans l application Attal Président",
             "La sœur : Le Pen propose d’exonérer de cotisations patronales, pendant cinq ans, les hausses de salaire jusqu’à 10 %.",
             "Le cousin : Attal propose de construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables.",
+            "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l Europe »",
+            "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances",
             "Hugo Weber : « Pourquoi je m engage aux côtés de Gabriel Attal sur l intelligence artificielle »",
             "Papa : Philippe propose de porter peu à peu l’âge de départ à 65 ans, avec 45 ans de cotisation.",
             "La sœur : Attal propose de supprimer l’âge légal : chacun part selon sa durée de cotisation.",
@@ -58,32 +64,42 @@
             "Comparattal : comparez le programme de Gabriel Attal à celui des autres candidats",
             "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti",
             "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes",
+            "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel",
             "Mamie : Avec ma facture d’électricité, je vais finir le réveillon en doudoune.",
             "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
             "Mamie : Mon médecin part à la retraite. Et personne ne le remplace.",
             "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
+            "Gabriel Attal 2027 · Site officiel · Prenons un temps d avance",
             "Le cousin : Encore une réforme ? Et c’est nous qui paierons."
           ]
         },
         {
           "url": "https://attalpresident.fr/actualites",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 14,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 22,
           "added": [
+            "Produire plus d électricité décarbonée et faire passer à l électrique nos voitures, notre chauffage et nos usines : c est l ambition du plan Messmer II de Gabriel Attal. Une stratégie qui protège à la fois le portefeuille des Français, le climat et la souveraineté du pays.",
             "Le 23 novembre, la députée Annie Vidal a représenté Gabriel Attal à la table ronde sur l avenir de la Sécurité sociale organisée par l AEN3S. Elle y a défendu un système qui soigne mieux et plus tôt, des comptes remis à l équilibre et un travail qui paie davantage.",
+            "Plus d âge légal, les mêmes règles pour tous et un complément par capitalisation dès la naissance : Gabriel Attal veut changer de modèle plutôt que retoucher une fois de plus les paramètres. Son projet pour les retraites, expliqué en cinq questions.",
             "Il vous aide pendant les débats des repas de fin d année : Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, vous attend 24 heures sur 24 dans l application Attal Président.",
+            "Ancienne ministre de l Éducation nationale, Anne Genetet est l ambassadrice thématique Éducation de Gabriel Attal. Elle écrit aux professeurs et à tous ceux qui font vivre l école pour présenter son projet.",
             "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
             "Spécialiste des politiques publiques du numérique et de l intelligence artificielle, Hugo Weber est l ambassadeur thématique Tech et IA de Gabriel Attal. Il explique pourquoi il s engage dans la campagne.",
+            "À la veille de la trêve de Noël, la Russie a frappé Zaporijjia et Kyiv. Gabriel Attal dénonce ces frappes et redit son soutien aux Ukrainiens : protéger l Ukraine, c est protéger les Français.",
             "Après les courriers et Joël, l intelligence artificielle de la campagne, Gabriel Attal prépare une autre surprise pour les fêtes : un jeu vidéo de Noël. Sortie très bientôt.",
             "Quatre Noëls en famille, dix choix pour le pays et le Noël que ça donne en 2030 : le jeu vidéo de la campagne de Gabriel Attal se joue gratuitement sur noel.attal.app.",
             "Mardi 15 décembre, Gabriel Attal a réuni ses ambassadeurs thématiques au siège de Renaissance pour une soirée de Noël, avant une année décisive pour le pays.",
             "Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, est disponible dans l application Attal Président",
+            "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l Europe »",
+            "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances",
             "Hugo Weber : « Pourquoi je m engage aux côtés de Gabriel Attal sur l intelligence artificielle »",
             "Comparattal : comparez le programme de Gabriel Attal à celui des autres candidats",
             "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti",
             "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes",
+            "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel",
             "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
-            "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal"
+            "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
+            "Lettre à la communauté éducative, par Anne Genetet"
           ]
         },
         {
@@ -112,12 +128,24 @@
       ],
       "new_pages": [
         {
+          "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/electrifier-la-france-plan-messmer-gabriel-attal",
+          "first_seen": "2026-12-24"
+        },
+        {
           "url": "https://attalpresident.fr/actualites/hugo-weber-ambassadeur-tech-ia-gabriel-attal",
           "first_seen": "2026-12-22"
         },
         {
           "url": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
           "first_seen": "2026-12-23"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/anne-genetet-lettre-communaute-educative",
+          "first_seen": "2026-12-24"
         },
         {
           "url": "https://attalpresident.fr/actualites/jeu-de-noel-campagne-gabriel-attal",
@@ -138,6 +166,10 @@
         {
           "url": "https://attalpresident.fr/actualites/soiree-noel-ambassadeurs-gabriel-attal",
           "first_seen": "2026-12-23"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
+          "first_seen": "2026-12-24"
         }
       ]
     },
@@ -235,18 +267,21 @@
       "changed_pages": [
         {
           "url": "https://www.dupontaignan.fr/actualite/",
-          "changed_at": "2026-12-22",
-          "removed_blocks": 3,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 6,
           "added": [
             "Présidentielle 2027 : parlons enfin des vrais sujets ! · BFM TV, 18/12/2026",
             "Quand est-ce que la campagne va enfin commencer ? · Sud Radio, 21/12/2026",
+            "J étais l invité politique de Nathanaël de Rincquesen sur RCF Notre Dame.",
+            "NDA invité dans « Le Meilleur Candidat » de Sam Zirah.",
+            "Sondages, budget, UE, Ukraine · LCI, 22/12/2026",
             "Les conversations de Paul-Marie Coûteaux"
           ]
         },
         {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 47,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 79,
           "added": [
             "Je suis aujourd’hui le seul candidat souverainiste gaulliste qui peut avoir les 500 parrainages nécessaires, même si rien n’est encore acquis. La dispersion des souverainistes serait une faute. Face aux décisions de Bruxelles qui menacent notre agriculture, notre industrie et notre indépendance, nous devons nous rassembler pour rendre à la France sa liberté. ... Voir plus Voir moins",
             "Je suis candidat pour défendre une vision gaulliste et souverainiste : rendre à la France sa liberté et aux Français la maîtrise de leur destin. Au-delà des partis et des ambitions personnelles, l’enjeu est d’éviter que notre pays ne devienne un protectorat, soumis aux décisions de Bruxelles et au scénario à la grecque. Il n’y a aucune fatalité ! ... Voir plus Voir moins",
@@ -268,11 +303,11 @@
             "Nos usines, nos entreprises, nos agriculteurs et nos emplois doivent passer avant les interminables négociations de Bruxelles. Défendons notre industrie et nos savoir-faire français !",
             "Dans mon projet présidentiel 2027, JE PROPOSE LA CONSTITUTIONNALISATION DE L’ARGENT LIQUIDE et je m’oppose au contrôle social qu’entraînerait inévitablement l’euro numérique.",
             "Pendant que nos agriculteurs se battent pour maintenir leurs exploitations, la France importe toujours davantage de produits qu’elle pourrait produire elle-même.",
+            "Mon projet présidentiel 2027 chiffre 100 milliards d’économies, sans faire souffrir les Français et pour pouvoir relancer nos investissements stratégiques 👇",
             "Pendant que l’Union européenne peine à se mettre d’accord sur le « Made in Europe », la France doit se donner les moyens de produire chez elle.",
             "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 1045 Partages : 197 Commentaires : 56",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Angry reaction Reactions: 248 Partages : 46 Commentaires : 14",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Angry reaction Reactions: 618 Partages : 115 Commentaires : 50",
-            "Voir les commentaires Like reaction Wow reaction Sad reaction Angry reaction Reactions: 673 Partages : 170 Commentaires : 89"
+            "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 625 Partages : 53 Commentaires : 106",
+            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Angry reaction Reactions: 248 Partages : 46 Commentaires : 14"
           ]
         }
       ],
@@ -288,6 +323,100 @@
         {
           "url": "https://www.dupontaignan.fr/actualite/quand-est-ce-que-la-campagne-va-enfin-commencer-%c2%b7-sud-radio-21-12-2026/",
           "first_seen": "2026-12-22"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/actualite/merci-charbel-lakisse-de-retablir-la-verite/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/actualite/jetais-linvite-politique-de-nathanael-de-rincquesen-sur-rcf-notre-dame/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.dupontaignan.fr/actualite/sondages-budget-ue-ukraine-%c2%b7-lci-22-12-2026/",
+          "first_seen": "2026-12-24"
+        }
+      ]
+    },
+    "glucksmann": {
+      "changed_pages": [
+        {
+          "url": "https://glucks2027.fr/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": [
+            "Élection présidentielle · 11 et 25 avril 2027"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://glucks2027.fr/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/dons/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/presse/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/meeting/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/bienvenue/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/listes-electorales/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/meeting/vip/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/meeting/partage/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/meeting-paris/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/edito/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/200-milliards/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/vie-chere/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/adaptation/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/revolution-equitable/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/portraits/",
+          "first_seen": "2026-12-24"
         }
       ]
     },
@@ -295,8 +424,8 @@
       "changed_pages": [
         {
           "url": "https://www.unenouvelleenergie.fr/notre-programme/",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 3,
           "added": [
             "Prochains rendez-vous : Givat Shmuel (israël), Metz, Jérusalem (israël) et Saint-Jean-de-Luz",
             "Prochains rendez-vous : Gevrey-Chambertin, Péronnas, Givat Shmuel (israël) et Metz"
@@ -304,13 +433,14 @@
         },
         {
           "url": "https://www.unenouvelleenergie.fr/",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 9,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 10,
           "added": [
             "À l occasion du traditionnel bain du Nouvel An, Nouvelle Énergie Pays basque vous invite à vous retrouver autour d un vin chaud pour échanger nos vœux et bien commencer l année. Vendredi 1er janvier, 11h, à Saint-Jean-de-Luz Digue aux Chevaux, boulevard Thiers / promenade des Rochers Inscription via le lien de cette page",
             "Nouvelle Énergie Israël vous invite à un apéro rencontre avec Boris Janicek, représentant de David Lisnard en Israël. Mardi 29 décembre, 19h (heure d Israël), à Jérusalem 2 rehov Prof. Yaakov Neeman, Mordot Arnona Inscriptions : contacter Jessyca de Paz (WhatsApp) au +972 54-997-4018",
             "Les Jeunes Énergies de la Moselle vous invitent à une réunion publique pour échanger sur l actualité politique et le projet de David Lisnard pour la jeunesse et pour la France. Lundi 28 décembre, 18h30, à Metz Hôtel Mercure Metz Centre, 29 place Saint-Thiébault",
             "Nouvelle Énergie Israël vous invite à un cocktail avec Boris Janicek, représentant de David Lisnard en Israël. Samedi 26 décembre, 20h (heure d Israël), à Givat Shmuel 12 Yitzhak Shamir Inscriptions : contacter Itzik Iaïch (WhatsApp) au +972 55-771-4276",
+            "Meetings, réunions publiques, rencontres : retrouvez les prochains rendez-vous.",
             "VIN CHAUD DU NOUVEL AN NOUVELLE ÉNERGIE PAYS BASQUE : SAINT-JEAN-DE-LUZ",
             "Digue aux Chevaux, SAINT-JEAN-DE-LUZ, PYRÉNÉES-ATLANTIQUES",
             "APÉRO RENCONTRE NOUVELLE ÉNERGIE ISRAËL : JÉRUSALEM",
@@ -318,9 +448,71 @@
             "RÉUNION PUBLIQUE JEUNES ÉNERGIES MOSELLE : METZ",
             "Hôtel Mercure Metz Centre, METZ, MOSELLE"
           ]
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/actualites/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/education/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/securite/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/agriculture/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/sante/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/reussir-une-nouvelle-ambition-francaise/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/etre-maitre-de-notre-destin/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/immigration/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/notre-programme/generer-un-renouveau-civique/",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
         }
       ],
       "new_pages": [
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/voeux-nouvelle-energie-bas-rhin-lampertheim/",
+          "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/rentree-politique-nimes-2027-01-09/",
+          "first_seen": "2026-12-24"
+        },
         {
           "url": "https://www.unenouvelleenergie.fr/event/reunion-de-rentree-zurich-2027-01-06/",
           "first_seen": "2026-12-23"
@@ -357,6 +549,10 @@
         {
           "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-maxime-laisney-sandrine-rousseau-elsa-faucillon-et-imane-el-hamzaoui/",
           "first_seen": "2026-12-23"
+        },
+        {
+          "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-avec-manuel-bompard-et-marina-mesure/",
+          "first_seen": "2026-12-24"
         }
       ]
     },
@@ -668,9 +864,39 @@
     "tondelier": {
       "changed_pages": [
         {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=54",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
           "changed_at": "2026-12-23",
           "removed_blocks": 2,
+          "added": []
+        },
+        {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=56",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=65",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=79",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=86",
+          "changed_at": "2026-12-24",
+          "removed_blocks": 1,
           "added": []
         },
         {
@@ -704,45 +930,55 @@
         },
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 3,
           "added": []
         },
         {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 13,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 18,
           "added": [
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
+            "Clint Eastwood est mort, et c’est un peu de notre enfance qui s’en va avec lui. Il fut d’abord l’acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l’Amérique comme on aime sa patrie : sans l’idéaliser, mais sans jamais la renier. Je n’oublierai pas Gran Torino. On croyait ce vétéran de la guerre de…",
             "À 11 ans, ma mère m’a acheté le Napoléon d’André Castelot. J’ai lu les trois tomes : Bonaparte, Napoléon, L’Aiglon. Napoléon, pour moi, c’est la grandeur de la France. On la voit aujourd’hui comme un petit pays. On oublie que, pendant mille ans d’histoire, elle a été ce que sont aujourd’hui les États-Unis. C’est dans cette France-là que je me suis forgé.",
             "Marine Le Pen ostracise David Lisnard, et David Lisnard ostracise Marine Le Pen. Nous sommes peut-être les seuls à dire que nous voulons, demain, redresser la France avec toutes les bonnes volontés sur la base d’un programme. Face à la gauche, nous ne sommes pas si nombreux et l’heure est grave pour la France. Alors pas d’ennemis à droite !",
+            "Monsieur Le Maire, les Français paient tous les jours vos trente années de vie publique. Vous vous êtes pris pour le Père Noël : vous avez arrosé le monde entier avec l’argent des Français. Maintenant, la fête est finie. Alors, ne prenez pas de grands airs et devenez un peu humble.",
             "💶 Je propose le plan le plus ambitieux pour que chaque Français puisse s’enrichir durant mon quinquennat. Découvrez mon simulateur de pouvoir d’achat pour voir combien vous gagnerez en plus tous les mois en votant pour moi. 👉 https://www.ericzemmour.fr/simulateur",
             "⚡️« Duo de choc à Saint-Tropez » : Var-Matin nous a mis en Une dimanche, Michel Sardou et moi. Pour moi, c’est surtout un honneur de l’avoir eu à mes côtés pour la dernière dédicace de ma tournée. Merci Monsieur ! ❤️",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou ! J’habite en France, il l’a chantée mieux que personne. Ma tournée s’achève donc en chantant. Merci Monsieur ! ❤️",
             "« C’est mon livre de chevet. Je l’ai lu trois fois. » Greg s’est remis à lire grâce au Casse du siècle, et c’est le plus beau compliment qu’on puisse me faire. Merci Greg, le grand lecteur ❤️",
             "🎁 On me dit que cette année, je me suis invitée sous beaucoup de sapins ! 👀 Merci à vous de m’avoir fait une petite place parmi les vôtres. Joyeux Noël à tous ! 🎄❤️ 👉 sarahknafo.fr",
+            "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ? Je vous fais le calcul. ⬆️",
             "900 000 à me suivre sur Instagram, quel beau cadeau de Noël. En route vers le million. Joyeux Noël à tous ! ❤️🎄",
+            "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ?",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
             "Que la tendresse soit partout autour de vous ces prochains jours. ❤️",
+            "Vive Brigitte Bardot, LA femme française ! ❤️",
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 13,
+          "changed_at": "2026-12-24",
+          "removed_blocks": 18,
           "added": [
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
+            "Clint Eastwood est mort, et c’est un peu de notre enfance qui s’en va avec lui. Il fut d’abord l’acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l’Amérique comme on aime sa patrie : sans l’idéaliser, mais sans jamais la renier. Je n’oublierai pas Gran Torino. On croyait ce vétéran de la guerre de…",
             "À 11 ans, ma mère m’a acheté le Napoléon d’André Castelot. J’ai lu les trois tomes : Bonaparte, Napoléon, L’Aiglon. Napoléon, pour moi, c’est la grandeur de la France. On la voit aujourd’hui comme un petit pays. On oublie que, pendant mille ans d’histoire, elle a été ce que sont aujourd’hui les États-Unis. C’est dans cette France-là que je me suis forgé.",
             "Marine Le Pen ostracise David Lisnard, et David Lisnard ostracise Marine Le Pen. Nous sommes peut-être les seuls à dire que nous voulons, demain, redresser la France avec toutes les bonnes volontés sur la base d’un programme. Face à la gauche, nous ne sommes pas si nombreux et l’heure est grave pour la France. Alors pas d’ennemis à droite !",
+            "Monsieur Le Maire, les Français paient tous les jours vos trente années de vie publique. Vous vous êtes pris pour le Père Noël : vous avez arrosé le monde entier avec l’argent des Français. Maintenant, la fête est finie. Alors, ne prenez pas de grands airs et devenez un peu humble.",
             "💶 Je propose le plan le plus ambitieux pour que chaque Français puisse s’enrichir durant mon quinquennat. Découvrez mon simulateur de pouvoir d’achat pour voir combien vous gagnerez en plus tous les mois en votant pour moi. 👉 https://www.ericzemmour.fr/simulateur",
             "⚡️« Duo de choc à Saint-Tropez » : Var-Matin nous a mis en Une dimanche, Michel Sardou et moi. Pour moi, c’est surtout un honneur de l’avoir eu à mes côtés pour la dernière dédicace de ma tournée. Merci Monsieur ! ❤️",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou ! J’habite en France, il l’a chantée mieux que personne. Ma tournée s’achève donc en chantant. Merci Monsieur ! ❤️",
             "« C’est mon livre de chevet. Je l’ai lu trois fois. » Greg s’est remis à lire grâce au Casse du siècle, et c’est le plus beau compliment qu’on puisse me faire. Merci Greg, le grand lecteur ❤️",
             "🎁 On me dit que cette année, je me suis invitée sous beaucoup de sapins ! 👀 Merci à vous de m’avoir fait une petite place parmi les vôtres. Joyeux Noël à tous ! 🎄❤️ 👉 sarahknafo.fr",
+            "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ? Je vous fais le calcul. ⬆️",
             "900 000 à me suivre sur Instagram, quel beau cadeau de Noël. En route vers le million. Joyeux Noël à tous ! ❤️🎄",
+            "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ?",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
             "Que la tendresse soit partout autour de vous ces prochains jours. ❤️",
+            "Vive Brigitte Bardot, LA femme française ! ❤️",
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
           ]
         }
