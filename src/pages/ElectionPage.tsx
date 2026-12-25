@@ -503,8 +503,12 @@ function Results() {
         <Trophy className="mt-0.5 size-4 shrink-0 text-muted" aria-hidden="true" />
         <p>
           <span className="font-semibold text-ink">Soirée électorale.</span> Les résultats s'afficheront ici à partir des chiffres officiels
-          publiés par le ministère de l'Intérieur, puis proclamés par le Conseil constitutionnel. Les estimations des instituts de sondage ne
-          sont pas reprises.
+          publiés par le ministère de l'Intérieur, puis proclamés par le Conseil constitutionnel. Les estimations diffusées par les instituts le
+          soir du vote ne sont pas reprises. Les intentions de vote d'ici là sont sur la page{' '}
+          <Link to="/sondages" className="text-accent hover:underline">
+            Sondages
+          </Link>
+          .
         </p>
       </Card>
     )

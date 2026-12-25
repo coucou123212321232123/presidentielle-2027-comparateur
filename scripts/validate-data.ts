@@ -11,6 +11,7 @@ import {
   ContextSchema,
   HatvpSchema,
   ResultsSchema,
+  PollsSchema,
   CandidateSchema,
   ParrainagesSchema,
   SpeakingTimeSchema,
@@ -214,6 +215,29 @@ if (hatvpParsed.success)
 if (resultsParsed.success)
   for (const r of resultsParsed.data.rounds)
     for (const c of r.candidates) if (c.candidate && !ids.has(c.candidate)) errors.push(`results.json : candidat inconnu « ${c.candidate} »`)
+// Sondages : candidats connus, totaux proches de 100 (arrondis des instituts), dates cohérentes, pas de doublon.
+const pollsParsed = PollsSchema.safeParse(readJson(join(DATA, 'polls.json')))
+if (!pollsParsed.success) zodIssues('polls.json', pollsParsed.error.issues)
+else {
+  const { polls, others, split, checked } = pollsParsed.data
+  const seen = new Set<string>()
+  for (const id of split) if (!ids.has(id)) errors.push(`polls.json › split : candidat inconnu « ${id} »`)
+  for (const p of polls) {
+    if (seen.has(p.id)) errors.push(`polls.json : sondage en double « ${p.id} »`)
+    seen.add(p.id)
+    if (p.field_start > p.field_end || p.field_end > p.published || p.published > checked) errors.push(`polls.json › ${p.id} : dates incohérentes`)
+    if (p.registered > p.sample) errors.push(`polls.json › ${p.id} : plus d’inscrits que de personnes interrogées`)
+    if (!p.notice_url.startsWith('https://www.commission-des-sondages.fr/')) errors.push(`polls.json › ${p.id} : la notice doit venir de la Commission des sondages`)
+    if (new Set(p.round1.map((h) => h.label)).size !== p.round1.length) errors.push(`polls.json › ${p.id} : hypothèses de même nom`)
+    const rounds = [...p.round1.map((h) => ({ label: h.label, results: h.results, gap: 1.5 })), ...p.round2.map((r) => ({ label: `second tour ${Object.keys(r).join(' / ')}`, results: r, gap: 0 }))]
+    for (const { label, results, gap } of rounds) {
+      const total = Object.values(results).reduce<number>((n, v) => n + (typeof v === 'number' ? v : 0), 0)
+      if (Math.abs(total - 100) > gap) errors.push(`polls.json › ${p.id} › ${label} : total de ${total} %`)
+      if (gap === 0 && Object.keys(results).length !== 2) errors.push(`polls.json › ${p.id} › ${label} : un duel oppose deux candidats`)
+      for (const id of Object.keys(results)) if (!ids.has(id) && !(id in others)) errors.push(`polls.json › ${p.id} : candidat inconnu « ${id} »`)
+    }
+  }
+}
 if (speakingParsed.success)
   for (const id of Object.keys(speakingParsed.data.candidates)) if (!ids.has(id)) errors.push(`speaking-time.json : candidat inconnu « ${id} »`)
 

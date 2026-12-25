@@ -895,5 +895,17 @@
         "text": "Chômage à La Réunion : 18,6 % au 3e trimestre 2026 (Insee, 18/12/2026), contre 19 % au 2e trimestre."
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "summary": "Nouvel onglet « Sondages » : moyenne des derniers sondages d'intentions de vote et détail par institut.",
+    "accepted": 8,
+    "rejected": 0,
+    "changes": [
+      {
+        "candidate": "Sondages",
+        "text": "8 instituts (Toluna Harris Interactive, YouGov, Ifop-Fiducial, OpinionWay, Elabe, Odoxa, Ipsos bva, Cluster17), d'après leurs notices déposées à la Commission des sondages. La moyenne ne réunit que des hypothèses comparables."
+      }
+    ]
   }
 ]

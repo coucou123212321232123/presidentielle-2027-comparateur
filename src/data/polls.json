@@ -1,0 +1,756 @@
+{
+  "checked": "2026-12-25",
+  "window_days": 30,
+  "split": [
+    "attal",
+    "lisnard",
+    "philippe",
+    "retailleau"
+  ],
+  "others": {
+    "asselineau": "François Asselineau",
+    "hollande": "François Hollande",
+    "polony": "Natacha Polony",
+    "riner": "Teddy Riner"
+  },
+  "polls": [
+    {
+      "id": "harris-2026-12-20",
+      "institute": "Toluna Harris Interactive",
+      "client": "M6, RTL et L'Express",
+      "published": "2026-12-20",
+      "field_start": "2026-12-15",
+      "field_end": "2026-12-17",
+      "sample": 2388,
+      "registered": 2059,
+      "margin": "entre 1,4 et 3,1 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2470",
+      "round1": [
+        {
+          "label": "Gabriel Attal et Édouard Philippe",
+          "results": {
+            "arthaud": 1,
+            "melenchon": 19,
+            "roussel": 1,
+            "glucksmann": 10,
+            "attal": 5,
+            "philippe": 6,
+            "villepin": 2,
+            "lisnard": 17,
+            "retailleau": 3,
+            "dupont-aignan": 1,
+            "le-pen": 31,
+            "zemmour": 3,
+            "riner": 1
+          }
+        },
+        {
+          "label": "Édouard Philippe candidat unique du centre",
+          "results": {
+            "arthaud": 1,
+            "melenchon": 19,
+            "roussel": 2,
+            "glucksmann": 10,
+            "philippe": 8,
+            "villepin": 2,
+            "lisnard": 18,
+            "retailleau": 3,
+            "dupont-aignan": 1,
+            "le-pen": 31,
+            "zemmour": 4,
+            "riner": 1
+          }
+        },
+        {
+          "label": "Gabriel Attal candidat unique du centre",
+          "results": {
+            "arthaud": 1,
+            "melenchon": 18,
+            "roussel": 2,
+            "glucksmann": 11,
+            "attal": 6,
+            "villepin": 2,
+            "lisnard": 18,
+            "retailleau": 4,
+            "dupont-aignan": 1,
+            "le-pen": 32,
+            "zemmour": 4,
+            "riner": 1
+          }
+        }
+      ],
+      "round2": [
+        {
+          "melenchon": 34,
+          "le-pen": 66
+        },
+        {
+          "lisnard": 50,
+          "le-pen": 50
+        }
+      ]
+    },
+    {
+      "id": "yougov-2026-12-17",
+      "institute": "YouGov",
+      "client": "Le HuffPost",
+      "published": "2026-12-17",
+      "field_start": "2026-12-09",
+      "field_end": "2026-12-15",
+      "sample": 1135,
+      "registered": 1045,
+      "margin": "entre 1,4 et 4,4 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2464",
+      "round1": [
+        {
+          "label": "Hypothèse 6 (offre la plus large)",
+          "results": {
+            "retailleau": 4,
+            "philippe": 6,
+            "zemmour": 4,
+            "roussel": 2,
+            "attal": 3,
+            "melenchon": 13,
+            "le-pen": 32,
+            "tondelier": 2,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 12,
+            "lisnard": 14,
+            "villepin": 2,
+            "riner": 1,
+            "polony": 1
+          }
+        },
+        {
+          "label": "Hypothèse 1",
+          "results": {
+            "retailleau": 4,
+            "philippe": 5,
+            "zemmour": 3,
+            "roussel": 3,
+            "attal": 4,
+            "melenchon": 15,
+            "le-pen": 31,
+            "tondelier": 2,
+            "arthaud": 2,
+            "dupont-aignan": 3,
+            "glucksmann": 12,
+            "lisnard": 15,
+            "villepin": 2
+          }
+        },
+        {
+          "label": "Hypothèse 2 – G. Attal",
+          "results": {
+            "zemmour": 4,
+            "roussel": 3,
+            "attal": 5,
+            "melenchon": 15,
+            "le-pen": 34,
+            "tondelier": 3,
+            "arthaud": 1,
+            "dupont-aignan": 2,
+            "glucksmann": 12,
+            "lisnard": 18,
+            "villepin": 3
+          }
+        },
+        {
+          "label": "Hypothèse 3 – E. Philippe",
+          "results": {
+            "zemmour": 4,
+            "roussel": 3,
+            "philippe": 7,
+            "melenchon": 14,
+            "le-pen": 33,
+            "tondelier": 2,
+            "arthaud": 2,
+            "dupont-aignan": 2,
+            "glucksmann": 12,
+            "lisnard": 17,
+            "villepin": 4
+          }
+        },
+        {
+          "label": "Hypothèse 4 – D. Lisnard",
+          "results": {
+            "zemmour": 4,
+            "roussel": 3,
+            "melenchon": 16,
+            "le-pen": 35,
+            "arthaud": 1,
+            "dupont-aignan": 3,
+            "glucksmann": 14,
+            "lisnard": 20,
+            "villepin": 5
+          }
+        },
+        {
+          "label": "Hypothèse 5 – E. Philippe seul",
+          "results": {
+            "zemmour": 5,
+            "roussel": 3,
+            "philippe": 12,
+            "melenchon": 16,
+            "le-pen": 39,
+            "arthaud": 2,
+            "dupont-aignan": 4,
+            "glucksmann": 15,
+            "villepin": 5
+          }
+        }
+      ],
+      "round2": [
+        {
+          "philippe": 42,
+          "le-pen": 58
+        },
+        {
+          "glucksmann": 44,
+          "le-pen": 56
+        },
+        {
+          "melenchon": 33,
+          "le-pen": 67
+        },
+        {
+          "attal": 40,
+          "le-pen": 60
+        },
+        {
+          "philippe": 62,
+          "melenchon": 38
+        },
+        {
+          "lisnard": 47,
+          "le-pen": 53
+        }
+      ]
+    },
+    {
+      "id": "ifop-2026-12-16",
+      "institute": "Ifop-Fiducial",
+      "client": "LCI, Le Figaro et Sud Radio",
+      "published": "2026-12-16",
+      "field_start": "2026-12-14",
+      "field_end": "2026-12-16",
+      "sample": 1703,
+      "registered": 1605,
+      "margin": "entre 0,4 et 3,4 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2467",
+      "round1": [
+        {
+          "label": "Offre élargie",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 19,
+            "roussel": 2,
+            "glucksmann": 11.5,
+            "attal": 3,
+            "philippe": 6,
+            "villepin": 1.5,
+            "retailleau": 2.5,
+            "lisnard": 17,
+            "dupont-aignan": 1,
+            "le-pen": 31.5,
+            "zemmour": 2.5,
+            "polony": 1,
+            "riner": 1
+          }
+        },
+        {
+          "label": "E. Philippe et D. Lisnard",
+          "results": {
+            "arthaud": null,
+            "melenchon": 20,
+            "roussel": 2.5,
+            "glucksmann": 12,
+            "philippe": 8,
+            "villepin": 2,
+            "lisnard": 18.5,
+            "dupont-aignan": 1,
+            "le-pen": 33,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "E. Philippe candidat unique de la droite et du centre",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 21.5,
+            "roussel": 3,
+            "glucksmann": 15.5,
+            "philippe": 16.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 35.5,
+            "zemmour": 5
+          }
+        },
+        {
+          "label": "D. Lisnard candidat unique de la droite et du centre",
+          "results": {
+            "arthaud": null,
+            "melenchon": 21.5,
+            "roussel": 3,
+            "glucksmann": 15,
+            "lisnard": 23,
+            "dupont-aignan": 2,
+            "le-pen": 33,
+            "zemmour": 2.5
+          }
+        }
+      ],
+      "round2": [
+        {
+          "melenchon": 34,
+          "le-pen": 66
+        },
+        {
+          "glucksmann": 45,
+          "le-pen": 55
+        },
+        {
+          "philippe": 43,
+          "le-pen": 57
+        },
+        {
+          "lisnard": 49,
+          "le-pen": 51
+        }
+      ]
+    },
+    {
+      "id": "opinionway-2026-12-15",
+      "institute": "OpinionWay",
+      "client": "CNews",
+      "published": "2026-12-15",
+      "field_start": "2026-12-14",
+      "field_end": "2026-12-15",
+      "sample": 1032,
+      "registered": 1001,
+      "margin": "entre 1,4 et 4,4 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2462",
+      "round1": [
+        {
+          "label": "Hypothèse unique",
+          "results": {
+            "arthaud": "<1",
+            "melenchon": 19,
+            "roussel": 1,
+            "glucksmann": 12,
+            "villepin": 2,
+            "attal": 2,
+            "philippe": 7,
+            "riner": 1,
+            "retailleau": 3,
+            "lisnard": 18,
+            "dupont-aignan": 1,
+            "zemmour": 2,
+            "le-pen": 32
+          }
+        }
+      ],
+      "round2": [
+        {
+          "melenchon": 32,
+          "le-pen": 68
+        },
+        {
+          "glucksmann": 45,
+          "le-pen": 55
+        },
+        {
+          "lisnard": 51,
+          "le-pen": 49
+        }
+      ]
+    },
+    {
+      "id": "elabe-2026-12-12",
+      "institute": "Elabe",
+      "client": "BFMTV et La Tribune Dimanche",
+      "published": "2026-12-12",
+      "field_start": "2026-12-10",
+      "field_end": "2026-12-11",
+      "sample": 1506,
+      "registered": 1420,
+      "margin": "entre 1,1 et 3,4 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2459",
+      "round1": [
+        {
+          "label": "Configuration 1 (15 candidats)",
+          "results": {
+            "arthaud": 1,
+            "roussel": 1.5,
+            "melenchon": 17,
+            "tondelier": 1.5,
+            "glucksmann": 11.5,
+            "polony": 1.5,
+            "riner": 1.5,
+            "villepin": 2,
+            "attal": 3,
+            "philippe": 6.5,
+            "retailleau": 2.5,
+            "lisnard": 14.5,
+            "dupont-aignan": 3,
+            "le-pen": 30,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Configuration 2 (Philippe et Lisnard)",
+          "results": {
+            "arthaud": 1.5,
+            "roussel": 2,
+            "melenchon": 18.5,
+            "glucksmann": 13,
+            "philippe": 9.5,
+            "lisnard": 18,
+            "dupont-aignan": 3,
+            "le-pen": 31,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Configuration 3 (Hollande au lieu de Glucksmann)",
+          "results": {
+            "arthaud": 1,
+            "roussel": 3,
+            "melenchon": 20,
+            "hollande": 8,
+            "philippe": 10.5,
+            "lisnard": 19.5,
+            "dupont-aignan": 3,
+            "le-pen": 32,
+            "zemmour": 3
+          },
+          "variant": true
+        },
+        {
+          "label": "Configuration 4 (Lisnard)",
+          "results": {
+            "arthaud": 1,
+            "roussel": 2.5,
+            "melenchon": 19,
+            "glucksmann": 17,
+            "lisnard": 21,
+            "dupont-aignan": 3.5,
+            "le-pen": 33,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Configuration 5 (Philippe)",
+          "results": {
+            "arthaud": 1,
+            "roussel": 3,
+            "melenchon": 19,
+            "glucksmann": 15.5,
+            "philippe": 15.5,
+            "dupont-aignan": 3.5,
+            "le-pen": 38.5,
+            "zemmour": 4
+          }
+        }
+      ],
+      "round2": [
+        {
+          "melenchon": 32.5,
+          "le-pen": 67.5
+        },
+        {
+          "glucksmann": 44,
+          "le-pen": 56
+        },
+        {
+          "philippe": 44,
+          "le-pen": 56
+        },
+        {
+          "lisnard": 50.5,
+          "le-pen": 49.5
+        }
+      ]
+    },
+    {
+      "id": "odoxa-2026-12-08",
+      "institute": "Odoxa",
+      "client": "Public Sénat, la presse régionale et Le Nouvel Obs",
+      "published": "2026-12-08",
+      "field_start": "2026-12-02",
+      "field_end": "2026-12-03",
+      "sample": 1302,
+      "registered": 1202,
+      "margin": "entre 1,4 et 3,1 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2447",
+      "report_url": "https://www.odoxa.fr/wp-content/uploads/2026/12/Odoxa-pour-la-Presse-Regionale-Public-Senat-et-le-Nouvel-Obs-Intentions-de-vote-a-lelection-presidentielle-de-2027.pdf",
+      "round1": [
+        {
+          "label": "Hypothèse 1 : Philippe et Lisnard",
+          "results": {
+            "arthaud": 0.5,
+            "roussel": 1,
+            "melenchon": 19.5,
+            "tondelier": 2,
+            "glucksmann": 11.5,
+            "philippe": 9,
+            "lisnard": 17.5,
+            "dupont-aignan": 2,
+            "le-pen": 30.5,
+            "zemmour": 3.5,
+            "riner": 3
+          }
+        },
+        {
+          "label": "Hypothèse 2 : Philippe seul candidat de la droite et du centre",
+          "results": {
+            "arthaud": 1,
+            "roussel": 1,
+            "melenchon": 21,
+            "tondelier": 1.5,
+            "glucksmann": 13,
+            "philippe": 15.5,
+            "dupont-aignan": 2,
+            "le-pen": 37,
+            "zemmour": 5,
+            "riner": 3
+          }
+        },
+        {
+          "label": "Hypothèse 3 : Lisnard seul candidat de la droite et du centre",
+          "results": {
+            "arthaud": 1,
+            "roussel": 1,
+            "melenchon": 21,
+            "tondelier": 1.5,
+            "glucksmann": 14,
+            "lisnard": 20,
+            "dupont-aignan": 2,
+            "le-pen": 31.5,
+            "zemmour": 4.5,
+            "riner": 3.5
+          }
+        }
+      ],
+      "round2": [
+        {
+          "melenchon": 36,
+          "le-pen": 64
+        },
+        {
+          "lisnard": 53,
+          "le-pen": 47
+        },
+        {
+          "philippe": 46.5,
+          "le-pen": 53.5
+        },
+        {
+          "glucksmann": 46,
+          "le-pen": 54
+        }
+      ]
+    },
+    {
+      "id": "ipsos-2026-12-06",
+      "institute": "Ipsos bva",
+      "client": "Le Monde, le Cevipof, la Fondation Jean-Jaurès et l'Institut Montaigne",
+      "published": "2026-12-06",
+      "field_start": "2026-11-26",
+      "field_end": "2026-12-03",
+      "sample": 12490,
+      "registered": 12490,
+      "margin": "entre 0,3 et 1 point",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2444",
+      "round1": [
+        {
+          "label": "Attal, Philippe, Retailleau et Lisnard",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 2.5,
+            "glucksmann": 11,
+            "polony": 1,
+            "riner": 1.5,
+            "villepin": 2.5,
+            "attal": 3,
+            "philippe": 7.5,
+            "retailleau": 3,
+            "lisnard": 13.5,
+            "dupont-aignan": 2,
+            "le-pen": 29.5,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Philippe et Lisnard",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 12,
+            "riner": 2,
+            "villepin": 3,
+            "philippe": 9.5,
+            "lisnard": 15.5,
+            "dupont-aignan": 2,
+            "le-pen": 30,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Attal et Lisnard",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 13,
+            "riner": 2,
+            "villepin": 3.5,
+            "attal": 6,
+            "lisnard": 17,
+            "dupont-aignan": 2,
+            "le-pen": 30.5,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Philippe et Retailleau",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 13,
+            "riner": 2.5,
+            "villepin": 3.5,
+            "philippe": 12,
+            "retailleau": 7,
+            "dupont-aignan": 2,
+            "le-pen": 33.5,
+            "zemmour": 3.5
+          }
+        },
+        {
+          "label": "Attal et Retailleau",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 17.5,
+            "roussel": 2,
+            "tondelier": 3,
+            "glucksmann": 14,
+            "riner": 3,
+            "villepin": 4,
+            "attal": 7.5,
+            "retailleau": 9,
+            "dupont-aignan": 2,
+            "le-pen": 34,
+            "zemmour": 3.5
+          }
+        }
+      ],
+      "round2": []
+    },
+    {
+      "id": "cluster17-2026-11-30",
+      "institute": "Cluster17",
+      "client": "Politico",
+      "published": "2026-11-30",
+      "field_start": "2026-11-24",
+      "field_end": "2026-11-26",
+      "sample": 1640,
+      "registered": 1534,
+      "margin": "entre 1,1 et 3,1 points",
+      "notice_url": "https://www.commission-des-sondages.fr/medias/fichiers/add/2430",
+      "round1": [
+        {
+          "label": "Hypothèse 1",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 20,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 9,
+            "villepin": 3,
+            "philippe": 8,
+            "attal": 2.5,
+            "polony": 2,
+            "riner": 2,
+            "lisnard": 10,
+            "retailleau": 5,
+            "asselineau": 1.5,
+            "dupont-aignan": 2,
+            "le-pen": 28.5,
+            "zemmour": 2
+          }
+        },
+        {
+          "label": "Hypothèse 2",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 21,
+            "roussel": 2,
+            "tondelier": 2,
+            "glucksmann": 10,
+            "villepin": 3,
+            "philippe": 8.5,
+            "attal": 2.5,
+            "lisnard": 11,
+            "retailleau": 5.5,
+            "dupont-aignan": 2.5,
+            "le-pen": 29,
+            "zemmour": 2.5
+          }
+        },
+        {
+          "label": "Hypothèse 3",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 21,
+            "roussel": 2,
+            "tondelier": 2.5,
+            "glucksmann": 11,
+            "philippe": 12,
+            "lisnard": 14,
+            "dupont-aignan": 3,
+            "le-pen": 31,
+            "zemmour": 3
+          }
+        },
+        {
+          "label": "Hypothèse 4",
+          "results": {
+            "arthaud": 0.5,
+            "melenchon": 22,
+            "roussel": 2.5,
+            "tondelier": 2.5,
+            "glucksmann": 13,
+            "philippe": 15.5,
+            "dupont-aignan": 3.5,
+            "le-pen": 35,
+            "zemmour": 5.5
+          }
+        },
+        {
+          "label": "Hypothèse 5",
+          "results": {
+            "arthaud": 1,
+            "melenchon": 22,
+            "roussel": 2.5,
+            "tondelier": 2.5,
+            "glucksmann": 15,
+            "lisnard": 18,
+            "dupont-aignan": 3,
+            "le-pen": 33,
+            "zemmour": 3
+          }
+        }
+      ],
+      "round2": []
+    }
+  ]
+}

@@ -16,9 +16,10 @@
 import { createHash } from 'node:crypto'
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { basename, join } from 'node:path'
-import type { Budgets, Candidate, Context, GlossaryEntry, IndicatorDef, Measure, Theme, VotesFile } from '../src/data/schema.ts'
+import type { Budgets, Candidate, Context, GlossaryEntry, IndicatorDef, Measure, Polls, Theme, VotesFile } from '../src/data/schema.ts'
 import { indicatorsOf } from '../src/data/summary.ts'
 import { glossaryMatcher, shownAliases } from '../src/lib/glossaryMatch.ts'
+import { fieldDates, firstRoundGroups, formatScore, latestPolls, secondRoundGroups, type PollGroup } from '../src/lib/polls.ts'
 import { POSITION_LABELS, PROGRAM_STATUS_LABELS, STATUS_LABELS } from '../src/lib/labels.ts'
 
 const ROOT = join(import.meta.dirname, '..')
@@ -73,6 +74,7 @@ const SECTIONS: [string, string][] = [
   ['programmes/', 'Programmes officiels'],
   ['chiffrages/', 'Combien ça coûte ?'],
   ['votes/', "Votes à l'Assemblée"],
+  ['sondages/', 'Sondages'],
   ['election/', 'Calendrier et parrainages'],
   ['glossaire/', 'Glossaire'],
   ['methodologie/', 'Méthodologie'],
@@ -251,6 +253,35 @@ page(
   { ...home, title: 'Méthodologie et sources – Présidentielle 2027' },
   `<h1>Méthodologie et sources</h1>
 <p>Chaque mesure est relevée dans une source publique du candidat ou de son parti (programme, site de campagne, déclaration), avec le lien et la date. Les points de comparaison ne sont renseignés que lorsque la source les énonce littéralement. Les votes viennent des données ouvertes de l'Assemblée nationale. Rien n'est déduit ni complété.</p>`,
+)
+const polls = read<Polls>('polls.json')
+const withdrawnIds = new Set(allCandidates.filter((c) => c.withdrawal).map((c) => c.id))
+const pollName = (id: string) => {
+  const c = allCandidates.find((x) => x.id === id)
+  return c ? `${c.first_name} ${c.last_name}` : (polls.others[id] ?? id)
+}
+const pollAverages = (g: PollGroup) => `<p>${g.averages.map((a) => `${esc(pollName(a.id))} ${formatScore(a.average)} %`).join(' · ')}</p>`
+page(
+  'sondages/',
+  {
+    ...home,
+    title: 'Sondages présidentielle 2027 : moyenne et détail par institut',
+    description: `Moyenne des derniers sondages d'intentions de vote, premier et second tour, et résultats de chaque institut avec la notice officielle. ${DISCLAIMER}`,
+  },
+  `<h1>Sondages de la présidentielle 2027</h1>
+<p>Moyenne simple du dernier sondage de chaque institut, entre hypothèses comparables. C'est un calcul du site, pas un sondage ni une prévision : tout sondage a des marges d'erreur.</p>
+<h2>Premier tour</h2>${firstRoundGroups(polls, withdrawnIds)
+    .map((g) => `<h3>Avec ${g.members.map((id) => esc(pollName(id))).join(', ')} : moyenne de ${g.entries.length} instituts</h3>${pollAverages(g)}`)
+    .join('')}
+<h2>Second tour</h2>${secondRoundGroups(polls, withdrawnIds)
+    .map((g) => `<h3>${g.averages.map((a) => esc(pollName(a.id))).join(' / ')} : moyenne de ${g.entries.length} instituts</h3>${pollAverages(g)}`)
+    .join('')}
+<h2>Sondages pris en compte</h2><ul>${latestPolls(polls)
+    .map(
+      (p) =>
+        `<li>${esc(p.institute)} pour ${esc(p.client)} : ${p.sample.toLocaleString('fr-FR')} personnes interrogées ${fieldDates(p)}, marge d'erreur ${esc(p.margin)}. ${ext(p.notice_url, 'Notice officielle')}</li>`,
+    )
+    .join('')}</ul>`,
 )
 page(
   'election/',

@@ -502,6 +502,45 @@ const RoundResultSchema = z.object({
 export const ResultsSchema = z.object({ rounds: z.array(RoundResultSchema).length(2) })
 
 /** Paquet de données publié en ligne (public-data/data-v2.json) et téléchargé par l'application de bureau. */
+/**
+ * Sondages d'intentions de vote (src/data/polls.json), recopiés des notices déposées à la Commission des sondages.
+ * Les moyennes ne sont pas stockées : elles sont calculées par src/lib/polls.ts.
+ */
+const PollScoreSchema = z.union([z.number().min(0).max(100), z.literal('<1'), z.null()])
+export const PollSchema = z.object({
+  id: z.string().regex(/^[a-z0-9-]+$/),
+  institute: z.string().min(1),
+  /** Commanditaire(s), qui sont aussi les médias de première publication. */
+  client: z.string().min(1),
+  published: isoDate,
+  field_start: isoDate,
+  field_end: isoDate,
+  /** Personnes interrogées, et parmi elles les inscrits sur les listes électorales. */
+  sample: z.number().int().positive(),
+  registered: z.number().int().positive(),
+  margin: z.string().min(1),
+  notice_url: httpUrl,
+  report_url: httpUrl.optional(),
+  round1: z.array(
+    z.object({
+      label: z.string().min(1),
+      /** Hypothèse où une autre personnalité remplace un candidat : affichée dans le détail, jamais dans la moyenne. */
+      variant: z.boolean().optional(),
+      results: z.record(z.string(), PollScoreSchema),
+    }),
+  ),
+  round2: z.array(z.record(z.string(), z.number().min(0).max(100))),
+})
+export const PollsSchema = z.object({
+  checked: isoDate,
+  window_days: z.number().int().positive(),
+  /** Candidats du centre et de la droite dont la présence distingue les hypothèses de premier tour. */
+  split: z.array(z.string()).min(1),
+  /** Personnalités testées sans fiche sur le site : identifiant → nom. */
+  others: z.record(z.string(), z.string().min(1)),
+  polls: z.array(PollSchema),
+})
+
 export const DataBundleSchema = z.object({
   version: z.literal(2),
   generated_at: z.string(),
@@ -521,6 +560,7 @@ export const DataBundleSchema = z.object({
   budgets: BudgetsSchema.optional(),
   hatvp: HatvpSchema.optional(),
   results: ResultsSchema.optional(),
+  polls: PollsSchema.optional(),
 })
 
 export type ThemeId = z.infer<typeof ThemeIdSchema>
@@ -558,5 +598,7 @@ export type CandidateBudget = Budgets['candidates'][string]
 export type BudgetKind = z.infer<typeof BudgetKindSchema>
 export type Hatvp = z.infer<typeof HatvpSchema>
 export type Results = z.infer<typeof ResultsSchema>
+export type Poll = z.infer<typeof PollSchema>
+export type Polls = z.infer<typeof PollsSchema>
 export type RoundResult = Results['rounds'][number]
 

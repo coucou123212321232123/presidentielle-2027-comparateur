@@ -49,6 +49,7 @@ Le routage utilise des URLs « propres » (`/candidats/attal`, `/comparateur?the
 | `/programmes` | Tableau récapitulatif des programmes |
 | `/votes?q=…&type=…&candidat=…` | Votes à l'Assemblée : grands textes commentés et recherche dans tous les textes votés depuis 2022 (propositions et projets de loi, motions de censure, déclarations) |
 | `/votes/:id` | Détail d'un vote : résultat, hémicycle député par député, vote des candidats alors députés, vote par groupe |
+| `/sondages` | Moyenne des derniers sondages (premier et second tour), détail par institut, notices officielles |
 | `/partage/:theme/:a?/:b?` | Lien de partage d'une comparaison (aperçu soigné), redirige vers le comparateur |
 | `/methodologie` | Sources, classement, critères d'inclusion, signalement d'erreur |
 

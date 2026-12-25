@@ -36,6 +36,7 @@ const parsed = DataBundleSchema.safeParse({
   budgets: read('budgets.json'),
   hatvp: read('hatvp.json'),
   results: read('results.json'),
+  polls: read('polls.json'),
 })
 
 if (!parsed.success) {

@@ -21,6 +21,7 @@ const NAV = [
   { to: '/programmes', label: 'Programmes' },
   { to: '/chiffrages', label: 'Chiffrages' },
   { to: '/votes', label: 'Votes' },
+  { to: '/sondages', label: 'Sondages' },
   { to: '/election', label: 'Élection' },
   { to: '/glossaire', label: 'Glossaire' },
   { to: '/methodologie', label: 'Méthodologie' },

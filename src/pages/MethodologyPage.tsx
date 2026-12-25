@@ -171,6 +171,17 @@ export default function MethodologyPage() {
         </p>
       </Section>
 
+      <Section title="Sondages">
+        <p>
+          Les scores sont recopiés des notices que les instituts déposent à la Commission des sondages. La moyenne affichée sur la page{' '}
+          <Link to="/sondages" className="text-accent hover:underline">
+            Sondages
+          </Link>{' '}
+          est le seul chiffre calculé par le site : moyenne simple du dernier sondage de chaque institut, entre hypothèses comparables, avec la même règle
+          pour tous les candidats. Ce n'est ni un sondage ni une prévision.
+        </p>
+      </Section>
+
       <Section title="Votes à l'Assemblée">
         <p>
           La page <Link to="/votes" className="text-accent hover:underline">Votes</Link> présente plus d'une centaine de grands textes

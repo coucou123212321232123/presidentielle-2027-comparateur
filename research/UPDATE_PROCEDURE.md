@@ -20,6 +20,7 @@ La routine dispose d'un budget limité : dépassé, elle s'arrête en cours de r
 
 1. **Pages modifiées ou nouvelles** : pour chaque candidat présent dans `research/watch/changes.json`, examiner les passages nouveaux (`added`) et les pages nouvelles (`new_pages`) : nouvelle proposition, nouveau livret ou programme, changement d'équipe ? N'ouvrir la page que si un passage le justifie (ou pour une page nouvelle dont l'adresse évoque le programme, des propositions, un livret ou un document). Appliquer la règle « Choix du lien principal » et l'« Inventaire documentaire exhaustif » de `research/SCHEMA.md` aux documents officiels nouveaux.
 2. **Actualité de chaque candidat** (tous, même ceux sans changement de site, avec la même requête) : une recherche web sur l'actualité depuis `meta.last_updated` : déclaration ou retrait de candidature, investiture, nouveau programme, nouvelles propositions, changement d'équipe.
+   **Retrait de candidature** : une fois le fait confirmé (critère 5), ajouter le champ `withdrawal` (`date`, `note` neutre, `source_label`, `source_url`) dans `research/candidates/<id>.json` ; ne pas changer `status` ni supprimer la fiche ou ses mesures. Le site retire alors le candidat de l'accueil et du comparateur et affiche un bandeau sur sa fiche.
 3. Rechercher toute personnalité nouvellement déclarée et testée dans les sondages nationaux (critère de `meta.inclusion_rule`).
 4. Une fois la collecte de la semaine publiée (étape 4), écrire la date du jour dans `research/watch/last-review.txt` : le rapport de veille repart de cette date.
 5. **Montants annoncés** : pour toute mesure ajoutée ou revue, relever dans la source le montant annoncé pour la mesure (coût, économie, recette, budget) et le reporter dans `cost` (critère 11). Même effort pour chaque candidat : la page « Combien ça coûte ? » liste ces montants candidat par candidat.
@@ -89,6 +90,17 @@ Les chiffres des parrainages (`src/data/parrainages.json`) et du temps de parole
 
 Ces vérifications passent par la même contre-vérification indépendante que l'étape 2 (critères 4, 5, 7 et 9 : fiabilité, recoupement, fraîcheur, URL) et sont consignées dans le fichier `pending` archivé.
 
+## Étape S — Sondages d'intentions de vote (avant la publication de l'étape 4)
+
+`src/data/polls.json` recopie les sondages ; les moyennes sont calculées par `src/lib/polls.ts` et ne sont **jamais saisies**.
+
+1. **Repérage** : ouvrir https://www.commission-des-sondages.fr/notices/ et relever les notices « Pres IV » (intentions de vote) publiées depuis `checked`. Chaque institut est traité de la même façon, quels que soient son commanditaire et ses résultats. Un sondage dont la notice n'est pas en ligne attend la semaine suivante.
+2. **Relevé** : ajouter une entrée (la plus récente en tête) avec l'institut, le commanditaire, les dates, l'échantillon, les inscrits, la marge d'erreur, le lien de la notice (`https://www.commission-des-sondages.fr/medias/fichiers/add/<id>`), **toutes** les hypothèses de premier tour et tous les duels. Prendre la colonne « Publié », jamais « Brut » ou « Redressé ». Score « <1 » : `"<1"` ; tiret : `null` ; candidat non testé : absent. Une hypothèse où une personnalité en remplace une autre (ex. Hollande au lieu de Glucksmann) prend `variant: true`. Une personnalité sans fiche est nommée dans `others`.
+3. **Lecture** : l'extraction de texte décale souvent les colonnes. Lire les tableaux sur l'**image** des pages, puis recontrôler chaque score par la position des mots dans le PDF. Si la notice ne contient pas les résultats (cas d'Odoxa), prendre le rapport complet sur le site de l'institut (`report_url`) ; jamais un article de presse ni un agrégateur.
+4. **Contre-vérification** : le sous-agent de l'étape 2 relit chaque notice nouvelle et compare tous les scores. Au moindre écart non résolu, l'entrée n'est pas publiée.
+5. Mettre `checked` à la date du jour. Si la liste des candidats du centre et de la droite testés change durablement, le signaler dans le rapport (champ `split`) au lieu de la modifier seul.
+6. **Période de réserve (loi du 19 juillet 1977, art. 11)** : du samedi 0 h qui précède chaque tour jusqu'à la fermeture des derniers bureaux de vote de métropole, ne rien ajouter ni modifier dans `polls.json`. Avec un scrutin les 11 et 25 avril 2027 : aucune modification les 10, 11, 24 et 25 avril.
+
 ## Étape C — Chiffres de contexte, chiffrages et points de comparaison (avant la publication de l'étape 4)
 
 1. **Chiffres de contexte** (`src/data/context.json`, encadré « Où en est-on aujourd'hui ? ») : pour chaque chiffre, vérifier si sa source a publié une valeur plus récente (ex. nouveau trimestre de chômage ou de dette Insee, nouvelle revalorisation du SMIC, nouveau bilan RTE, nouvelles statistiques pénitentiaires mensuelles). Remplacer alors `value`, `detail`, `date` et `source_url` ; mettre `checked` à la date du jour. Sources admises : Insee, DREES, DEPP, Dares, RTE, Citepa, ministères, Assemblée nationale, Sénat, Cour des comptes, organismes publics, ou un média identifiable qui rapporte un chiffre officiel. Aucun chiffre de parti, de candidat ou de think tank. Chiffres neutres uniquement : pas de commentaire.
@@ -100,7 +112,7 @@ Ces vérifications passent par la même contre-vérification indépendante que l
 
 Ces changements passent par la contre-vérification de l'étape 2 (critères 1, 4, 7, 8 et 9).
 
-## Étape R — Résultats de l'élection (à partir du premier tour, 18 avril 2027)
+## Étape R — Résultats de l'élection (à partir du premier tour, 11 avril 2027)
 
 `src/data/results.json` contient les deux tours. Pour un tour qui a eu lieu :
 1. Résultats **provisoires** : chiffres nationaux publiés par le ministère de l'Intérieur (`resultats.elections.interieur.gouv.fr` ou `elections.interieur.gouv.fr`) : inscrits, votants, blancs, nuls, exprimés et voix de chaque candidat, avec `status: "provisoire"`, `updated_at` (date et heure de la publication), `source_label` et `source_url` (page exacte, jamais reconstruite). `candidate` = identifiant du comparateur, ou `null` pour un candidat qui n'y figure pas.

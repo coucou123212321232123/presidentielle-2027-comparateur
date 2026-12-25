@@ -15,6 +15,7 @@ const NotFoundPage = lazy(() => import('./pages/NotFoundPage'))
 const VotesPage = lazy(() => import('./pages/VotesPage'))
 const GlossaryPage = lazy(() => import('./pages/GlossaryPage'))
 const ElectionPage = lazy(() => import('./pages/ElectionPage'))
+const PollsPage = lazy(() => import('./pages/PollsPage'))
 const LegalPage = lazy(() => import('./pages/LegalPage'))
 const PositionsPage = lazy(() => import('./pages/PositionsPage'))
 const SelectionPage = lazy(() => import('./pages/SelectionPage'))
@@ -72,6 +73,7 @@ export function App() {
             <Route path="votes" element={lazyPage(<VotesPage />)} />
             <Route path="votes/:id" element={lazyPage(<VotesPage />)} />
             <Route path="election" element={lazyPage(<ElectionPage />)} />
+            <Route path="sondages" element={lazyPage(<PollsPage />)} />
             <Route path="glossaire" element={lazyPage(<GlossaryPage />)} />
             <Route path="glossaire/:term" element={lazyPage(<GlossaryPage />)} />
             <Route path="mentions-legales" element={lazyPage(<LegalPage />)} />
