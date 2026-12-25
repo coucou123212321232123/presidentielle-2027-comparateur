@@ -1,23 +1,25 @@
 {
   "since": "2026-12-21",
-  "generated": "2026-12-24",
+  "generated": "2026-12-25",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
       "changed_pages": [
         {
           "url": "https://www.lutte-ouvriere.org/portail/index.html",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 14,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 17,
           "added": [
             "Le gouvernement n’a pas lésiné sur les moyens pour tenter d’éteindre la contestation avant les fêtes de fin d’année. Mais les 70 000 policiers déployés pour interdire les manifestations, le quadrillage des rues, les tirs de lacrymogènes et les centaines d’interpellations n’ont pas suffi à décourager les dizaines de milliers de jeunes et moins jeunes qui ont manifesté coûte que coûte samedi 19 déce",
             "Depuis le jeudi 10 décembre, des travailleurs d’OVHcloud se mobilisent pour exiger de meilleurs salaires (dont 200 € d’augmentation générale) et dénoncent leurs mauvaises conditions de travail (jusqu’à 50° en été dans les Data Center). Parti de Gravelines ou plusieurs dizaines de travailleurs se sont mis en grève, le mouvement a gagné les sites de Strasbourg, Rennes, Paris… et Roubaix, le siège so",
             "L’usine Stellantis de Rennes la Janais qui compte 2 000 travailleurs (dont 380 intérimaires) est donc fermée 4 semaines, du mercredi 16 décembre jusqu’au 18 janvier. Le mardi 22 décembre, la direction a en plus annoncé que l’usine serait fermée également tout le mois de février ! Si la direction invoquait lors des périodes précédentes de chômage partiel un manque d’approvisionnement de pièces, ell",
+            "À la demande des candidats de droite et d’extrême droite, Macron a finalement décidé d’avancer d’une semaine l’élection présidentielle. Tous craignaient qu’une mobilisation massive dans la rue le 1er mai, qui tombe la veille de la date initialement choisie pour le second tour, ait une influence sur le vote.",
             "Macron va fêter Noël avec les 750 soldats français membres de la Force intérimaire des Nations Unies au Liban (FINUL), alors qu’elle s’apprête à quitter le pays. Créée en 1978, cette mini-armée de 7500 soldats était censée « garantir la paix » au Liban.",
             "Conseil municipal de Saint-Martin-le-Vinoux (Isère) : Interventiion de Christine Tulipe sur le Débat d'Orientation Budg…",
             "Conseil municipal de Saint-Martin-le-Vinoux (Isère) : Intervention de Christine Tulipe sur les salaires horaires en des…",
             "Grève chez OVHcloud : L’hébergeur « français » réputé à la pointe du modernisme, exploiteur à l’ancienne !",
             "Rennes (35) : Stellantis La Janais - Ce n’est pas aux travailleurs de payer !",
+            "Élection présidentielle : la contestation sociale s’invite dans la partie",
             "L'éditorial en vidéo : Pas de père Noël pour les travailleurs !",
             "SALAIRES, EMPLOIS, VIE CHÈRE : RIEN DANS LA HOTTE DU PÈRE NOËL",
             "Iveco bus Annonay (Ardèche) : Mobilisation pour les salaires",
@@ -25,15 +27,27 @@
           ]
         },
         {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=15",
+          "changed_at": "2026-12-25",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 3,
           "added": []
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=20",
           "changed_at": "2026-12-23",
           "removed_blocks": 2,
+          "added": []
+        },
+        {
+          "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=10",
+          "changed_at": "2026-12-25",
+          "removed_blocks": 1,
           "added": []
         }
       ],
@@ -43,11 +57,12 @@
       "changed_pages": [
         {
           "url": "https://attalpresident.fr/",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 16,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 20,
           "added": [
             "Mamie retraitée Avec ma facture d’électricité, je vais finir le réveillon en doudoune. Le cousin étudiant Attal propose de construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables. Papa entrepreneur L’Europe, très bien. Mais à la fin du mois, c’est la fiche de paie qui compte. La sœur ingénieure Le Pen propose d’exonérer de cotisations patronales, pendant cinq ans, les ha",
             "Plus d âge légal, les mêmes règles pour tous et un complément par capitalisation dès la naissance : Gabriel Attal veut changer de modèle plutôt que retoucher une fois de plus les paramètres. Son projet pour les retraites, expliqué en cinq questions.",
+            "Gabriel Attal a rendu hommage, jeudi 24 décembre 2026, à Roman, un enfant ukrainien de dix ans grièvement brûlé lors d un bombardement russe en 2022. Son portrait vient d être désigné photo de l année par UNICEF Allemagne.",
             "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
             "Mardi 15 décembre, Gabriel Attal a réuni ses ambassadeurs thématiques au siège de Renaissance pour une soirée de Noël, avant une année décisive pour le pays.",
             "Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, est disponible dans l application Attal Président",
@@ -68,19 +83,21 @@
             "Mamie : Avec ma facture d’électricité, je vais finir le réveillon en doudoune.",
             "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
             "Mamie : Mon médecin part à la retraite. Et personne ne le remplace.",
-            "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
-            "Gabriel Attal 2027 · Site officiel · Prenons un temps d avance",
-            "Le cousin : Encore une réforme ? Et c’est nous qui paierons."
+            "Famille, pouvoir, Élysée : ce qu a dit Gabriel Attal dans Dos à Dos",
+            "Photo de l année de l UNICEF : l hommage de Gabriel Attal à Roman"
           ]
         },
         {
           "url": "https://attalpresident.fr/actualites",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 22,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 28,
           "added": [
+            "Le 5 décembre, Robin Reda, conseiller régional d Île-de-France, a représenté Gabriel Attal au débat sur l école organisé par l Enseignement catholique et l Apel. Face aux représentants de six autres candidats, il a défendu le choc des savoirs, l autorité du professeur et une école qui prépare vraiment à la vie professionnelle.",
+            "Invité de l émission Dos à Dos de Catherine Ceylac, mise en ligne le 22 décembre 2026, Gabriel Attal a parlé de son désir de fonder une famille, de son histoire personnelle et de la fonction présidentielle. Il y dit aussi quelle erreur de Matignon il ne veut pas refaire à l Élysée.",
             "Produire plus d électricité décarbonée et faire passer à l électrique nos voitures, notre chauffage et nos usines : c est l ambition du plan Messmer II de Gabriel Attal. Une stratégie qui protège à la fois le portefeuille des Français, le climat et la souveraineté du pays.",
             "Le 23 novembre, la députée Annie Vidal a représenté Gabriel Attal à la table ronde sur l avenir de la Sécurité sociale organisée par l AEN3S. Elle y a défendu un système qui soigne mieux et plus tôt, des comptes remis à l équilibre et un travail qui paie davantage.",
             "Plus d âge légal, les mêmes règles pour tous et un complément par capitalisation dès la naissance : Gabriel Attal veut changer de modèle plutôt que retoucher une fois de plus les paramètres. Son projet pour les retraites, expliqué en cinq questions.",
+            "Gabriel Attal a rendu hommage, jeudi 24 décembre 2026, à Roman, un enfant ukrainien de dix ans grièvement brûlé lors d un bombardement russe en 2022. Son portrait vient d être désigné photo de l année par UNICEF Allemagne.",
             "Il vous aide pendant les débats des repas de fin d année : Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, vous attend 24 heures sur 24 dans l application Attal Président.",
             "Ancienne ministre de l Éducation nationale, Anne Genetet est l ambassadrice thématique Éducation de Gabriel Attal. Elle écrit aux professeurs et à tous ceux qui font vivre l école pour présenter son projet.",
             "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
@@ -98,8 +115,8 @@
             "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes",
             "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel",
             "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
-            "Sécurité sociale : Annie Vidal porte le projet de Gabriel Attal",
-            "Lettre à la communauté éducative, par Anne Genetet"
+            "Famille, pouvoir, Élysée : ce qu a dit Gabriel Attal dans Dos à Dos",
+            "Photo de l année de l UNICEF : l hommage de Gabriel Attal à Roman"
           ]
         },
         {
@@ -140,6 +157,10 @@
           "first_seen": "2026-12-22"
         },
         {
+          "url": "https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique",
+          "first_seen": "2026-12-25"
+        },
+        {
           "url": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
           "first_seen": "2026-12-23"
         },
@@ -170,6 +191,14 @@
         {
           "url": "https://attalpresident.fr/actualites/gabriel-attal-frappes-russes-ukraine-veille-noel",
           "first_seen": "2026-12-24"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-dos-a-dos-catherine-ceylac-famille-pouvoir",
+          "first_seen": "2026-12-25"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-hommage-roman-photo-unicef-ukraine",
+          "first_seen": "2026-12-25"
         }
       ]
     },
@@ -280,11 +309,12 @@
         },
         {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 79,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 96,
           "added": [
             "Je suis aujourd’hui le seul candidat souverainiste gaulliste qui peut avoir les 500 parrainages nécessaires, même si rien n’est encore acquis. La dispersion des souverainistes serait une faute. Face aux décisions de Bruxelles qui menacent notre agriculture, notre industrie et notre indépendance, nous devons nous rassembler pour rendre à la France sa liberté. ... Voir plus Voir moins",
             "Je suis candidat pour défendre une vision gaulliste et souverainiste : rendre à la France sa liberté et aux Français la maîtrise de leur destin. Au-delà des partis et des ambitions personnelles, l’enjeu est d’éviter que notre pays ne devienne un protectorat, soumis aux décisions de Bruxelles et au scénario à la grecque. Il n’y a aucune fatalité ! ... Voir plus Voir moins",
+            "Une démocratie ne devrait jamais avoir peur de la transparence. Les Français doivent pouvoir connaître les réalités de leur pays, consulter les données publiques et se faire leur propre opinion. La justice doit sanctionner les infractions, pas décider de ce que les citoyens ont le droit de savoir. Même lorsque la réalité dérange, elle doit pouvoir être regardée en face !",
             "À moins de quatre mois de la présidentielle, où est passé le débat sur l’avenir de la France ? Production, pouvoir d’achat, paix en Europe, souveraineté : les grands enjeux sont trop souvent éclipsés par les sondages et les petites phrases. Français, ne laissez personne penser à votre place. Osez penser par vous-mêmes ! ... Voir plus Voir moins",
             "DÉSAVEU : selon le baromètre de la Commission européenne, une large majorité des Français, 59 %, ne font plus confiance à l’Union européenne. Seuls 29 % y croient encore. La propagande n’y fait rien ; les Français ont compris l’ESCROQUERIE de ce monstre bureaucratique qui joue contre nos intérêts fondamentaux.",
             "Depuis l’entrée en vigueur de l’accord avec le Vietnam en 2020, le déficit commercial de l’UE dans les échanges de marchandises a augmenté de 15,3 milliards d’euros (passant de 36,4 à 51,7 milliards d’euros en 2025). Dans le même temps, les exportations européennes vers le Vietnam ont reculé en 2025.",
@@ -297,6 +327,7 @@
             "Sans reprendre notre liberté face à Bruxelles, comment défendre nos agriculteurs, réduire les prix de l’énergie et réindustrialiser la France ? L’enjeu de cette présidentielle est de notre souveraineté. ... Voir plus Voir moins",
             "Chacun doit rester libre de payer comme il l’entend et de disposer de son argent sans dépendre d’une application ou d’un réseau informatique. L’argent liquide n’a pas vocation à disparaître. Il doit rester un droit garanti.",
             "Au moment où la BCE s’engage en faveur de l’euro numérique, elle recommande de garder de l’argent liquide chez soi face aux cyberattaques bancaires. Cette recommandation montre que l’argent liquide est incontournable.",
+            "Une invention française qui pourrait sauver des vies ! Jacques Pitoux, inventeur gersois et multiprimé au concours Lépine, a imaginé une boule de Noël capable d’éteindre un départ de feu dans un sapin.",
             "Voilà où nous mène cette politique commerciale naïve : nos marchés sont toujours plus ouverts, nos entreprises exposées à une concurrence toujours plus forte et notre déficit continue de se creuser.",
             "Bruxelles découvre aujourd’hui les conséquences de ses propres choix et envisage de réexaminer l’accord. Mais pendant ce temps, que deviennent nos entreprises, nos emplois et notre industrie ?",
             "Il faut changer de cap : protéger nos producteurs, soutenir nos fermes et faire de la France une grande puissance agricole. Nous devons pouvoir nous nourrir grâce à notre propre production !",
@@ -305,9 +336,7 @@
             "Pendant que nos agriculteurs se battent pour maintenir leurs exploitations, la France importe toujours davantage de produits qu’elle pourrait produire elle-même.",
             "Mon projet présidentiel 2027 chiffre 100 milliards d’économies, sans faire souffrir les Français et pour pouvoir relancer nos investissements stratégiques 👇",
             "Pendant que l’Union européenne peine à se mettre d’accord sur le « Made in Europe », la France doit se donner les moyens de produire chez elle.",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 1045 Partages : 197 Commentaires : 56",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 625 Partages : 53 Commentaires : 106",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Angry reaction Reactions: 248 Partages : 46 Commentaires : 14"
+            "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 1045 Partages : 197 Commentaires : 56"
           ]
         }
       ],
@@ -506,6 +535,10 @@
       ],
       "new_pages": [
         {
+          "url": "https://www.unenouvelleenergie.fr/event/afterwork-de-rentree-a-versailles-2027-01-07/",
+          "first_seen": "2026-12-25"
+        },
+        {
           "url": "https://www.unenouvelleenergie.fr/event/voeux-nouvelle-energie-bas-rhin-lampertheim/",
           "first_seen": "2026-12-24"
         },
@@ -571,20 +604,23 @@
         },
         {
           "url": "https://www.edouardphilippe.fr/actualites",
-          "changed_at": "2026-12-22",
-          "removed_blocks": 6,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 7,
           "added": [
             "Templeuve-en-Pévèle et Douai (Nord) · 19 déc. 2026 Bordeaux et Pessac (Gironde) · 16 déc. 2026 Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) · 12 déc. 2026 Berlin (Allemagne) · 11 déc. 2026 Séance de dédicaces à Lamartine : « Le pari de la vérité » · 9 déc. 2026 Congrès de la FNAIM · 8 déc. 2026 Grand oral de l’Association de la presse présidentielle · 7 déc. 2026 Cérémonie d’homma",
             "17 décembre 2026 Lancement de l’application « Avec Édouard » 15 décembre 2026 BFMTV – Édouard Philippe : « On ne fait pas le match en décembre » 11 décembre 2026 BFMTV – Édouard Philippe sur la dissuasion nucléaire : « Il y a des sujets plus grands que nous » 9 décembre 2026 « Le Pari de la vérité » : le nouveau livre d’Édouard Philippe 9 décembre 2026 BFMTV – Ordre et progrès : Édouard Philippe f",
             "8 décembre 2026 RTL – Édouard Philippe : « J’ai passé l’âge d’avoir peur d’être moi-même » 6 décembre 2026 FRANCE INTER - FRANCE 2 – Travailler plus, travailler mieux : Édouard Philippe dans Franc Jeu 26 novembre 2026 Parlons santé, chez vous, avec Édouard Philippe 18 novembre 2026 · Conférence de presse Édouard Philippe présente son programme et dévoile les Voix de la campagne 17 novembre 2026 · ",
+            "Strasbourg (Bas-Rhin) et Colmar (Haut-Rhin) · 22 déc. 2026 Templeuve-en-Pévèle et Douai (Nord) · 19 déc. 2026 Bordeaux et Pessac (Gironde) · 16 déc. 2026 Cesson-Sévigné (Ille-et-Vilaine) et Château-Gontier (Mayenne) · 12 déc. 2026 Berlin (Allemagne) · 11 déc. 2026 Séance de dédicaces à Lamartine : « Le pari de la vérité » · 9 déc. 2026 Congrès de la FNAIM · 8 déc. 2026 Grand oral de l’Association ",
             "« Je ne suis pas candidat pour être le président de Noël » 16 déc. « Une campagne, c’est une flamme, pas la recherche de boucs émissaires » 15 déc. L’apprentissage, c’est la voie royale vers l’emploi. 17 déc. Remettre en cause la Sécurité sociale, c’est non. 16 déc. Je vais me battre et continuer de présenter mes idées aux Français. 15 déc.",
             "2 déc. Devant France Industrie, Édouard Philippe veut redonner aux industriels un cadre stable et favorable Édouard Philippe était l’invité de France Industrie le 2 décembre. Il y a présenté ses propositions pour donner aux industriels la stabilité dont ils ont besoin pour investir.",
             "17 décembre 2026 Lancement de l’application « Avec Édouard » L’application « Avec Édouard » est disponible sur l’App Store et Google Play : actualités, événements près de chez vous, programme d’Édouard Philippe, album photo… Toute la campagne dans votre poche !",
             "26 nov. À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé Édouard Philippe s’est rendu à l’Institut Curie le 26 novembre, jour où il a présenté ses cinq mesures phares pour la santé.",
             "Le vocal d’Édouard, les mini-jeux, les rendez-vous près de chez vous : toute la campagne dans votre poche.",
             "9 décembre 2026 « Le Pari de la vérité » : le nouveau livre d’Édouard Philippe",
+            "39 photos Strasbourg (Bas-Rhin) et Colmar (Haut-Rhin) 22 déc. 2026",
             "25 photos Templeuve-en-Pévèle et Douai (Nord) 19 déc. 2026",
-            "Télécharger dans l’App Store Disponible sur Google Play"
+            "Télécharger dans l’App Store Disponible sur Google Play",
+            "Strasbourg (Bas-Rhin) et Colmar (Haut-Rhin)"
           ]
         },
         {
@@ -619,6 +655,18 @@
         }
       ],
       "new_pages": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/meeting-darras-edouard-philippe-donne-rendez-vous-aux-elus-le-24-janvier",
+          "first_seen": "2026-12-25"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires",
+          "first_seen": "2026-12-25"
+        },
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/dans-le-nord-edouard-philippe-poursuit-son-grand-tour-et-sengage-pour-le-pouvoir-dachat",
+          "first_seen": "2026-12-25"
+        },
         {
           "url": "https://www.edouardphilippe.fr/actualites/lancement-de-l-application-avec-edouard",
           "first_seen": "2026-12-22"
@@ -865,61 +913,66 @@
       "changed_pages": [
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=54",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 1,
-          "added": []
-        },
-        {
-          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
-          "changed_at": "2026-12-23",
+          "changed_at": "2026-12-25",
           "removed_blocks": 2,
           "added": []
         },
         {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
+          "changed_at": "2026-12-25",
+          "removed_blocks": 3,
+          "added": []
+        },
+        {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=56",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 2,
           "added": []
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=65",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 2,
           "added": []
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=79",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 2,
           "added": []
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=86",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 2,
           "added": []
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=89",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 2,
           "added": []
         }
       ],
-      "new_pages": []
+      "new_pages": [
+        {
+          "url": "https://www.pourlecologie.fr/charte",
+          "first_seen": "2026-12-25"
+        }
+      ]
     },
     "zemmour": {
       "changed_pages": [
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/verite-pouvoir-achat.pdf",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 3,
           "added": []
         },
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/avenir-est-a-nous.pdf",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 3,
           "added": []
         },
         {
@@ -936,8 +989,8 @@
         },
         {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 18,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 19,
           "added": [
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
             "Clint Eastwood est mort, et c’est un peu de notre enfance qui s’en va avec lui. Il fut d’abord l’acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l’Amérique comme on aime sa patrie : sans l’idéaliser, mais sans jamais la renier. Je n’oublierai pas Gran Torino. On croyait ce vétéran de la guerre de…",
@@ -954,14 +1007,15 @@
             "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ?",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
             "Que la tendresse soit partout autour de vous ces prochains jours. ❤️",
+            "Chers amis, joyeux Noël ! Que l’Espérance gagne vos foyers !",
             "Vive Brigitte Bardot, LA femme française ! ❤️",
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-24",
-          "removed_blocks": 18,
+          "changed_at": "2026-12-25",
+          "removed_blocks": 19,
           "added": [
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
             "Clint Eastwood est mort, et c’est un peu de notre enfance qui s’en va avec lui. Il fut d’abord l’acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l’Amérique comme on aime sa patrie : sans l’idéaliser, mais sans jamais la renier. Je n’oublierai pas Gran Torino. On croyait ce vétéran de la guerre de…",
@@ -978,9 +1032,16 @@
             "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ?",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
             "Que la tendresse soit partout autour de vous ces prochains jours. ❤️",
+            "Chers amis, joyeux Noël ! Que l’Espérance gagne vos foyers !",
             "Vive Brigitte Bardot, LA femme française ! ❤️",
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
           ]
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/programme-pour-la-france.pdf",
+          "changed_at": "2026-12-25",
+          "removed_blocks": 1,
+          "added": []
         }
       ],
       "new_pages": []
