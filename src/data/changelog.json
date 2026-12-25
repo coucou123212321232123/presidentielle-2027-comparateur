@@ -871,5 +871,29 @@
         "text": "Mesure ajoutée : interdiction des poids lourds sur autoroute aux jours de grande affluence (page projet de Debout la France)."
       }
     ]
+  },
+  {
+    "date": "2026-12-25",
+    "summary": "Élection et contexte : dates du scrutin avancées au 11 et au 25 avril 2027 (communiqué de l'Élysée du 23 décembre 2026) ; 2 chiffres de contexte actualisés.",
+    "accepted": 5,
+    "rejected": 0,
+    "changes": [
+      {
+        "candidate": "Calendrier électoral",
+        "text": "Premier tour le 11 avril 2027 et second tour le 25 avril 2027, selon le communiqué de l'Élysée du 23/12/2026 (auparavant 18 avril et 2 mai)."
+      },
+      {
+        "candidate": "Calendrier électoral",
+        "text": "Date limite d'inscription, clôture des parrainages et publication de la liste officielle des candidats : dates précédentes (calculées pour le 18 avril) retirées, en attente du décret de convocation annoncé pour fin janvier 2027."
+      },
+      {
+        "candidate": "Chiffres de contexte",
+        "text": "Dette publique : 119,6 % du PIB fin septembre 2026 (Insee, 18/12/2026), contre 119,0 % fin juin."
+      },
+      {
+        "candidate": "Chiffres de contexte",
+        "text": "Chômage à La Réunion : 18,6 % au 3e trimestre 2026 (Insee, 18/12/2026), contre 19 % au 2e trimestre."
+      }
+    ]
   }
 ]

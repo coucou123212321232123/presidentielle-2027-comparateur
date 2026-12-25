@@ -1,8 +1,8 @@
 {
-  "last_updated": "2026-12-21",
+  "last_updated": "2026-12-25",
   "election": {
-    "first_round": "2027-04-18",
-    "second_round": "2027-05-02"
+    "first_round": "2027-04-11",
+    "second_round": "2027-04-25"
   },
   "inclusion_rule": "Sont présentées les personnalités déclarées candidates (ou considérées comme probables) et testées dans au moins un des trois derniers sondages nationaux de premier tour publiés au 15 octobre 2026 (Ifop 12-14 oct., Harris Interactive 5-8 oct., Odoxa 24 sept.-7 oct.), ainsi que les candidats déclarés soutenus par un parti représenté au Parlement et testés dans ces sondages. Les autres candidatures déclarées sont listées ci-dessous sans fiche détaillée. La liste officielle ne sera connue qu'après la validation des 500 parrainages par le Conseil constitutionnel.",
   "inclusion_sources": [

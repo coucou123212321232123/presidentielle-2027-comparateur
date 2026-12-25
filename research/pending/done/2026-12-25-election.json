@@ -1,0 +1,172 @@
+{
+ "date": "2026-12-25",
+ "routine": "election-contexte-chiffrages",
+ "results": "Étape R non applicable (premier tour pas encore tenu). results.json non modifié : ses dates (18/04 et 02/05) devront suivre les nouvelles dates, hors périmètre de cette routine avant le scrutin.",
+ "changes": [
+  {
+   "id": "calendar-premier-tour-2027-04-11",
+   "kind": "update_calendar",
+   "file": "src/data/calendar.json + src/data/meta.json (election.first_round)",
+   "data": {
+    "id": "premier-tour",
+    "date": "2027-04-11",
+    "qualifier": "exacte",
+    "note": "Vote le samedi précédent en Guadeloupe, Martinique, Guyane, à Saint-Pierre-et-Miquelon, Saint-Barthélemy, Saint-Martin et en Polynésie française.",
+    "source_label": "Élysée – Communiqué de presse du 23 décembre 2026",
+    "source_url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+   },
+   "previous": {
+    "date": "2027-04-18",
+    "source_url": "https://www.info.gouv.fr/actualite/election-presidentielle-2027"
+   },
+   "evidence": [
+    {
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+     "excerpt": "la date du dimanche 11 avril 2027 a été retenue"
+    },
+    {
+     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+     "excerpt": "le premier tour aura lieu le 11 avril et non plus le 18"
+    }
+   ],
+   "reason": "Communiqué officiel de la présidence de la République du 23/12/2026, recoupé par LCP.",
+   "decision": "accepte",
+   "verification": "Élysée 200 « dimanche 11 avril 2027 », recoupé LCP ; aucun démenti."
+  },
+  {
+   "id": "calendar-second-tour-2027-04-25",
+   "kind": "update_calendar",
+   "file": "src/data/calendar.json + src/data/meta.json (election.second_round)",
+   "data": {
+    "id": "second-tour",
+    "date": "2027-04-25",
+    "qualifier": "exacte",
+    "note": "Vote le samedi précédent dans les mêmes territoires d'outre-mer.",
+    "source_label": "Élysée – Communiqué de presse du 23 décembre 2026",
+    "source_url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1"
+   },
+   "previous": {
+    "date": "2027-05-02"
+   },
+   "evidence": [
+    {
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+     "excerpt": "le 25 avril 2027 pour le second tour"
+    },
+    {
+     "url": "https://lcp.fr/actualites/presidentielle-2027-les-dates-de-l-election-avancees-aux-11-et-25-avril-annonce-l-elysee",
+     "excerpt": "le second tour le 25 avril, et non plus le 2 mai"
+    }
+   ],
+   "reason": "Même communiqué.",
+   "decision": "accepte",
+   "verification": "Élysée 200 « 25 avril 2027 pour le second tour », recoupé LCP."
+  },
+  {
+   "id": "calendar-dates-derivees-en-attente",
+   "kind": "update_calendar",
+   "file": "src/data/calendar.json",
+   "data": {
+    "remove_events": [
+     "inscription",
+     "cloture-parrainages",
+     "liste-officielle"
+    ],
+    "add_pending": [
+     {
+      "label": "Date limite d'inscription sur les listes électorales, clôture des parrainages et publication de la liste officielle des candidats",
+      "note": "Les dates annoncées auparavant (12 et 26 mars 2027) correspondaient à un premier tour le 18 avril. Les nouvelles dates seront ajoutées après la publication du décret de convocation."
+     }
+    ],
+    "update_pending": {
+     "label": "Décret de convocation des électeurs et ouverture de la collecte des parrainages",
+     "note": "Décret annoncé pour fin janvier 2027 ; la collecte des parrainages débutera le lendemain de sa publication. Les dates seront ajoutées dès sa publication au Journal officiel."
+    }
+   },
+   "evidence": [
+    {
+     "url": "https://www.elysee.fr/emmanuel-macron/2026/12/23/communique-de-presse-1",
+     "excerpt": "décret convoquant les électeurs qui interviendra fin janvier 2027"
+    }
+   ],
+   "reason": "Les trois dates en cause ont été publiées pour un scrutin le 18/04 ; aucune source officielle ne donne encore leurs nouvelles valeurs (info.gouv.fr : HTTP 403). Aucune date recalculée.",
+   "decision": "accepte",
+   "verification": "Retrait justifié, aucune date inventée ; à revoir après le décret au JO."
+  },
+  {
+   "id": "context-dette-2026-t3",
+   "kind": "update_context",
+   "file": "src/data/context.json",
+   "theme": "economie",
+   "label": "Dette publique",
+   "data": {
+    "value": "119,6 % du PIB",
+    "detail": "3 631,2 Md€ fin septembre 2026.",
+    "date": "2026-12-18",
+    "source_label": "Insee – Dette trimestrielle de Maastricht, 3e trimestre 2026",
+    "source_url": "https://www.insee.fr/fr/statistiques/9203481"
+   },
+   "previous": {
+    "value": "119,0 % du PIB",
+    "detail": "3 595,5 Md€ fin juin 2026.",
+    "date": "2026-09-29",
+    "source_url": "https://www.insee.fr/fr/statistiques/9053525"
+   },
+   "evidence": [
+    {
+     "url": "https://www.insee.fr/fr/statistiques/9203481",
+     "excerpt": "le ratio de dette publique s'établit à 119,6 % du PIB"
+    }
+   ],
+   "reason": "Publication Insee du 18/12/2026 (T3 2026), plus récente que le T2.",
+   "decision": "accepte",
+   "verification": "Insee 9203481 (200) : égalité exacte 119,6 % et 3 631,2 Md€."
+  },
+  {
+   "id": "context-chomage-reunion-2026-t3",
+   "kind": "update_context",
+   "file": "src/data/context.json",
+   "theme": "outre_mer",
+   "label": "Chômage à La Réunion",
+   "data": {
+    "value": "18,6 %",
+    "detail": "3e trimestre 2026, contre 8,2 % en France hors Mayotte.",
+    "date": "2026-12-18",
+    "source_label": "Insee – Taux de chômage localisés au 3e trimestre 2026",
+    "source_url": "https://www.insee.fr/fr/statistiques/2012804"
+   },
+   "previous": {
+    "value": "19 %",
+    "detail": "2e trimestre 2026, contre 8,3 % en France.",
+    "source_url": "https://www.insee.fr/fr/statistiques/9053037"
+   },
+   "evidence": [
+    {
+     "url": "https://www.insee.fr/fr/statistiques/2012804",
+     "excerpt": "La Réunion 18,6 18,8 16,6 ; France hors Mayotte 8,2 8,3 7,7"
+    }
+   ],
+   "reason": "Taux de chômage localisés du T3 2026 parus le 18/12/2026. Remarque : page Insee mise à jour chaque trimestre (URL non spécifique au T3).",
+   "decision": "accepte",
+   "verification": "Insee 2012804 (200) : égalité exacte 18,6 et 8,2 ; libellé « France hors Mayotte » retenu sur conseil du vérificateur."
+  }
+ ],
+ "context_not_proposed": "Détenus au 1er décembre 2026 : PDF non trouvé (dernier publié : 1er novembre). Autres chiffres : pas de nouvelle publication repérée.",
+ "debates": {
+  "result": "aucun changement",
+  "detail": "Recherche « débat » pour chacun des 15 candidats (sous-agent sonnet ; arthaud et dupont-aignan en recherche commune). Rien de nouveau annoncé par une chaîne ou deux médias indépendants depuis le 18/12. Débat BFMTV / La Tribune Dimanche sur les enjeux internationaux du 07/01/2027 : vu seulement sur des blogs, sans liste d'invités ; non retenu, à revoir. Projet du 12/01 : toujours sans chaîne confirmée."
+ },
+ "parrainages": {
+  "result": "aucun changement",
+  "detail": "Aucune page présidentielle 2027 ni fichier de parrainages sur conseil-constitutionnel.fr (presidentielle2027.conseil-constitutionnel.fr : HTTP 503). source.json inchangé ; fetch-parrainages non lancé (csv_url null)."
+ },
+ "independent": {
+  "result": "aucun changement",
+  "detail": "Institut Montaigne : toujours annoncé pour le T1 2027 (inchangé). OFCE, IPP, Rexecode, Fipeco, Terra Nova, Molinari, Jean-Jaurès : rien de nouveau (recherches groupées). Cour des comptes et iFRAP : pas de recherche dédiée."
+ },
+ "hatvp": {
+  "result": "aucun changement",
+  "detail": "liste.csv téléchargé le 2026-12-25 (HTTP 200, 14 025 lignes) : mêmes 9 candidats avec page (attal, bertrand, dupont-aignan, glucksmann, le-pen, lisnard, philippe, retailleau, ruffin), mêmes identifiants et mandats ; les 9 fiches répondent HTTP 200. Aucune page pour arthaud, melenchon, roussel, tondelier, villepin, zemmour. Type « président » : seulement Emmanuel Macron."
+ },
+ "verification": "Contre-vérification par un sous-agent distinct (même modèle) : 5 acceptés, 0 rejeté (critères 1, 4, 5, 7, 8, 9)."
+}
