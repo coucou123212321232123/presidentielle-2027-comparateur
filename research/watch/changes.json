@@ -1,6 +1,6 @@
 {
   "since": "2026-12-21",
-  "generated": "2026-12-25",
+  "generated": "2026-12-26",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
@@ -34,8 +34,8 @@
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 3,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 4,
           "added": []
         },
         {
@@ -46,8 +46,8 @@
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=10",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 2,
           "added": []
         }
       ],
@@ -57,11 +57,12 @@
       "changed_pages": [
         {
           "url": "https://attalpresident.fr/",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 20,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 23,
           "added": [
             "Mamie retraitée Avec ma facture d’électricité, je vais finir le réveillon en doudoune. Le cousin étudiant Attal propose de construire de nouveaux réacteurs nucléaires et d’accélérer aussi les renouvelables. Papa entrepreneur L’Europe, très bien. Mais à la fin du mois, c’est la fiche de paie qui compte. La sœur ingénieure Le Pen propose d’exonérer de cotisations patronales, pendant cinq ans, les ha",
             "Plus d âge légal, les mêmes règles pour tous et un complément par capitalisation dès la naissance : Gabriel Attal veut changer de modèle plutôt que retoucher une fois de plus les paramètres. Son projet pour les retraites, expliqué en cinq questions.",
+            "La flambée des carburants depuis la crise d Ormuz pèse d abord sur ceux qui prennent leur voiture pour aller travailler. Gabriel Attal propose un virage massif vers l électrique, avec une voiture électrique française à 10 000 €.",
             "Gabriel Attal a rendu hommage, jeudi 24 décembre 2026, à Roman, un enfant ukrainien de dix ans grièvement brûlé lors d un bombardement russe en 2022. Son portrait vient d être désigné photo de l année par UNICEF Allemagne.",
             "Santé, salaires, retraites, sécurité : comparattal.fr met les propositions de Gabriel Attal face à celles des autres candidats à la présidentielle 2027, thème par thème et avec la source de chaque mesure.",
             "Mardi 15 décembre, Gabriel Attal a réuni ses ambassadeurs thématiques au siège de Renaissance pour une soirée de Noël, avant une année décisive pour le pays.",
@@ -72,7 +73,9 @@
             "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances",
             "Hugo Weber : « Pourquoi je m engage aux côtés de Gabriel Attal sur l intelligence artificielle »",
             "Papa : Philippe propose de porter peu à peu l’âge de départ à 65 ans, avec 45 ans de cotisation.",
+            "Une voiture électrique à 10 000 € : le plan de Gabriel Attal face à la flambée des carburants",
             "La sœur : Attal propose de supprimer l’âge légal : chacun part selon sa durée de cotisation.",
+            "Formation professionnelle : Robin Reda porte le projet de Gabriel Attal devant le Medef",
             "Papa : L’Europe, très bien. Mais à la fin du mois, c’est la fiche de paie qui compte.",
             "Tata : Attal propose de libérer du temps médical, pour obtenir plus de consultations.",
             "Tata : Attal propose de supprimer la CSG sur le travail, sans coût pour l’employeur.",
@@ -81,22 +84,21 @@
             "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes",
             "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel",
             "Mamie : Avec ma facture d’électricité, je vais finir le réveillon en doudoune.",
-            "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
-            "Mamie : Mon médecin part à la retraite. Et personne ne le remplace.",
-            "Famille, pouvoir, Élysée : ce qu a dit Gabriel Attal dans Dos à Dos",
-            "Photo de l année de l UNICEF : l hommage de Gabriel Attal à Roman"
+            "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet"
           ]
         },
         {
           "url": "https://attalpresident.fr/actualites",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 28,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 32,
           "added": [
             "Le 5 décembre, Robin Reda, conseiller régional d Île-de-France, a représenté Gabriel Attal au débat sur l école organisé par l Enseignement catholique et l Apel. Face aux représentants de six autres candidats, il a défendu le choc des savoirs, l autorité du professeur et une école qui prépare vraiment à la vie professionnelle.",
+            "Le 8 décembre, Robin Reda, conseiller régional d Île-de-France, a représenté Gabriel Attal au débat du Medef sur la formation professionnelle. Devant les chefs d entreprise, il a défendu un plan pour former les salariés à l intelligence artificielle, rapprocher l école des entreprises et donner une seconde chance à chacun.",
             "Invité de l émission Dos à Dos de Catherine Ceylac, mise en ligne le 22 décembre 2026, Gabriel Attal a parlé de son désir de fonder une famille, de son histoire personnelle et de la fonction présidentielle. Il y dit aussi quelle erreur de Matignon il ne veut pas refaire à l Élysée.",
             "Produire plus d électricité décarbonée et faire passer à l électrique nos voitures, notre chauffage et nos usines : c est l ambition du plan Messmer II de Gabriel Attal. Une stratégie qui protège à la fois le portefeuille des Français, le climat et la souveraineté du pays.",
             "Le 23 novembre, la députée Annie Vidal a représenté Gabriel Attal à la table ronde sur l avenir de la Sécurité sociale organisée par l AEN3S. Elle y a défendu un système qui soigne mieux et plus tôt, des comptes remis à l équilibre et un travail qui paie davantage.",
             "Plus d âge légal, les mêmes règles pour tous et un complément par capitalisation dès la naissance : Gabriel Attal veut changer de modèle plutôt que retoucher une fois de plus les paramètres. Son projet pour les retraites, expliqué en cinq questions.",
+            "La flambée des carburants depuis la crise d Ormuz pèse d abord sur ceux qui prennent leur voiture pour aller travailler. Gabriel Attal propose un virage massif vers l électrique, avec une voiture électrique française à 10 000 €.",
             "Gabriel Attal a rendu hommage, jeudi 24 décembre 2026, à Roman, un enfant ukrainien de dix ans grièvement brûlé lors d un bombardement russe en 2022. Son portrait vient d être désigné photo de l année par UNICEF Allemagne.",
             "Il vous aide pendant les débats des repas de fin d année : Joël, le robot boosté à l intelligence artificielle de la campagne de Gabriel Attal, vous attend 24 heures sur 24 dans l application Attal Président.",
             "Ancienne ministre de l Éducation nationale, Anne Genetet est l ambassadrice thématique Éducation de Gabriel Attal. Elle écrit aux professeurs et à tous ceux qui font vivre l école pour présenter son projet.",
@@ -110,19 +112,17 @@
             "Frappes russes à la veille de Noël : pour Gabriel Attal, les Ukrainiens sont « les héros de l Europe »",
             "Électrifier la France : pourquoi le plan de Gabriel Attal fait baisser nos factures et nos dépendances",
             "Hugo Weber : « Pourquoi je m engage aux côtés de Gabriel Attal sur l intelligence artificielle »",
+            "Une voiture électrique à 10 000 € : le plan de Gabriel Attal face à la flambée des carburants",
+            "Formation professionnelle : Robin Reda porte le projet de Gabriel Attal devant le Medef",
             "Comparattal : comparez le programme de Gabriel Attal à celui des autres candidats",
             "Le Noël du futur : le jeu vidéo de Noël de la campagne de Gabriel Attal est sorti",
-            "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes",
-            "Retraites : le projet de Gabriel Attal pour un système libre, simple et universel",
-            "Soirée de Noël : Gabriel Attal réunit celles et ceux qui portent son projet",
-            "Famille, pouvoir, Élysée : ce qu a dit Gabriel Attal dans Dos à Dos",
-            "Photo de l année de l UNICEF : l hommage de Gabriel Attal à Roman"
+            "Un jeu de Noël : la campagne de Gabriel Attal prépare une surprise pour les fêtes"
           ]
         },
         {
           "url": "https://attalpresident.fr/programme",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 0,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 1,
           "added": [
             "Glucksmann Gabriel Attal face à Glucksmann Voir la comparaison (nouvel onglet)",
             "Mélenchon Gabriel Attal face à Mélenchon Voir la comparaison (nouvel onglet)",
@@ -130,6 +130,7 @@
             "Lisnard Gabriel Attal face à Lisnard Voir la comparaison (nouvel onglet)",
             "Le Pen Gabriel Attal face à Le Pen Voir la comparaison (nouvel onglet)",
             "Gabriel Attal face aux autres candidats, proposition par proposition.",
+            "Programme présidentielle 2027 : les mesures | Gabriel Attal 2027",
             "Voir toutes les comparaisons (nouvel onglet)",
             "Retraites et transmission (nouvel onglet)"
           ]
@@ -145,6 +146,14 @@
       ],
       "new_pages": [
         {
+          "url": "https://attalpresident.fr/presidentielle-2027",
+          "first_seen": "2026-12-26"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/gabriel-attal-voiture-electrique-carburants",
+          "first_seen": "2026-12-26"
+        },
+        {
           "url": "https://attalpresident.fr/actualites/retraites-gabriel-attal-systeme-libre-simple-universel",
           "first_seen": "2026-12-24"
         },
@@ -159,6 +168,10 @@
         {
           "url": "https://attalpresident.fr/actualites/robin-reda-debat-ecole-enseignement-catholique",
           "first_seen": "2026-12-25"
+        },
+        {
+          "url": "https://attalpresident.fr/actualites/robin-reda-medef-formation-professionnelle",
+          "first_seen": "2026-12-26"
         },
         {
           "url": "https://attalpresident.fr/actualites/annie-vidal-securite-sociale-aen3s",
@@ -309,8 +322,8 @@
         },
         {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 96,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 102,
           "added": [
             "Je suis aujourd’hui le seul candidat souverainiste gaulliste qui peut avoir les 500 parrainages nécessaires, même si rien n’est encore acquis. La dispersion des souverainistes serait une faute. Face aux décisions de Bruxelles qui menacent notre agriculture, notre industrie et notre indépendance, nous devons nous rassembler pour rendre à la France sa liberté. ... Voir plus Voir moins",
             "Je suis candidat pour défendre une vision gaulliste et souverainiste : rendre à la France sa liberté et aux Français la maîtrise de leur destin. Au-delà des partis et des ambitions personnelles, l’enjeu est d’éviter que notre pays ne devienne un protectorat, soumis aux décisions de Bruxelles et au scénario à la grecque. Il n’y a aucune fatalité ! ... Voir plus Voir moins",
@@ -335,8 +348,8 @@
             "Dans mon projet présidentiel 2027, JE PROPOSE LA CONSTITUTIONNALISATION DE L’ARGENT LIQUIDE et je m’oppose au contrôle social qu’entraînerait inévitablement l’euro numérique.",
             "Pendant que nos agriculteurs se battent pour maintenir leurs exploitations, la France importe toujours davantage de produits qu’elle pourrait produire elle-même.",
             "Mon projet présidentiel 2027 chiffre 100 milliards d’économies, sans faire souffrir les Français et pour pouvoir relancer nos investissements stratégiques 👇",
-            "Pendant que l’Union européenne peine à se mettre d’accord sur le « Made in Europe », la France doit se donner les moyens de produire chez elle.",
-            "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 1045 Partages : 197 Commentaires : 56"
+            "Dans un monde tourmenté, la naissance du Christ nous invite à l’espérance. Pensées pour les chrétiens persécutés et pour tous ceux qui souffrent.",
+            "Pendant que l’Union européenne peine à se mettre d’accord sur le « Made in Europe », la France doit se donner les moyens de produire chez elle."
           ]
         }
       ],
@@ -919,8 +932,8 @@
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=98",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 3,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 4,
           "added": []
         },
         {
@@ -949,8 +962,8 @@
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=89",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 3,
           "added": []
         }
       ],
@@ -965,8 +978,8 @@
       "changed_pages": [
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/verite-pouvoir-achat.pdf",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 3,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 4,
           "added": []
         },
         {
@@ -977,20 +990,20 @@
         },
         {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/sante.pdf",
-          "changed_at": "2026-12-23",
-          "removed_blocks": 2,
-          "added": []
-        },
-        {
-          "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
-          "changed_at": "2026-12-24",
+          "changed_at": "2026-12-26",
           "removed_blocks": 3,
           "added": []
         },
         {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
+          "changed_at": "2026-12-26",
+          "removed_blocks": 4,
+          "added": []
+        },
+        {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 19,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 22,
           "added": [
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
             "Clint Eastwood est mort, et c’est un peu de notre enfance qui s’en va avec lui. Il fut d’abord l’acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l’Amérique comme on aime sa patrie : sans l’idéaliser, mais sans jamais la renier. Je n’oublierai pas Gran Torino. On croyait ce vétéran de la guerre de…",
@@ -998,24 +1011,27 @@
             "Marine Le Pen ostracise David Lisnard, et David Lisnard ostracise Marine Le Pen. Nous sommes peut-être les seuls à dire que nous voulons, demain, redresser la France avec toutes les bonnes volontés sur la base d’un programme. Face à la gauche, nous ne sommes pas si nombreux et l’heure est grave pour la France. Alors pas d’ennemis à droite !",
             "Monsieur Le Maire, les Français paient tous les jours vos trente années de vie publique. Vous vous êtes pris pour le Père Noël : vous avez arrosé le monde entier avec l’argent des Français. Maintenant, la fête est finie. Alors, ne prenez pas de grands airs et devenez un peu humble.",
             "💶 Je propose le plan le plus ambitieux pour que chaque Français puisse s’enrichir durant mon quinquennat. Découvrez mon simulateur de pouvoir d’achat pour voir combien vous gagnerez en plus tous les mois en votant pour moi. 👉 https://www.ericzemmour.fr/simulateur",
+            "Ses derniers mots ont été : « Oh mon Dieu, mes enfants ! » Charles Péguy est mort pour la France le 5 septembre 1914, en première ligne. Si nous fêtons Noël aujourd’hui dans un pays libre, nous le devons à des hommes comme lui. Écoutez comment.",
             "⚡️« Duo de choc à Saint-Tropez » : Var-Matin nous a mis en Une dimanche, Michel Sardou et moi. Pour moi, c’est surtout un honneur de l’avoir eu à mes côtés pour la dernière dédicace de ma tournée. Merci Monsieur ! ❤️",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou ! J’habite en France, il l’a chantée mieux que personne. Ma tournée s’achève donc en chantant. Merci Monsieur ! ❤️",
             "« C’est mon livre de chevet. Je l’ai lu trois fois. » Greg s’est remis à lire grâce au Casse du siècle, et c’est le plus beau compliment qu’on puisse me faire. Merci Greg, le grand lecteur ❤️",
             "🎁 On me dit que cette année, je me suis invitée sous beaucoup de sapins ! 👀 Merci à vous de m’avoir fait une petite place parmi les vôtres. Joyeux Noël à tous ! 🎄❤️ 👉 sarahknafo.fr",
             "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ? Je vous fais le calcul. ⬆️",
             "900 000 à me suivre sur Instagram, quel beau cadeau de Noël. En route vers le million. Joyeux Noël à tous ! ❤️🎄",
+            "« Il y en a assez de passer son temps à faire l’apologie de la tradition », dit Jean-Luc Mélenchon.",
             "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ?",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
             "Que la tendresse soit partout autour de vous ces prochains jours. ❤️",
             "Chers amis, joyeux Noël ! Que l’Espérance gagne vos foyers !",
+            "De mes 7 ans à mes 33 ans, toujours Harry Potter ! ❤️🪄",
             "Vive Brigitte Bardot, LA femme française ! ❤️",
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-25",
-          "removed_blocks": 19,
+          "changed_at": "2026-12-26",
+          "removed_blocks": 22,
           "added": [
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM. Personne n’en parle encore, mais l’Arcom vient encore d’attribuer à Radio Nova, la radio de Matthieu Pigasse, deux nouvelles fréquences FM très convoitées, à Lille et à Grenoble, après lui en avoir déjà octroyé une à Toulouse cette année. Ces trois fréquences vaudraient, à elles trois, plus de 3 millions d’euros… Pour Matthieu Pigasse, c’est le bingo…",
             "Clint Eastwood est mort, et c’est un peu de notre enfance qui s’en va avec lui. Il fut d’abord l’acteur de ces héros libres et fiers qui nous ont fait rêver du Grand Ouest. Puis il est devenu un réalisateur plus grand encore, qui a su filmer l’Amérique comme on aime sa patrie : sans l’idéaliser, mais sans jamais la renier. Je n’oublierai pas Gran Torino. On croyait ce vétéran de la guerre de…",
@@ -1023,16 +1039,19 @@
             "Marine Le Pen ostracise David Lisnard, et David Lisnard ostracise Marine Le Pen. Nous sommes peut-être les seuls à dire que nous voulons, demain, redresser la France avec toutes les bonnes volontés sur la base d’un programme. Face à la gauche, nous ne sommes pas si nombreux et l’heure est grave pour la France. Alors pas d’ennemis à droite !",
             "Monsieur Le Maire, les Français paient tous les jours vos trente années de vie publique. Vous vous êtes pris pour le Père Noël : vous avez arrosé le monde entier avec l’argent des Français. Maintenant, la fête est finie. Alors, ne prenez pas de grands airs et devenez un peu humble.",
             "💶 Je propose le plan le plus ambitieux pour que chaque Français puisse s’enrichir durant mon quinquennat. Découvrez mon simulateur de pouvoir d’achat pour voir combien vous gagnerez en plus tous les mois en votant pour moi. 👉 https://www.ericzemmour.fr/simulateur",
+            "Ses derniers mots ont été : « Oh mon Dieu, mes enfants ! » Charles Péguy est mort pour la France le 5 septembre 1914, en première ligne. Si nous fêtons Noël aujourd’hui dans un pays libre, nous le devons à des hommes comme lui. Écoutez comment.",
             "⚡️« Duo de choc à Saint-Tropez » : Var-Matin nous a mis en Une dimanche, Michel Sardou et moi. Pour moi, c’est surtout un honneur de l’avoir eu à mes côtés pour la dernière dédicace de ma tournée. Merci Monsieur ! ❤️",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou ! J’habite en France, il l’a chantée mieux que personne. Ma tournée s’achève donc en chantant. Merci Monsieur ! ❤️",
             "« C’est mon livre de chevet. Je l’ai lu trois fois. » Greg s’est remis à lire grâce au Casse du siècle, et c’est le plus beau compliment qu’on puisse me faire. Merci Greg, le grand lecteur ❤️",
             "🎁 On me dit que cette année, je me suis invitée sous beaucoup de sapins ! 👀 Merci à vous de m’avoir fait une petite place parmi les vôtres. Joyeux Noël à tous ! 🎄❤️ 👉 sarahknafo.fr",
             "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ? Je vous fais le calcul. ⬆️",
             "900 000 à me suivre sur Instagram, quel beau cadeau de Noël. En route vers le million. Joyeux Noël à tous ! ❤️🎄",
+            "« Il y en a assez de passer son temps à faire l’apologie de la tradition », dit Jean-Luc Mélenchon.",
             "Combien gagneriez-vous, vous, personnellement, chaque mois si l’État dépensait moins ?",
             "Quel honneur de clôturer ma tournée du Casse du siècle en présence de Michel Sardou !",
             "Que la tendresse soit partout autour de vous ces prochains jours. ❤️",
             "Chers amis, joyeux Noël ! Que l’Espérance gagne vos foyers !",
+            "De mes 7 ans à mes 33 ans, toujours Harry Potter ! ❤️🪄",
             "Vive Brigitte Bardot, LA femme française ! ❤️",
             "🚨 RÉVÉLATIONS SUR RADIO NOVA ET L’ARCOM."
           ]
