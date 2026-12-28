@@ -1769,5 +1769,33 @@
     "precision": "chiffre",
     "last_verified": "2026-12-14",
     "added": "2026-12-14"
+  },
+  {
+    "id": "attal-sante-08",
+    "theme": "sante",
+    "title": "Une réponse médicale en 48 heures pour les soins non urgents",
+    "description": "Chaque Français serait rattaché, selon son lieu de vie, à une équipe de premier recours chargée de lui trouver une réponse médicale en 48 heures pour les soins non urgents. L'objectif affiché est de 15 à 20 millions de consultations supplémentaires par an, avec notamment plus de 20 000 assistants médicaux et 3 000 docteurs juniors répartis dans les territoires manquant de médecins.",
+    "source_type": "officiel",
+    "source_title": "Une réponse médicale en 48 h pour tous (fiche mesure, programme)",
+    "source_url": "https://attalpresident.fr/programme/mesures/reponse-medicale-48-heures",
+    "source_date": "2026-11-24",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "attal-logement-06",
+    "theme": "logement",
+    "title": "Supprimer pendant deux ans l'impôt sur la plus-value à la vente d'un logement",
+    "description": "Suppression, pendant deux ans, de l'impôt sur la plus-value lors de la vente d'un logement, pour inciter les propriétaires de logements vides ou de résidences secondaires à vendre rapidement (la résidence principale est déjà exonérée).",
+    "source_type": "officiel",
+    "source_title": "Plus-value immobilière : deux ans sans impôt (fiche mesure, programme)",
+    "source_url": "https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere",
+    "source_date": "2026-12-02",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

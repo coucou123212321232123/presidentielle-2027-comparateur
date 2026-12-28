@@ -123,18 +123,18 @@
     "id": "dupont-aignan-fiscalite-04",
     "theme": "fiscalite",
     "title": "Supprimer les droits de succession sur la résidence principale",
-    "description": "Suppression des droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, doublement des plafonds d'exonération des donations et exonération de 90 % de la valeur des titres d'une entreprise transmise.",
+    "description": "Suppression des droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, relèvement de 100 000 € par enfant ou petit-enfant du plafond des donations exonérées, délai minimal entre deux donations réduit de 15 à 10 ans, et exonération de 90 % de la valeur des titres d'une entreprise transmise.",
     "source_type": "officiel",
-    "source_title": "Projet de Debout la France – Économie",
-    "source_url": "https://www.debout-la-france.fr/projet/economie-travail/",
-    "source_date": "2026-10-10",
+    "source_title": "Projet de Debout la France – Logement (et Économie)",
+    "source_url": "https://www.debout-la-france.fr/projet/logement/",
+    "source_date": "2026-12-17",
     "source_page": null,
     "precision": "chiffre",
     "indicator": {
       "key": "droits_succession",
       "value": "baisse"
     },
-    "last_verified": "2026-10-16",
+    "last_verified": "2026-12-28",
     "added": "2026-10-17"
   },
   {

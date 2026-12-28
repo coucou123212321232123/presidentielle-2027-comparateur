@@ -907,5 +907,45 @@
         "text": "8 instituts (Toluna Harris Interactive, YouGov, Ifop-Fiducial, OpinionWay, Elabe, Odoxa, Ipsos bva, Cluster17), d'après leurs notices déposées à la Commission des sondages. La moyenne ne réunit que des hypothèses comparables."
       }
     ]
+  },
+  {
+    "date": "2026-12-28",
+    "summary": "Candidats : 19 mesures ajoutées, 5 mises à jour et une note de programme actualisée (Dominique de Villepin, Raphaël Glucksmann, Édouard Philippe, Gabriel Attal, Fabien Roussel, Xavier Bertrand, David Lisnard, Nicolas Dupont-Aignan) ; aucun changement relevé pour les autres candidats.",
+    "accepted": 25,
+    "rejected": 0,
+    "changes": [
+      {
+        "candidate": "Dominique de Villepin",
+        "text": "5 mesures ajoutées et 3 mises à jour d’après le programme « Réussir à nouveau » : obligation de vote sans sanction et vote blanc reconnu ; viols jugés par des cours d’assises avec jurés ; exécution de toutes les peines ; traités liant visas et réadmissions ; enregistrement biométrique des étrangers sans titre de séjour ; droit de vote à 16 ans, référendum sur pétition et ISF précisés."
+      },
+      {
+        "candidate": "Raphaël Glucksmann",
+        "text": "3 mesures ajoutées et 1 mise à jour d’après le livret « Révolution écologique » : moratoire sur les taxes sur l’électricité ; adaptation aux chaleurs (écoles, sécurité civile) ; écologie dans la Constitution ; objectif de doublement des renouvelables d’ici 2035."
+      },
+      {
+        "candidate": "Édouard Philippe",
+        "text": "4 mesures ajoutées : formation de 14 000 médecins par an ; liberté de recrutement et d’investissement des hôpitaux ; assistant santé par IA gratuit ; fin des négociations commerciales annuelles."
+      },
+      {
+        "candidate": "Gabriel Attal",
+        "text": "2 mesures ajoutées (réponse médicale en 48 heures ; deux ans sans impôt sur la plus-value immobilière) et note du programme actualisée (livret de 74 engagements présenté le 2 décembre 2026)."
+      },
+      {
+        "candidate": "Fabien Roussel",
+        "text": "2 mesures ajoutées d’après la lettre aux PME : 60 % de la commande publique aux entreprises françaises ; prêt bonifié et fiscalité réduite pour les TPE-PME."
+      },
+      {
+        "candidate": "Xavier Bertrand",
+        "text": "2 mesures ajoutées : fin de l’anonymat permettant d’échapper à ses responsabilités en ligne ; protection du droit d’auteur face à l’IA."
+      },
+      {
+        "candidate": "David Lisnard",
+        "text": "Mesure ajoutée : faire payer les dégâts aux casseurs et aux parents des mineurs (meeting de Lyon, 13 décembre 2026)."
+      },
+      {
+        "candidate": "Nicolas Dupont-Aignan",
+        "text": "Mesure sur les successions et donations mise à jour (100 000 € par enfant, délai entre deux donations réduit de 15 à 10 ans)."
+      }
+    ]
   }
 ]

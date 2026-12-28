@@ -1370,5 +1370,33 @@
     "precision": "chiffre",
     "last_verified": "2026-12-14",
     "added": "2026-12-14"
+  },
+  {
+    "id": "roussel-economie-13",
+    "theme": "economie",
+    "title": "Garantir 60 % de la commande publique aux entreprises françaises",
+    "description": "Dans le « Pacte pour les PME, les artisans et les commerçants » qu'il propose, Fabien Roussel prévoit de garantir 60 % de la commande publique aux entreprises françaises.",
+    "source_type": "officiel",
+    "source_title": "Lettre aux PME de Fabien Roussel – « Pacte pour les PME, les artisans et les commerçants »",
+    "source_url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+    "source_date": "2026-11-19",
+    "source_page": "p. 1",
+    "precision": "chiffre",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "roussel-economie-14",
+    "theme": "economie",
+    "title": "Prêt bonifié pour les TPE-PME et fiscalité réduite pour les petites entreprises",
+    "description": "Le pacte proposé comprend un prêt bonifié à taux très bas, voire négatif, pour les TPE et PME qui investissent, embauchent et se modernisent en France, ainsi qu'une baisse de la fiscalité des petites entreprises et une hausse pour les multinationales et les gros actionnaires.",
+    "source_type": "officiel",
+    "source_title": "Lettre aux PME de Fabien Roussel – « Pacte pour les PME, les artisans et les commerçants »",
+    "source_url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+    "source_date": "2026-11-19",
+    "source_page": "p. 1",
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

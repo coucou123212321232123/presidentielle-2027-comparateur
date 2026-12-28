@@ -359,19 +359,19 @@
   {
     "id": "glucksmann-energie-02",
     "theme": "energie",
-    "title": "Plan d'investissement pluriannuel dans les renouvelables",
-    "description": "Lancer un plan d'investissement pluriannuel dans toutes les énergies renouvelables, décliné en plans régionaux selon les ressources des territoires, et investir dans les réseaux et le stockage.",
+    "title": "Contrats État-régions pour au moins doubler les renouvelables d'ici 2035",
+    "description": "Proposer aux régions un contrat avec l'État pour produire l'énergie au plus près des territoires, en concertation avec les habitants, et au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable ; favoriser l'autoconsommation.",
     "source_type": "officiel",
-    "source_title": "Place publique – « Notre vision pour la France. Acte I » (projet du parti)",
-    "source_url": "https://place-publique.eu/document/3Ari5O0s5O1L4iK1uyUhI0/pp-acte-un.pdf#page=17",
-    "source_date": "2025-06-23",
-    "source_page": "p. 17",
-    "precision": "orientation_generale",
+    "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+    "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=15",
+    "source_date": "2026-11-09",
+    "source_page": "p. 15",
+    "precision": "chiffre",
     "indicator": {
       "key": "renouvelables",
       "value": "developpement"
     },
-    "last_verified": "2026-10-16",
+    "last_verified": "2026-12-28",
     "added": "2026-10-15"
   },
   {
@@ -1695,5 +1695,52 @@
     "precision": "chiffre",
     "last_verified": "2026-11-16",
     "added": "2026-11-16"
+  },
+  {
+    "id": "glucksmann-energie-06",
+    "theme": "energie",
+    "title": "Moratoire sur les taxes sur l'électricité et prix plafonné à l'inflation",
+    "description": "Moratoire sur les hausses de taxes sur l'électricité et garantie que son prix n'augmente pas plus vite que l'inflation, avec davantage d'heures creuses en journée pour les consommateurs et les TPE au tarif réglementé.",
+    "source_type": "officiel",
+    "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+    "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=16",
+    "source_date": "2026-11-09",
+    "source_page": "p. 16",
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "glucksmann-ecologie-09",
+    "theme": "ecologie",
+    "title": "Adaptation aux chaleurs : écoles rénovées et 1 Md€ pour la sécurité civile",
+    "description": "Plan national d'accès à la fraîcheur en été (ombrage urbain, refuges climatiques, toitures fraîches, gratuité des piscines, location de climatiseurs d'urgence en canicule), objectif de rénovation de 4 000 écoles primaires chaque année et de plus de 2 800 collèges et lycées, et 1 Md€ d'investissement dans la sécurité civile dès juin 2027, avec un fonds d'indemnisation avançant le paiement des dommages aux sinistrés.",
+    "source_type": "officiel",
+    "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+    "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=18",
+    "source_date": "2026-11-09",
+    "source_page": "p. 18",
+    "precision": "chiffre",
+    "cost": {
+      "label": "1 Md€ d'investissement dans la sécurité civile dès juin 2027",
+      "source_label": "Livret « Révolution écologique », p. 18",
+      "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=18"
+    },
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "glucksmann-institutions-07",
+    "theme": "institutions",
+    "title": "Inscrire l'écologie dans la Constitution",
+    "description": "L'habitabilité de la planète deviendrait une valeur juridique cardinale inscrite dans la Constitution, au même titre que l'égalité ou la liberté.",
+    "source_type": "officiel",
+    "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+    "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=19",
+    "source_date": "2026-11-09",
+    "source_page": "p. 19",
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

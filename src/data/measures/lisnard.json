@@ -1572,5 +1572,19 @@
     "precision": "chiffre",
     "last_verified": "2026-12-07",
     "added": "2026-12-07"
+  },
+  {
+    "id": "lisnard-securite-08",
+    "theme": "securite",
+    "title": "Faire payer les dégâts aux casseurs et aux parents des mineurs",
+    "description": "Les casseurs assumeraient financièrement les dégâts, de même que leurs parents lorsqu'ils sont mineurs.",
+    "source_type": "declaration",
+    "source_title": "Présidentielle : après « L'Heure de vérité », Lisnard compte ses troupes à Lyon (meeting du 13 décembre)",
+    "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/",
+    "source_date": "2026-12-13",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

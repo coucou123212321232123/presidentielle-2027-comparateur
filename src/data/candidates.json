@@ -298,7 +298,7 @@
       "format": "page_web",
       "published_date": null,
       "status": "partiel",
-      "note": "Le site de campagne présente quatre « chantiers capitaux » (école, travail et salaires, frontières, IA) et deux « dettes à résorber » (dette de l’État, dette écologique), pages non datées ; les autres propositions sont détaillées au fil des actualités de campagne, dont une liste récapitulative publiée après le meeting de Lyon (11 octobre 2026). Deux documents PDF de campagne existent : le discours européen de Reims (17 septembre 2026) et une lettre aux Français sur les finances publiques (octobre 2026). Le parti Renaissance, dont il est secrétaire général, a publié en 2025 deux recueils de conventions thématiques (régalien ; économie et climat). Pas de programme complet en document unique au 16 octobre 2026.",
+      "note": "Le site de campagne présente le programme sur attalpresident.fr/programme, avec des fiches par mesure. Un livret programme « Prenons un temps d'avance » de 74 engagements a été présenté le 2 décembre 2026 (aucun lien PDF repéré sur la page consultée). S'y ajoutent le discours européen de Reims, la lettre aux Français sur les finances publiques et les recueils de conventions de Renaissance (2025).",
       "thematic_links": [
         {
           "theme": "education",
@@ -443,7 +443,7 @@
         "url": "https://doc.parti.re/conventions/Restitution-Regalien-Une-Republique-ferme-une-France-apaisee.pdf"
       }
     ],
-    "last_verified": "2026-11-23",
+    "last_verified": "2026-12-28",
     "color": "#D97706"
   },
   {

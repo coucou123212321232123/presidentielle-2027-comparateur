@@ -493,5 +493,33 @@
     "precision": "precis",
     "last_verified": "2026-10-16",
     "added": "2026-10-17"
+  },
+  {
+    "id": "bertrand-numerique-01",
+    "theme": "numerique",
+    "title": "Mettre fin à l'anonymat permettant d'échapper à ses responsabilités en ligne",
+    "description": "Il défend la fin de l'anonymat qui permet de menacer, d'insulter ou de diffuser la haine sans être inquiété, l'expression sous pseudonyme restant possible ; il estime aussi que les règles imposées aux plateformes doivent être fixées par la démocratie.",
+    "source_type": "declaration",
+    "source_title": "Réseaux sociaux : fin de l'anonymat et protection des mineurs (texte LinkedIn repris par Nous France)",
+    "source_url": "https://www.nousfrance.fr/2026/10/xavier-bertrand-reseaux-sociaux-anonymat/",
+    "source_date": "2026-10-23",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "bertrand-culture-04",
+    "theme": "culture",
+    "title": "Protéger le droit d'auteur face à l'IA",
+    "description": "Soutien à la proposition de loi de Laure Darcos sur le droit d'auteur et la rémunération de la création, initiative à porter au niveau européen, et alliance internationale pour la souveraineté culturelle avec des partenaires européens, le Canada et l'Australie.",
+    "source_type": "declaration",
+    "source_title": "Culture et intelligence artificielle : protéger le droit d'auteur (texte LinkedIn repris par Nous France)",
+    "source_url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-culture-ia-droit-auteur/",
+    "source_date": "2026-11-07",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

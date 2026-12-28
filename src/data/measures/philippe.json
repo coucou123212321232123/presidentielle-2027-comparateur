@@ -1543,5 +1543,61 @@
     "precision": "chiffre",
     "last_verified": "2026-12-14",
     "added": "2026-12-14"
+  },
+  {
+    "id": "philippe-sante-07",
+    "theme": "sante",
+    "title": "Former 14 000 médecins par an et renforcer les effectifs soignants",
+    "description": "Former 14 000 médecins par an, recruter 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, soit un renfort annoncé de 44 000 professionnels de santé.",
+    "source_type": "officiel",
+    "source_title": "À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé",
+    "source_url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+    "source_date": "2026-11-26",
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "philippe-sante-08",
+    "theme": "sante",
+    "title": "Hôpitaux libres de recruter et d'investir, résultats publiés",
+    "description": "Donner aux hôpitaux la liberté de recruter et d'investir, et publier les résultats de chaque hôpital, notamment les temps d'attente aux urgences.",
+    "source_type": "officiel",
+    "source_title": "À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé",
+    "source_url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+    "source_date": "2026-11-26",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "philippe-sante-09",
+    "theme": "sante",
+    "title": "Un assistant santé par IA gratuit pour chaque Français",
+    "description": "Proposer à chaque Français un assistant santé fondé sur l'intelligence artificielle, gratuit, souverain et hébergé en France.",
+    "source_type": "officiel",
+    "source_title": "À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé",
+    "source_url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+    "source_date": "2026-11-26",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "philippe-agriculture-05",
+    "theme": "agriculture",
+    "title": "Mettre fin aux négociations commerciales annuelles",
+    "description": "Pour accompagner les viticulteurs, mettre fin aux négociations commerciales annuelles, dans un « choc de compétitivité » qui comprend aussi l'absence de surtransposition et d'interdiction sans solution.",
+    "source_type": "officiel",
+    "source_title": "En Alsace, Édouard Philippe à la rencontre de ceux qui font vivre les territoires",
+    "source_url": "https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires",
+    "source_date": "2026-12-22",
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

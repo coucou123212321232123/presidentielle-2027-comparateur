@@ -441,19 +441,19 @@
   {
     "id": "villepin-institutions-03",
     "theme": "institutions",
-    "title": "Référendum d'initiative citoyenne préparé par une convention permanente",
-    "description": "Création d'un référendum d'initiative citoyenne inscrit dans un processus législatif encadré et préparé par une convention citoyenne permanente.",
+    "title": "Référendum citoyen sur pétition, précédé d'au moins un an de délibération",
+    "description": "Une pétition signée par une proportion significative d'électeurs et validée par le Conseil constitutionnel permettrait un référendum dans le champ de l'article 11, hors révision constitutionnelle, après au moins un an comprenant rapport d'experts, convention citoyenne, conférence sociale et débat parlementaire.",
     "source_type": "officiel",
-    "source_title": "Le moment français – discours à la Sorbonne (La France humaniste)",
-    "source_url": "https://lafrancehumaniste.fr/articles/le-moment-francais-sorbonne.html",
-    "source_date": "2026-03-27",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 074)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+    "source_date": null,
     "source_page": null,
     "precision": "precis",
     "indicator": {
       "key": "ric",
       "value": "oui"
     },
-    "last_verified": "2026-10-15",
+    "last_verified": "2026-12-28",
     "added": "2026-10-15"
   },
   {
@@ -729,11 +729,11 @@
   {
     "id": "villepin-fiscalite-04",
     "theme": "fiscalite",
-    "title": "Impôt unique sur le patrimoine à partir de 2,2 M€",
-    "description": "Création d’un impôt unique sur le patrimoine, fortement progressif, à partir de 2,2 M€ (visant le 1 % le plus fortuné), présenté comme frappant le patrimoine inactif plutôt que l’investissement entrepreneurial.",
+    "title": "Impôt unique sur le patrimoine et rétablissement de l'ISF",
+    "description": "Rétablissement de l'impôt sur la fortune, selon un barème proche de celui de 2016, dans le cadre d'un impôt unique sur le patrimoine visant les 1 % les plus riches ; les biens professionnels nécessaires à l'activité seraient exonérés.",
     "source_type": "officiel",
-    "source_title": "La France humaniste – « Projet économique : 20 propositions pour 2027 » (Projet France 2027)",
-    "source_url": "https://lafrancehumaniste.fr/programme/economie.html",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 010)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
     "source_date": null,
     "source_page": null,
     "precision": "chiffre",
@@ -741,7 +741,7 @@
       "key": "isf",
       "value": "retablissement"
     },
-    "last_verified": "2026-10-16",
+    "last_verified": "2026-12-28",
     "added": "2026-10-17"
   },
   {
@@ -967,15 +967,15 @@
   {
     "id": "villepin-institutions-05",
     "theme": "institutions",
-    "title": "Débat sur le vote à 16 ans et Convention citoyenne de la jeunesse",
-    "description": "Proposition d’ouvrir le débat sur l’abaissement du droit de vote à 16 ans et d’envisager une Convention citoyenne de la jeunesse, en réponse au mouvement lycéen de l’automne 2026.",
+    "title": "Droit de vote à 16 ans",
+    "description": "Abaissement du droit de vote à 16 ans, accompagné d'un temps d'apprentissage civique ; les électeurs de 16 à 18 ans voteraient dans leur établissement scolaire.",
     "source_type": "officiel",
-    "source_title": "« Prenons au sérieux ce que nous dit la jeunesse de France », chronique de Dominique de Villepin (site de La France humaniste)",
-    "source_url": "https://lafrancehumaniste.fr/articles/prenons-au-serieux-ce-que-dit-la-jeunesse-de-france.html",
-    "source_date": "2026-10-02",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 075)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+    "source_date": null,
     "source_page": null,
-    "precision": "orientation_generale",
-    "last_verified": "2026-10-16",
+    "precision": "chiffre",
+    "last_verified": "2026-12-28",
     "added": "2026-10-17"
   },
   {
@@ -1206,5 +1206,75 @@
     "precision": "chiffre",
     "last_verified": "2026-11-23",
     "added": "2026-11-23"
+  },
+  {
+    "id": "villepin-institutions-07",
+    "theme": "institutions",
+    "title": "Principe de l'obligation de vote, sans sanction, et vote blanc reconnu",
+    "description": "Formulation du principe de l'obligation de vote, sans sanction ; le vote blanc serait reconnu et comptabilisé et, s'il atteignait 50 %, une nouvelle élection devrait être organisée.",
+    "source_type": "officiel",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 076)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+    "source_date": null,
+    "source_page": null,
+    "precision": "chiffre",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "villepin-securite-05",
+    "theme": "securite",
+    "title": "Affaires de viols jugées par des cours d'assises avec jurés",
+    "description": "Réattribution des affaires de viols aux cours d'assises comprenant des jurés populaires.",
+    "source_type": "officiel",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 021)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "villepin-securite-06",
+    "theme": "securite",
+    "title": "Exécution de toutes les peines et incarcérations courtes",
+    "description": "Systématiser les incarcérations courtes dans des centres à sécurité réduite, ouvrir davantage de places de semi-liberté et développer le bracelet électronique en complément, avec l'objectif qu'aucune peine ne reste inexécutée.",
+    "source_type": "officiel",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 028)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "villepin-immigration-02",
+    "theme": "immigration",
+    "title": "Traités liant visas et laissez-passer consulaires pour les réadmissions",
+    "description": "Conclure avec les pays d'origine des traités bilatéraux liant visas et laissez-passer consulaires pour augmenter les réadmissions des personnes sous OQTF, avec priorité à l'expulsion de celles considérées comme troublant l'ordre public et une aide à l'investissement local pour les départs volontaires.",
+    "source_type": "officiel",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 053)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
+  },
+  {
+    "id": "villepin-immigration-03",
+    "theme": "immigration",
+    "title": "Enregistrement biométrique obligatoire des étrangers sans titre de séjour",
+    "description": "Création d'un statut d'enregistrement biométrique obligatoire pour les étrangers présents sans titre de séjour, afin de les connaître et de les accompagner.",
+    "source_type": "officiel",
+    "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 055)",
+    "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+    "source_date": null,
+    "source_page": null,
+    "precision": "precis",
+    "last_verified": "2026-12-28",
+    "added": "2026-12-28"
   }
 ]

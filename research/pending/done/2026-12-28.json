@@ -1,0 +1,672 @@
+{
+  "date": "2026-12-28",
+  "routine": "candidats",
+  "signalements": [],
+  "journal": {
+    "arthaud": "Pages LO et site de campagne (actualité sociale, éditorial, portrait France Inter) et une recherche web : aucune proposition nouvelle ni changement de statut repéré.",
+    "attal": "Site de campagne (actualités) examiné et fiches mesures santé et logement ouvertes : deux mesures reportées à ajouter (la rétention, 3 000 places, est déjà en base) et note de programme à actualiser (livret de 74 engagements) ; la recherche web n'a rien montré de nouveau.",
+    "bertrand": "Nouvelles pages de nousfrance.fr consultées (reprises de textes d'octobre à décembre) : deux positions absentes de la base ; aucune déclaration officielle de candidature trouvée.",
+    "dupont-aignan": "Actualités du site et page Logement examinées : mise à jour de fiscalite-04 ; aucun changement de statut repéré.",
+    "glucksmann": "Pages vie chère, souveraineté et adaptation du volet écologique et livret PDF examinés : une mise à jour et trois ajouts ; recherche web sans autre nouveauté exploitable.",
+    "le-pen": "Aucun changement : pas de page modifiée suivie et la recherche d'actualité ne fait ressortir aucune nouveauté depuis le 21 décembre.",
+    "lisnard": "Pages modifiées limitées à des événements ; l'article LCP du 14 décembre (récapitulatif et meeting de Lyon) donne une mesure recoupée (casseurs), le reste étant déjà présent ou de source unique.",
+    "melenchon": "Aucun changement : seules des réunions publiques en nouvelles pages, rien de programmatique repéré dans la recherche.",
+    "philippe": "Trois mesures santé (Institut Curie, 26 nov.) et une mesure viticole (Alsace, 22 déc.) à ajouter ; les annonces du Nord (19 déc.) sont déjà présentes.",
+    "retailleau": "Nouvelles pages de republicains.fr constituées de vidéos sans texte exploitable ; aucune proposition nouvelle repérée, directeur de campagne à confirmer.",
+    "roussel": "BFM du 20/12 (budget) sans mesure nouvelle dans les passages ajoutés ; lettres PME et retraités, tracts et Plan climat Empreinte2050 v2 (26/12) repérés ; 2 mesures proposées.",
+    "ruffin": "Aucun changement : pas de page modifiée et la recherche n'a rien donné de daté depuis le 21/12.",
+    "tondelier": "Aucun changement : pages du programme modifiées sans passage ajouté ; le retrait du 13/12 figure déjà dans src/data/changelog.json (fiche archivée).",
+    "villepin": "Report du programme à 258 propositions traité en partie (chapitres 1, 3, 6, 8) : 8 propositions ; aucune actualité trouvée depuis le 21/12.",
+    "zemmour": "Tracts modifiés sans passage ajouté, actualités du parti sans nouvelle mesure de programme relevée ; simulateur de pouvoir d'achat consulté, sans montants affichés."
+  },
+  "new_candidacies": [],
+  "reported": [
+    "attal : 224 fiches sous /programme/mesures/ et livret de 74 engagements — inventaire systématique à faire",
+    "glucksmann : Pass Mobilité Durable Jeunes à 1 €/jour et 5 000 lignes de covoiturage d'ici 2035 ; retrait d'EDF, Framatome et Orano des partenariats avec Rosatom ; page revolution-equitable non examinée",
+    "bertrand : santé (10/12) — économies d'organisation réinvesties intégralement dans la santé (complément possible de sante-02)",
+    "retailleau : Franck Robine dirige la campagne selon Acteurs publics (13 nov. 2026, ouvert) https://acteurspublics.fr/articles/campagne-presidentielle-les-hauts-fonctionnaires-engages-dans-les-ecuries-sous-vigilance-deontologique/ ; absent de key_people ; seconde source non ouverte (La Gazette bloquée).",
+    "lisnard : LCP (14 déc., source unique, https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793) cite prestations non contributives après 10 ans de résidence (lisnard-immigration-05 indique au moins 5 ans), retrait du titre de séjour après 6 mois de chômage, asile réservé aux « combattants de la liberté », suppression des droits de succession et de donation du vivant (à comparer à fiscalite-04), suppression de la part État de l'accise sur l'électricité, plan contre les violences faites aux enfants, santé psychique des 15-25 ans.",
+    "lisnard : subsidiarité dans la Constitution et lutte contre l'incivisme comme grande cause nationale (LCP uniquement, 13 et 14 déc.).",
+    "philippe : propos santé du grand oral du 7 décembre (report) non traités.",
+    "philippe : Super-Dutreil pour la transmission des exploitations et nouveaux cépages (page Alsace) non proposés séparément.",
+    "retailleau : vidéos de décembre (bureaucratie 4 déc., 30 minutes de travail en plus par jour 2 déc.) non visionnables.",
+    "Roussel : Plan climat Empreinte2050 version 2 (https://www.pcf.fr/posts/2RgRphQH92jU9ahGU0KTSt/plan-climat-empreinte-2050-version-2-les-documents, 26/12 ; résumé, document de 200 p., annexe) : PDF non localisés, à lire (thematic_links à mettre à jour éventuellement)",
+    "Roussel : Pacte pour les seniors (lettre aux retraités), en partie recoupé par la base ; meeting d'Avion (6/12) : aucun compte rendu de propositions trouvé",
+    "Zemmour : https://www.ericzemmour.fr/simulateur mentionne une baisse des taxes sur l'électricité (sans montant ni date), non trouvée dans la base",
+    "Villepin : reste du programme (dont 018 magistrats et juges de paix, 054 spécialisation de la moitié des CRA, chapitres non ouverts)",
+    "Villepin : mesures en base sourcées sur des articles antérieurs (retraites notamment) à recouper avec le programme"
+  ],
+  "proposals": [
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "theme": "sante",
+        "title": "Une réponse médicale en 48 heures pour les soins non urgents",
+        "description": "Chaque Français serait rattaché, selon son lieu de vie, à une équipe de premier recours chargée de lui trouver une réponse médicale en 48 heures pour les soins non urgents. L'objectif affiché est de 15 à 20 millions de consultations supplémentaires par an, avec notamment plus de 20 000 assistants médicaux et 3 000 docteurs juniors répartis dans les territoires manquant de médecins.",
+        "source_type": "officiel",
+        "source_title": "Une réponse médicale en 48 h pour tous (fiche mesure, programme)",
+        "source_url": "https://attalpresident.fr/programme/mesures/reponse-medicale-48-heures",
+        "source_date": "2026-11-24",
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/reponse-medicale-48-heures",
+          "excerpt": "une réponse médicale en 48 heures pour les soins non urgents"
+        }
+      ],
+      "reason": "Mesure du programme absente de la base (report).",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "attal",
+      "kind": "add_measure",
+      "data": {
+        "theme": "logement",
+        "title": "Supprimer pendant deux ans l'impôt sur la plus-value à la vente d'un logement",
+        "description": "Suppression, pendant deux ans, de l'impôt sur la plus-value lors de la vente d'un logement, pour inciter les propriétaires de logements vides ou de résidences secondaires à vendre rapidement (la résidence principale est déjà exonérée).",
+        "source_type": "officiel",
+        "source_title": "Plus-value immobilière : deux ans sans impôt (fiche mesure, programme)",
+        "source_url": "https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere",
+        "source_date": "2026-12-02",
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/programme/mesures/deux-ans-sans-impot-plus-value-immobiliere",
+          "excerpt": "supprimer pendant deux ans l'impôt sur la plus-value"
+        }
+      ],
+      "reason": "Mesure du programme absente de la base (report).",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "attal",
+      "kind": "update_program",
+      "data": {
+        "note": "Le site de campagne présente le programme sur attalpresident.fr/programme, avec des fiches par mesure. Un livret programme « Prenons un temps d'avance » de 74 engagements a été présenté le 2 décembre 2026 (aucun lien PDF repéré sur la page consultée). S'y ajoutent le discours européen de Reims, la lettre aux Français sur les finances publiques et les recueils de conventions de Renaissance (2025)."
+      },
+      "evidence": [
+        {
+          "url": "https://attalpresident.fr/actualites/livret-74-engagements-gabriel-attal",
+          "excerpt": "Livret programme « Prenons un temps d'avance », 74 engagements"
+        }
+      ],
+      "reason": "La note actuelle indique encore l'absence de programme complet au 16/10. À vérifier : status et thematic_links.",
+      "decision": "acceptee",
+      "motif": "Note confirmée par la page du 2 déc. 2026 (livret 74 engagements, aucun PDF lié)."
+    },
+    {
+      "candidate": "dupont-aignan",
+      "kind": "update_measure",
+      "data": {
+        "id": "dupont-aignan-fiscalite-04",
+        "description": "Suppression des droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, relèvement de 100 000 € par enfant ou petit-enfant du plafond des donations exonérées, délai minimal entre deux donations réduit de 15 à 10 ans, et exonération de 90 % de la valeur des titres d'une entreprise transmise.",
+        "source_title": "Projet de Debout la France – Logement (et Économie)",
+        "source_url": "https://www.debout-la-france.fr/projet/logement/",
+        "source_date": "2026-12-03"
+      },
+      "evidence": [
+        {
+          "url": "https://www.debout-la-france.fr/projet/logement/",
+          "excerpt": "100 000 euros supplémentaires par enfant ou petit-enfant"
+        }
+      ],
+      "reason": "La page Logement chiffre le relèvement et le délai. Les terres agricoles et les titres d'entreprise viennent de la page Économie (https://www.debout-la-france.fr/projet/economie-travail/), non rouverte aujourd'hui.",
+      "decision": "acceptee",
+      "motif": "Accepté avec correction : date 2026-12-03 non vérifiable, remplacée par la dateModified de la page (2026-12-17) ; éléments Économie vérifiés sur /projet/economie-travail/.",
+      "data_corrigee": {
+        "id": "dupont-aignan-fiscalite-04",
+        "description": "Suppression des droits de succession sur la résidence principale et sur les 100 premiers hectares de terres agricoles, relèvement de 100 000 € par enfant ou petit-enfant du plafond des donations exonérées, délai minimal entre deux donations réduit de 15 à 10 ans, et exonération de 90 % de la valeur des titres d'une entreprise transmise.",
+        "source_title": "Projet de Debout la France – Logement (et Économie)",
+        "source_url": "https://www.debout-la-france.fr/projet/logement/",
+        "source_date": "2026-12-17"
+      }
+    },
+    {
+      "candidate": "glucksmann",
+      "kind": "update_measure",
+      "data": {
+        "id": "glucksmann-energie-02",
+        "description": "Lancer un plan d'investissement dans les énergies renouvelables avec des contrats entre l'État et les régions, pour au moins doubler d'ici 2035 les capacités installées de production renouvelable, favoriser l'autoconsommation et investir dans les réseaux et le stockage.",
+        "source_type": "officiel",
+        "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+        "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=15",
+        "source_date": "2026-11-09",
+        "source_page": "p. 15",
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+          "excerpt": "au moins doubler, d'ici 2035"
+        }
+      ],
+      "reason": "Objectif chiffré nouveau par rapport à l'Acte I ; la mention réseaux/stockage vient de la mesure existante.",
+      "decision": "acceptee",
+      "motif": "Accepté avec correction : « plan d'investissement » et « réseaux et stockage » absents de la p. 15 du livret cité ; titre et description alignés sur la source.",
+      "data_corrigee": {
+        "id": "glucksmann-energie-02",
+        "description": "Proposer aux régions un contrat avec l'État pour produire l'énergie au plus près des territoires, en concertation avec les habitants, et au moins doubler d'ici 2035 les capacités installées de production d'énergie renouvelable ; favoriser l'autoconsommation.",
+        "source_type": "officiel",
+        "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+        "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=15",
+        "source_date": "2026-11-09",
+        "source_page": "p. 15",
+        "precision": "chiffre",
+        "title": "Contrats État-régions pour au moins doubler les renouvelables d'ici 2035"
+      }
+    },
+    {
+      "candidate": "glucksmann",
+      "kind": "add_measure",
+      "data": {
+        "theme": "energie",
+        "title": "Moratoire sur les taxes sur l'électricité et prix plafonné à l'inflation",
+        "description": "Moratoire sur les hausses de taxes sur l'électricité et garantie que son prix n'augmente pas plus vite que l'inflation, avec davantage d'heures creuses en journée pour les consommateurs et les TPE au tarif réglementé.",
+        "source_type": "officiel",
+        "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+        "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=16",
+        "source_date": "2026-11-09",
+        "source_page": "p. 16",
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/souverainete/",
+          "excerpt": "son prix n'augmente pas plus vite que l'inflation"
+        }
+      ],
+      "reason": "Engagement absent de energie-03.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "glucksmann",
+      "kind": "add_measure",
+      "data": {
+        "theme": "ecologie",
+        "title": "Adaptation aux chaleurs : écoles rénovées et 1 Md€ pour la sécurité civile",
+        "description": "Plan national d'accès à la fraîcheur en été (ombrage, refuges climatiques, gratuité des piscines, location de climatiseurs d'urgence en canicule), objectif de rénovation de 4 000 écoles primaires et plus de 2 800 collèges et lycées par an, et 1 Md€ d'investissement dans la sécurité civile dès juin 2027, avec un fonds d'indemnisation avançant le paiement des dommages aux sinistrés.",
+        "source_type": "officiel",
+        "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+        "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=18",
+        "source_date": "2026-11-09",
+        "source_page": "p. 17-19",
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/adaptation/",
+          "excerpt": "1 Md € d'investissement, dès juin 2027, à la sécurité civile"
+        }
+      ],
+      "reason": "Page du programme non encore exploitée.",
+      "decision": "acceptee",
+      "motif": "Accepté avec correction : tout le contenu est p. 18 ; « par an » ne porte que sur les écoles primaires dans la source ; montant annoncé ajouté en cost.",
+      "data_corrigee": {
+        "theme": "ecologie",
+        "title": "Adaptation aux chaleurs : écoles rénovées et 1 Md€ pour la sécurité civile",
+        "description": "Plan national d'accès à la fraîcheur en été (ombrage urbain, refuges climatiques, toitures fraîches, gratuité des piscines, location de climatiseurs d'urgence en canicule), objectif de rénovation de 4 000 écoles primaires chaque année et de plus de 2 800 collèges et lycées, et 1 Md€ d'investissement dans la sécurité civile dès juin 2027, avec un fonds d'indemnisation avançant le paiement des dommages aux sinistrés.",
+        "source_type": "officiel",
+        "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+        "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=18",
+        "source_date": "2026-11-09",
+        "source_page": "p. 18",
+        "precision": "chiffre",
+        "cost": {
+          "label": "1 Md€ d'investissement dans la sécurité civile dès juin 2027",
+          "source_label": "Livret « Révolution écologique », p. 18",
+          "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=18"
+        }
+      }
+    },
+    {
+      "candidate": "glucksmann",
+      "kind": "add_measure",
+      "data": {
+        "theme": "institutions",
+        "title": "Inscrire l'écologie dans la Constitution",
+        "description": "L'habitabilité de la planète deviendrait une valeur juridique cardinale inscrite dans la Constitution, au même titre que l'égalité ou la liberté.",
+        "source_type": "officiel",
+        "source_title": "Livret « Révolution écologique » (Glucksmann et Jadot), partie 1",
+        "source_url": "https://glucks2027.fr/wp-content/uploads/2026/11/livret_progr_revolution_ecologique_2027.pdf#page=19",
+        "source_date": "2026-11-09",
+        "source_page": "p. 19",
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://glucks2027.fr/revolution-ecologique/adaptation/",
+          "excerpt": "L'écologie inscrite dans la Constitution"
+        }
+      ],
+      "reason": "Engagement absent de la base.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "bertrand",
+      "kind": "add_measure",
+      "data": {
+        "theme": "numerique",
+        "title": "Mettre fin à l'anonymat permettant d'échapper à ses responsabilités en ligne",
+        "description": "Il défend la fin de l'anonymat qui permet de menacer, d'insulter ou de diffuser la haine sans être inquiété, l'expression sous pseudonyme restant possible ; il estime aussi que les règles imposées aux plateformes doivent être fixées par la démocratie.",
+        "source_type": "declaration",
+        "source_title": "Réseaux sociaux : fin de l'anonymat et protection des mineurs (texte LinkedIn repris par Nous France)",
+        "source_url": "https://www.nousfrance.fr/2026/10/xavier-bertrand-reseaux-sociaux-anonymat/",
+        "source_date": "2026-10-23",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nousfrance.fr/2026/10/xavier-bertrand-reseaux-sociaux-anonymat/",
+          "excerpt": "je défends la fin de l'anonymat"
+        }
+      ],
+      "reason": "Prise de position sur le site officiel, absente de la base.",
+      "decision": "acceptee",
+      "motif": "Texte du candidat (LinkedIn) publié sur le site officiel Nous France ; conforme."
+    },
+    {
+      "candidate": "bertrand",
+      "kind": "add_measure",
+      "data": {
+        "theme": "culture",
+        "title": "Protéger le droit d'auteur face à l'IA",
+        "description": "Soutien à la proposition de loi de Laure Darcos sur le droit d'auteur et la rémunération de la création, initiative à porter au niveau européen, et alliance internationale pour la souveraineté culturelle avec des partenaires européens, le Canada et l'Australie.",
+        "source_type": "declaration",
+        "source_title": "Culture et intelligence artificielle : protéger le droit d'auteur (texte LinkedIn repris par Nous France)",
+        "source_url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-culture-ia-droit-auteur/",
+        "source_date": "2026-11-07",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.nousfrance.fr/2026/11/xavier-bertrand-culture-ia-droit-auteur/",
+          "excerpt": "Je soutiens donc pleinement la proposition de loi portée par Laure Darcos"
+        }
+      ],
+      "reason": "Prise de position absente de la base.",
+      "decision": "acceptee",
+      "motif": "Texte du candidat sur le site officiel Nous France ; conforme."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "theme": "sante",
+        "title": "Former 14 000 médecins par an et renforcer les effectifs soignants",
+        "description": "Former 14 000 médecins par an, recruter 20 000 assistants médicaux et 10 000 infirmiers en pratique avancée, soit un renfort annoncé de 44 000 professionnels de santé.",
+        "source_type": "officiel",
+        "source_title": "À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé",
+        "source_url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+        "source_date": "2026-11-26",
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+          "excerpt": "44 000 professionnels de santé en renfort"
+        }
+      ],
+      "reason": "Une des cinq mesures santé, chiffres absents des mesures existantes.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "theme": "sante",
+        "title": "Hôpitaux libres de recruter et d'investir, résultats publiés",
+        "description": "Donner aux hôpitaux la liberté de recruter et d'investir, et publier les résultats de chaque hôpital, notamment les temps d'attente aux urgences.",
+        "source_type": "officiel",
+        "source_title": "À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé",
+        "source_url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+        "source_date": "2026-11-26",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+          "excerpt": "donner aux hôpitaux la liberté de recruter et d’investir"
+        }
+      ],
+      "reason": "Mesure absente.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "theme": "sante",
+        "title": "Un assistant santé par IA gratuit pour chaque Français",
+        "description": "Proposer à chaque Français un assistant santé fondé sur l'intelligence artificielle, gratuit, souverain et hébergé en France.",
+        "source_type": "officiel",
+        "source_title": "À l’Institut Curie, Édouard Philippe présente ses mesures pour la santé",
+        "source_url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+        "source_date": "2026-11-26",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/a-linstitut-curie-edouard-philippe-presente-ses-cinq-mesures-phares-pour-la-sante",
+          "excerpt": "Un assistant santé IA pour chaque Français."
+        }
+      ],
+      "reason": "Mesure absente.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "philippe",
+      "kind": "add_measure",
+      "data": {
+        "theme": "agriculture",
+        "title": "Mettre fin aux négociations commerciales annuelles",
+        "description": "Pour accompagner les viticulteurs, mettre fin aux négociations commerciales annuelles, dans un « choc de compétitivité » qui comprend aussi l'absence de surtransposition et d'interdiction sans solution.",
+        "source_type": "officiel",
+        "source_title": "En Alsace, Édouard Philippe à la rencontre de ceux qui font vivre les territoires",
+        "source_url": "https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires",
+        "source_date": "2026-12-22",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.edouardphilippe.fr/actualites/en-alsace-edouard-philippe-a-la-rencontre-de-ceux-qui-font-vivre-les-territoires",
+          "excerpt": "la fin des négociations commerciales annuelles"
+        }
+      ],
+      "reason": "Proposition nouvelle (22 déc.) ; la non-surtransposition existe déjà (agriculture-01).",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "lisnard",
+      "kind": "add_measure",
+      "data": {
+        "theme": "securite",
+        "title": "Faire payer les dégâts aux casseurs et aux parents des mineurs",
+        "description": "Les casseurs assumeraient financièrement les dégâts, de même que leurs parents lorsqu'ils sont mineurs.",
+        "source_type": "declaration",
+        "source_title": "Présidentielle : après « L'Heure de vérité », Lisnard compte ses troupes à Lyon (meeting du 13 décembre)",
+        "source_url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/",
+        "source_date": "2026-12-13",
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/13/presidentielle-apres-lheure-de-verite-lisnard-compte-ses-troupes-a-lyon-Y5EA5Y5CGNF6JK2Y6PAHTPIBC4/",
+          "excerpt": "ce sont les casseurs et leurs parents s'ils sont mineurs"
+        },
+        {
+          "url": "https://lcp.fr/actualites/presidentielle-2027-retraites-immigration-sante-que-propose-david-lisnard-446793",
+          "excerpt": "Faire payer les dégâts aux casseurs"
+        }
+      ],
+      "reason": "Deux médias. Recoupe en partie lisnard-famille-02 (mineurs délinquants) : à arbitrer.",
+      "decision": "acceptee",
+      "motif": "AFP (dhnet) et LCP concordants ; distinct de lisnard-famille-02 (vise aussi les casseurs majeurs)."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "theme": "economie",
+        "title": "Garantir 60 % de la commande publique aux entreprises françaises",
+        "description": "Dans le « Pacte pour les PME, les artisans et les commerçants » qu'il propose, Fabien Roussel prévoit de garantir 60 % de la commande publique aux entreprises françaises.",
+        "source_type": "officiel",
+        "source_title": "Lettre aux PME de Fabien Roussel – « Pacte pour les PME, les artisans et les commerçants »",
+        "source_url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+        "source_date": "2026-11-19",
+        "source_page": "p. 1",
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+          "excerpt": "Garantir 60% de la commande publique aux entreprises françaises"
+        }
+      ],
+      "reason": "Absent de la base. Date issue des métadonnées du PDF.",
+      "decision": "acceptee",
+      "motif": "Lettre officielle (PDF site de campagne) p. 1 conforme ; date = métadonnées du PDF."
+    },
+    {
+      "candidate": "roussel",
+      "kind": "add_measure",
+      "data": {
+        "theme": "economie",
+        "title": "Prêt bonifié pour les TPE-PME et fiscalité réduite pour les petites entreprises",
+        "description": "Le pacte proposé comprend un prêt bonifié à taux très bas, voire négatif, pour les TPE et PME qui investissent, embauchent et se modernisent en France, ainsi qu'une baisse de la fiscalité des petites entreprises et une hausse pour les multinationales et les gros actionnaires.",
+        "source_type": "officiel",
+        "source_title": "Lettre aux PME de Fabien Roussel – « Pacte pour les PME, les artisans et les commerçants »",
+        "source_url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+        "source_date": "2026-11-19",
+        "source_page": "p. 1",
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://www.fabienroussel2027.fr/resources/ZXolDQ2YjnR1AjXONvShY/files/jONNyuDLMuFcElm6UtCRR",
+          "excerpt": "Un prêt bonifié à taux très bas, voire négatif"
+        }
+      ],
+      "reason": "Absent de la base. Date issue des métadonnées du PDF.",
+      "decision": "acceptee",
+      "motif": "Lettre officielle (PDF site de campagne) p. 1 conforme ; date = métadonnées du PDF."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "update_measure",
+      "data": {
+        "id": "villepin-institutions-05",
+        "title": "Droit de vote à 16 ans",
+        "description": "Abaissement du droit de vote à 16 ans, accompagné d'un temps d'apprentissage civique ; les électeurs de 16 à 18 ans voteraient dans leur établissement scolaire.",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 075)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+        "source_date": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "Abaisser le droit de vote à 16 ans pour créer un temps d’apprentissage civique"
+        }
+      ],
+      "reason": "Le programme propose l'abaissement, la base indique seulement l'ouverture d'un débat (chronique d'octobre). La Convention citoyenne de la jeunesse, issue de la chronique, sort de la description.",
+      "decision": "acceptee",
+      "motif": "Proposition 75 conforme ; remplace l'ouverture d'un débat par la proposition ferme."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "add_measure",
+      "data": {
+        "theme": "institutions",
+        "title": "Principe de l'obligation de vote, sans sanction, et vote blanc reconnu",
+        "description": "Inscription du principe de l'obligation de vote sans sanction ; le vote blanc serait reconnu et comptabilisé et, s'il atteignait 50 %, une nouvelle élection devrait être organisée.",
+        "source_type": "officiel",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 076)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "Formuler le principe de l’obligation de vote"
+        }
+      ],
+      "reason": "Proposition 076 absente de la base.",
+      "decision": "acceptee",
+      "motif": "Accepté avec correction : la source dit « formuler le principe », non « inscription ».",
+      "data_corrigee": {
+        "theme": "institutions",
+        "title": "Principe de l'obligation de vote, sans sanction, et vote blanc reconnu",
+        "description": "Formulation du principe de l'obligation de vote, sans sanction ; le vote blanc serait reconnu et comptabilisé et, s'il atteignait 50 %, une nouvelle élection devrait être organisée.",
+        "source_type": "officiel",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 076)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+        "source_date": null,
+        "source_page": null,
+        "precision": "chiffre"
+      }
+    },
+    {
+      "candidate": "villepin",
+      "kind": "update_measure",
+      "data": {
+        "id": "villepin-institutions-03",
+        "title": "Référendum citoyen sur pétition, précédé d'au moins un an de délibération",
+        "description": "Une pétition signée par une proportion significative d'électeurs et validée par le Conseil constitutionnel permettrait un référendum dans le champ de l'article 11, hors révision constitutionnelle, après au moins un an comprenant rapport d'experts, convention citoyenne, conférence sociale et débat parlementaire.",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 074)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-8.html",
+        "source_date": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "Créer le dispositif du référendum citoyen"
+        }
+      ],
+      "reason": "Le programme détaille la procédure ; indicateur ric=oui inchangé.",
+      "decision": "acceptee",
+      "motif": "Proposition 74 conforme."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "update_measure",
+      "data": {
+        "id": "villepin-fiscalite-04",
+        "title": "Impôt unique sur le patrimoine et rétablissement de l'ISF",
+        "description": "Rétablissement de l'impôt sur la fortune, selon un barème proche de celui de 2016, dans le cadre d'un impôt unique sur le patrimoine visant les 1 % les plus riches ; les biens professionnels nécessaires à l'activité seraient exonérés.",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 010)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-1.html",
+        "source_date": null,
+        "precision": "chiffre"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "En rétablissant l’Impôt sur la Fortune, suivant un barème proche de celui de 2016"
+        }
+      ],
+      "reason": "Programme plus récent. À arbitrer : le seuil de 2,2 M€ vient du projet économique et n'apparaît pas dans le résumé obtenu de la proposition 010.",
+      "decision": "acceptee",
+      "motif": "Proposition 10 conforme ; seuil 2,2 M€ retiré car absent du programme plus récent."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "add_measure",
+      "data": {
+        "theme": "securite",
+        "title": "Affaires de viols jugées par des cours d'assises avec jurés",
+        "description": "Réattribution des affaires de viols aux cours d'assises comprenant des jurés populaires.",
+        "source_type": "officiel",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 021)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "Réattribuer les affaires de viols aux cours d’assises comprenant des jurés populaires"
+        }
+      ],
+      "reason": "Absent de la base.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "add_measure",
+      "data": {
+        "theme": "securite",
+        "title": "Exécution de toutes les peines et incarcérations courtes",
+        "description": "Systématiser les incarcérations courtes dans des centres à sécurité réduite, ouvrir davantage de places de semi-liberté et développer le bracelet électronique en complément, avec l'objectif qu'aucune peine ne reste inexécutée.",
+        "source_type": "officiel",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 028)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-3.html",
+          "excerpt": "Assurer qu'il n'y ait plus de peine sans exécution"
+        }
+      ],
+      "reason": "Absent de la base.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "add_measure",
+      "data": {
+        "theme": "immigration",
+        "title": "Traités liant visas et laissez-passer consulaires pour les réadmissions",
+        "description": "Conclure avec les pays d'origine des traités bilatéraux liant visas et laissez-passer consulaires pour augmenter les réadmissions des personnes sous OQTF, avec priorité à l'expulsion de celles considérées comme troublant l'ordre public et une aide à l'investissement local pour les départs volontaires.",
+        "source_type": "officiel",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 053)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "Conduire une diplomatie migratoire ambitieuse visant à augmenter fortement la réadmission"
+        }
+      ],
+      "reason": "Précise villepin-immigration-01 (réciprocité) ; à fusionner si jugé redondant.",
+      "decision": "acceptee",
+      "motif": "Proposition 53 conforme ; plus précis que immigration-01, non redondant."
+    },
+    {
+      "candidate": "villepin",
+      "kind": "add_measure",
+      "data": {
+        "theme": "immigration",
+        "title": "Enregistrement biométrique obligatoire des étrangers sans titre de séjour",
+        "description": "Création d'un statut d'enregistrement biométrique obligatoire pour les étrangers présents sans titre de séjour, afin de les connaître et de les accompagner.",
+        "source_type": "officiel",
+        "source_title": "Réussir à nouveau : le programme de Dominique de Villepin pour 2027 (proposition 055)",
+        "source_url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/chapitre-6.html",
+        "source_date": null,
+        "source_page": null,
+        "precision": "precis"
+      },
+      "evidence": [
+        {
+          "url": "https://lafrancehumaniste.fr/programme/reussir-a-nouveau/",
+          "excerpt": "Créer un statut d’enregistrement biométrique obligatoire"
+        }
+      ],
+      "reason": "Absent de la base.",
+      "decision": "acceptee",
+      "motif": "Source rouverte : contenu, chiffres et date conformes ; pas de doublon."
+    }
+  ],
+  "status": "publie"
+}
