@@ -9,6 +9,7 @@ import { PRECISION_LABELS, SOURCE_TYPE_LABELS } from '../lib/labels'
 import type { Precision, SourceType } from '../data/schema'
 import { formatDate, formatShortDate, fullName } from '../lib/format'
 import { openReport } from '../lib/report'
+import { SUPPORT_URL } from '../lib/site'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -250,6 +251,21 @@ export default function MethodologyPage() {
             ))}
         </ul>
       </Section>
+
+      {SUPPORT_URL && (
+        <Section title="Financement">
+          <p>
+            Le site est gratuit, sans publicité, et n'est financé par aucun candidat ni parti. Ceux qui le souhaitent peuvent aider à payer ses
+            frais par un don. Les dons n'ont aucune influence sur le contenu, et ceux d'un candidat, d'un parti ou d'une organisation politique
+            sont refusés.
+          </p>
+          <p>
+            <ExternalLink href={SUPPORT_URL} className="text-accent hover:underline">
+              Soutenir le site
+            </ExternalLink>
+          </p>
+        </Section>
+      )}
 
       <Section title="Signaler une erreur">
         <p>

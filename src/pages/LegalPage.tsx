@@ -2,7 +2,7 @@ import type { ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { ExternalLink } from '../components/ExternalLink'
 import { PageHeader } from '../components/ui'
-import { CONTACT_EMAIL } from '../lib/site'
+import { CONTACT_EMAIL, SUPPORT_URL } from '../lib/site'
 
 function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
@@ -95,9 +95,15 @@ export default function LegalPage() {
           signalement, puis supprimé. Le lien « signaler publiquement sur GitHub » mène à un formulaire public soumis aux conditions de
           GitHub. L'application de bureau télécharge les mises à jour des données depuis GitHub.
         </p>
+        {SUPPORT_URL && (
+          <p>
+            Le lien « Soutenir le site » mène à un service de dons extérieur, soumis à ses propres conditions : aucune donnée ne lui est transmise
+            tant que vous ne cliquez pas, et le paiement ne passe pas par ce site.
+          </p>
+        )}
       </Section>
 
-      <p className="text-sm text-muted">Dernière mise à jour : 25 octobre 2026.</p>
+      <p className="text-sm text-muted">Dernière mise à jour : 28 décembre 2026.</p>
     </div>
   )
 }

@@ -9,6 +9,8 @@ import { formatShortDate } from '../lib/format'
 import { useColorMode } from '../lib/store'
 import { openReport } from '../lib/report'
 import { useSelection } from '../lib/selection'
+import { SUPPORT_URL } from '../lib/site'
+import { ExternalLink } from './ExternalLink'
 import { ReportDialog } from './ReportDialog'
 import { cx } from './ui'
 import { ErrorBoundary } from './ErrorBoundary'
@@ -208,6 +210,11 @@ function Footer() {
           <button type="button" onClick={() => openReport()} className="underline underline-offset-2 hover:text-ink">
             Signaler une erreur
           </button>
+          {SUPPORT_URL && (
+            <ExternalLink href={SUPPORT_URL} icon={false} className="underline underline-offset-2 hover:text-ink">
+              Soutenir le site
+            </ExternalLink>
+          )}
           <Link to="/mentions-legales" className="underline underline-offset-2 hover:text-ink">
             Mentions légales
           </Link>
