@@ -37,8 +37,28 @@ jobs:
           ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
       - name: Parrainages (Conseil constitutionnel)
         run: npm run fetch-parrainages
+      # Une panne de l'Arcom ne doit pas empêcher d'enregistrer les parrainages : l'échec est noté ici, puis traité
+      # à la dernière étape. Le nombre de passages en panne d'affilée est gardé dans le cache.
+      - uses: actions/cache/restore@v4
+        with:
+          path: .arcom
+          key: arcom-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: arcom-
       - name: Temps de parole (Arcom)
-        run: npm run fetch-speaking-time
+        id: arcom
+        run: |
+          code=0
+          npm run fetch-speaking-time || code=$?
+          mkdir -p .arcom
+          failures=$(cat .arcom/failures 2>/dev/null || echo 0)
+          if [ "$code" = 75 ]; then failures=$((failures + 1)); else failures=0; fi
+          echo "$failures" > .arcom/failures
+          echo "code=$code" >> "$GITHUB_OUTPUT"
+          echo "failures=$failures" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache/save@v4
+        with:
+          path: .arcom
+          key: arcom-${{ github.run_id }}-${{ github.run_attempt }}
       - name: Enregistrer les données
         run: |
           # L'horodatage de récupération change à chaque passage : on ne publie que si les chiffres ont changé.
@@ -55,3 +75,17 @@ jobs:
           git commit -m "Données : parrainages et temps de parole (sources officielles)"
           git pull --rebase origin main
           git push
+      # Site injoignable (code 75) : simple avertissement, échec au 3e passage d'affilée. Toute autre erreur
+      # (format du fichier modifié, par exemple) fait échouer le flux tout de suite.
+      - name: Signaler un problème de relevé Arcom
+        if: steps.arcom.outputs.code != '0'
+        env:
+          CODE: ${{ steps.arcom.outputs.code }}
+          FAILURES: ${{ steps.arcom.outputs.failures }}
+        run: |
+          if [ "$CODE" = 75 ] && [ "$FAILURES" -lt 3 ]; then
+            echo "::warning::Site de l'Arcom injoignable (passage $FAILURES) : temps de parole inchangé, nouvel essai demain."
+            exit 0
+          fi
+          echo "::error::Temps de parole non mis à jour (code $CODE, $FAILURES passage(s) en panne d'affilée)."
+          exit 1

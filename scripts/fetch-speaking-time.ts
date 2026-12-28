@@ -20,6 +20,8 @@ const FILES = 'https://www.arcom.fr/sites/default/files/tphe/files/speaking_time
 const PAGE = 'https://www.arcom.fr/temps-parole/hors-elections'
 const FIRST = { year: 2025, month: 1 } // premiers relevés publiés sous cette forme (janvier 2025)
 const KEEP = 12
+/** Code de sortie « site injoignable » : elections.yml le tolère quelques jours, contrairement aux autres erreurs. */
+const UNREACHABLE = 75
 
 const candidates = JSON.parse(readFileSync(join(ROOT, 'src', 'data', 'candidates.json'), 'utf8')) as Candidate[]
 const pad = (n: number) => String(n).padStart(2, '0')
@@ -39,7 +41,10 @@ async function fetchMonth(year: number, month: number): Promise<string | null> {
       return await res.text()
     } catch (e) {
       console.warn(`  ${year}-${pad(month)} : échec (${(e as Error).message}), essai ${attempt}`)
-      if (attempt === 4) throw new Error(`Relevé Arcom ${year}-${pad(month)} inaccessible`)
+      if (attempt === 4) {
+        console.error(`Relevé Arcom ${year}-${pad(month)} inaccessible : données inchangées`)
+        process.exit(UNREACHABLE)
+      }
       await new Promise((r) => setTimeout(r, 10_000 * attempt))
     }
   }
