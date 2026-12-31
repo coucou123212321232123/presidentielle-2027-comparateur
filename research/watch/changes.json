@@ -1,6 +1,6 @@
 {
   "since": "2026-12-28",
-  "generated": "2026-12-30",
+  "generated": "2026-12-31",
   "note": "Pages des candidats modifiées ou apparues depuis la dernière relecture (research/watch/last-review.txt), avec les passages nouveaux. Pages sans réponse ou protégées contre les robots : non suivies.",
   "candidates": {
     "arthaud": {
@@ -15,9 +15,11 @@
         },
         {
           "url": "https://www.lutte-ouvriere.org/portail/index.html",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 12,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 15,
           "added": [
+            "Début 2027, les tarifs des cotisations d’assurances santé, automobile et habitation devraient connaître des augmentations de 3 à 9 % selon les contrats. Et les assureurs ne sont pas avares d'explications pour les justifier : intempéries, réchauffement climatique, vieillissement de la population, augmentation du coût des réparations… Pourtant, les assureurs auraient les moyens de faire face : au pr",
+            "D’après le ministère de la Santé de la bande de Gaza, la mort d’un soignant lundi 28 décembre monte le bilan à 75 000 palestiniens tués directement par l’armée israélienne depuis le 7 octobre 2023. Et ce bilan ne prend pas en compte les victimes liées à la malnutrition, au froid, aux maladies ou aux effondrements de bâtiments ainsi que les milliers de disparus dont les corps sont encore sous les d",
             "Les grévistes estiment les propositions insuffisantes et exigent des augmentations qui rattrapent le coût de la vie. De plus, ils ont été choqués que la direction menace de ne pas donner les 1 000 euros de prime PPV (prime partage de la valeur) qui restent à verser, au cas où les syndicats ne signeraient pas ses propositions. Les grévistes refusent …",
             "Pengo Bossio Wangi a été assassiné parce qu’il était noir, et quatre personnes ont été blessées, dont une enfant, qui avaient le tort aux yeux de l’assassin de ne pas être de la même couleur de peau ou de la même origine que lui. Quarante-trois ans après la Marche pour l’égalité et contre le racisme de 1983, la situation s’est …",
             "Le 21 décembre, devant l’usine Hutchinson de Fleury-les-Aubrais, dans le Loiret, une centaine de grévistes se sont rassemblés. Ils ont exprimé leur rejet des 2,1 % d’augmentation proposés par la direction, dans le cadre des négociations annuelles obligatoires (NAO) pour les 350 salariés de l’usine.",
@@ -28,9 +30,11 @@
             "Interview de Nathalie Arthaud : BFM TV édition spéciale frappe sur Cuba",
             "Services publics Le Havre : les travailleurs ne croient pas au PèreNoël",
             "L'éditorial en vidéo : À bas l’intervention impérialiste à Cuba !",
+            "Déremboursements : de quoi avoir une dent contre le gouvernement",
             "Hutchinson – Fleury-les-Aubrais : la direction fait du chantage",
             "Marche contre le racisme : une lutte qui s’impose",
             "À bas l’intervention impérialiste à Cuba !",
+            "Environnement : le capitalisme destructeur",
             "Cuba : 60 ans sous la menace impérialiste",
             "Paracétamol : souveraineté bien ordonnée"
           ]
@@ -49,8 +53,8 @@
         },
         {
           "url": "https://www.lutte-ouvriere.org/medias/document/fichiers/2026/06/brochure-ete-2026.pdf#page=20",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 1,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 2,
           "added": []
         },
         {
@@ -66,34 +70,38 @@
       "changed_pages": [
         {
           "url": "https://attalpresident.fr/",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 7,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 9,
           "added": [
             "De retour d Ukraine, Gabriel Attal explique ce que coûterait aux Français un abandon de l Ukraine : la guerre à nos portes, le prix du pain fixé par le Kremlin, des attaques jusque chez nous et des millions de nouveaux réfugiés.",
             "Après les frappes américaines sur La Havane, Gabriel Attal appelle l Europe à sortir de l indignation permanente. Sa réponse : devenir une vraie puissance technologique et économique, capable de peser.",
+            "Pause sur la fiscalité du tabac, lutte contre la contrebande, sécurité des commerces : Gabriel Attal et Sandra Diniz, ambassadrice commerce, ont écrit aux buralistes.",
             "Si la France lâchait l Ukraine : les 4 conséquences pour les Français, selon Gabriel Attal",
             "Une PAC de l intelligence artificielle : on vous explique la proposition de Gabriel Attal",
             "Frappes américaines sur Cuba : Gabriel Attal veut une Europe capable de peser",
             "Gabriel Attal et Xavier Lépine s adressent aux agents immobiliers",
             "Gabriel Attal s adresse aux dirigeants de petites entreprises",
-            "Posez votre question sur le programme Posez votre question"
+            "Posez votre question sur le programme Posez votre question",
+            "Gabriel Attal et Sandra Diniz s adressent aux buralistes"
           ]
         },
         {
           "url": "https://attalpresident.fr/actualites",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 10,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 12,
           "added": [
             "L Europe ne pèse que 3 % de la puissance de calcul mondiale. Gabriel Attal propose de faire pour l intelligence artificielle ce que l Europe a fait pour son agriculture : une politique commune, financée en commun, pour porter cette part à 20 %.",
             "De retour d Ukraine, Gabriel Attal explique ce que coûterait aux Français un abandon de l Ukraine : la guerre à nos portes, le prix du pain fixé par le Kremlin, des attaques jusque chez nous et des millions de nouveaux réfugiés.",
             "Après les frappes américaines sur La Havane, Gabriel Attal appelle l Europe à sortir de l indignation permanente. Sa réponse : devenir une vraie puissance technologique et économique, capable de peser.",
             "Droit au répit, moins de normes, droit au brut : dans un courrier du 11 décembre 2026, Gabriel Attal présente aux dirigeants de petites entreprises son engagement pour leur simplifier la vie.",
             "Remettre des biens en vente, faciliter l accès à la propriété, louer sans garant : Gabriel Attal et Xavier Lépine, ambassadeur logement, ont écrit aux agents immobiliers.",
+            "Pause sur la fiscalité du tabac, lutte contre la contrebande, sécurité des commerces : Gabriel Attal et Sandra Diniz, ambassadrice commerce, ont écrit aux buralistes.",
             "Si la France lâchait l Ukraine : les 4 conséquences pour les Français, selon Gabriel Attal",
             "Une PAC de l intelligence artificielle : on vous explique la proposition de Gabriel Attal",
             "Frappes américaines sur Cuba : Gabriel Attal veut une Europe capable de peser",
             "Gabriel Attal et Xavier Lépine s adressent aux agents immobiliers",
-            "Gabriel Attal s adresse aux dirigeants de petites entreprises"
+            "Gabriel Attal s adresse aux dirigeants de petites entreprises",
+            "Gabriel Attal et Sandra Diniz s adressent aux buralistes"
           ]
         }
       ],
@@ -111,6 +119,10 @@
           "first_seen": "2026-12-29"
         },
         {
+          "url": "https://attalpresident.fr/actualites/buralistes-courrier-gabriel-attal-sandra-diniz",
+          "first_seen": "2026-12-31"
+        },
+        {
           "url": "https://attalpresident.fr/actualites/agents-immobiliers-courrier-gabriel-attal-xavier-lepine",
           "first_seen": "2026-12-30"
         },
@@ -120,12 +132,38 @@
         }
       ]
     },
+    "bertrand": {
+      "changed_pages": [
+        {
+          "url": "https://www.nousfrance.fr/les-actualites/",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": [
+            "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne [Le Figaro]"
+          ]
+        },
+        {
+          "url": "https://www.nousfrance.fr/",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": [
+            "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne [Le Figaro]"
+          ]
+        }
+      ],
+      "new_pages": [
+        {
+          "url": "https://www.nousfrance.fr/2026/12/xavier-bertrand-les-jeux-ne-sont-pas-faits-le-figaro/",
+          "first_seen": "2026-12-31"
+        }
+      ]
+    },
     "dupont-aignan": {
       "changed_pages": [
         {
           "url": "https://www.dupontaignan.fr/",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 36,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 54,
           "added": [
             "Pour simplifier la vie des entreprises, le gouvernement crée un nouveau conseil chargé d’évaluer les normes. La bureaucratie française a décidément réponse à tout : quand elle devient trop lourde, on crée une commission pour réfléchir à la manière de l’alléger. Et surtout, on trouve un moyen de recaser un ancien ministre !",
             "La privatisation de nos autoroutes se poursuit ! 35 ans de concession à Vinci pour l’A154-A120. Pendant des décennies, un grand groupe privé pourra exploiter cette infrastructure et percevoir les péages, tandis que le projet suscite de fortes inquiétudes pour les terres agricoles et ceux qui les travaillent.",
@@ -134,24 +172,45 @@
             "Pour 2027, je propose une autre voie : le retour des autoroutes sous le contrôle de l’État, la suppression des péages à la fin des concessions et une vignette sur les camions étrangers pour financer leur entretien.",
             "L’Ukraine aurait apporté un soutien militaire à des groupes rebelles maliens qui coopèrent avec Al-Qaïda, selon une enquête du Washington Post. Si ces révélations sont confirmées, elles sont d’une extrême gravité.",
             "Au Mozambique, 34 chrétiens décapités lors d’une attaque contre une église. Des vies brutalement arrachées, des familles endeuillées, des innocents assassinés alors qu’ils étaient réunis pour prier.",
+            "Arrêtons les gaspillages issus de notre contribution à l’UE, les fausses cartes vitales ou la guerre en Ukraine, pour pouvoir donner de l’air à ceux qui créent la richesse. ... Voir plus Voir moins",
             "Et l’Union européenne persiste en interdisant, à partir du 1er janvier 2027, les importations de GNL russe, qui représentaient encore 14 % des importations européennes de GNL à l’été 2026.",
             "L’UE prend l’argent des contribuables français pour financer la guerre en Ukraine, au risque de contribuer à déstabiliser le Mali et de nourrir le terrorisme islamiste. ASSEZ !",
+            "Ces cyberattaques généralisées mettent en lumière notre impréparation et notre sous-investissement vis-à-vis des menaces numériques, exponentielles dans les années à venir.",
             "Nos terres agricoles ne sont pas un simple réservoir de foncier et nos autoroutes doivent servir l’intérêt général, pas devenir une rente pour les grands groupes privés.",
             "Voilà près de quatre siècles que notre pays est présent dans les Caraïbes. Il n’a pas vocation à être réduit au rôle de témoin, ni à celui d’auxiliaire de quiconque.",
             "Dans mon projet présidentiel pour 2027, je mets fin aux sanctions sur le gaz russe quatre fois moins cher que le gaz naturel liquéfié (GNL) des États-Unis.",
+            "Qu’attend le gouvernement pour arrêter cette fiscalité punitive qui massacre nos entreprises ? Qu’il n’y ait plus un seul entrepreneur en France ?",
             "Je pense aux victimes et à leurs familles. On ne peut pas accepter que de telles atrocités se produisent dans le silence et l’indifférence.",
             "Voir les commentaires Like reaction Love reaction Haha reaction Wow reaction Angry reaction Reactions: 889 Partages : 122 Commentaires : 89",
             "Voir les commentaires Like reaction Love reaction Haha reaction Sad reaction Angry reaction Reactions: 226 Partages : 64 Commentaires : 20",
             "Voir les commentaires Like reaction Love reaction Wow reaction Sad reaction Angry reaction Reactions: 202 Partages : 65 Commentaires : 14",
+            "Arrêtons de subir. Protégeons les données sensibles des Français avec une vraie souveraineté numérique. ... Voir plus Voir moins",
             "Voir les commentaires Like reaction Love reaction Haha reaction Angry reaction Reactions: 678 Partages : 66 Commentaires : 124",
             "www.helloasso.com/associations/les-heritiers-de-domremy/collectes/sauver-domremy-le-village-de-je... ... Voir plus Voir moins",
+            "Voir les commentaires Like reaction Love reaction Haha reaction Angry reaction Reactions: 506 Partages : 87 Commentaires : 34",
             "Au moment où les piratages de données se multiplient, ce prétexte de la sécurité pour supprimer les chèques est un mensonge.",
-            "Voir les commentaires Like reaction Love reaction Wow reaction Angry reaction Reactions: 175 Partages : 29 Commentaires : 7",
-            "À Cuba, seul le rétablissement d’élections libres permettra au peuple de choisir son avenir. ... Voir plus Voir moins",
-            "Voir les commentaires Like reaction Love reaction Angry reaction Reactions: 481 Partages : 80 Commentaires : 10",
-            "Pour les Français, se chauffer devient un luxe. Pour nos entreprises, c’est un handicap de compétitivité.",
-            "Jusqu’au 31 décembre, profitez d’une réduction d’impôt sur le revenu de 66 % ! ... Voir plus Voir moins",
-            "À Domrémy, le village où est née Jeanne d’Arc, le maire lance un appel à l’aide pour sauver la mairie."
+            "Voir les commentaires Like reaction Love reaction Wow reaction Angry reaction Reactions: 175 Partages : 29 Commentaires : 7"
+          ]
+        }
+      ],
+      "new_pages": []
+    },
+    "glucksmann": {
+      "changed_pages": [
+        {
+          "url": "https://glucks2027.fr/",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": [
+            "Choisissez votre ville sur la carte et inscrivez-vous : l’entrée est libre et gratuite.",
+            "Montceau-les-Mines , jeu. 14 janvier : je m’inscris",
+            "Salle des fêtes de l’hôtel de ville Je m’inscris",
+            "Rendez-vous Meetings à venir Voir la carte",
+            "Bar-le-Duc , mer. 6 janvier : je m’inscris",
+            "Salle du syndicat des mineurs Je m’inscris",
+            "Toulouse , dim. 31 janvier : je m’inscris",
+            "14 janv. Montceau-les-Mines Je m’inscris",
+            "14 janv. Montceau-les-Mines Jeudi, 18h30"
           ]
         }
       ],
@@ -237,6 +296,26 @@
         {
           "url": "https://www.unenouvelleenergie.fr/cannes-recompensee-pour-son-engagement-dans-la-lutte-contre-les-arrets-cardiaques/",
           "first_seen": "2026-12-30"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/grande-reunion-publique-salle-de-robien-saint-brieuc-2027-01-29/",
+          "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-a-epargnes-17-2027-01-21/",
+          "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/rencontre-nouvelle-energie-paris-paris-5e/",
+          "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/rentree-politique-faverolles-sur-cher-2027-01-13/",
+          "first_seen": "2026-12-31"
+        },
+        {
+          "url": "https://www.unenouvelleenergie.fr/event/la-galette-des-rois-de-nouvelle-energie-paris-8-paris-8eme-arrondissement-2027-01-07/",
+          "first_seen": "2026-12-31"
         },
         {
           "url": "https://www.unenouvelleenergie.fr/event/rentree-politique-27320-marcilly-la-campagne-2027-01-20/",
@@ -28995,14 +29074,19 @@
       "changed_pages": [
         {
           "url": "https://www.pcf.fr/actualites",
-          "changed_at": "2026-12-29",
+          "changed_at": "2026-12-31",
           "removed_blocks": 0,
           "added": [
-            "Cuba : pour défendre le droit international, pour la Paix, tous unis dans la diversité de nos opinions !"
+            "Cuba : pour défendre le droit international, pour la Paix, tous unis dans la diversité de nos opinions !",
+            "Inondations à Kinshasa : solidarité et justice climatique"
           ]
         }
       ],
       "new_pages": [
+        {
+          "url": "https://www.pcf.fr/posts/3wj6KuhKpNFTxj7JoeNyMe/inondations-a-kinshasa-solidarite-et-justice-climatique",
+          "first_seen": "2026-12-31"
+        },
         {
           "url": "https://www.pcf.fr/posts/2KWFwbMGvF0pv063yUWM5V/cuba-pour-defendre-le-droit-international-pour-la-paix-tous-unis-dans-la-diversite-de-nos-opinions",
           "first_seen": "2026-12-29"
@@ -29018,6 +29102,12 @@
           "added": []
         },
         {
+          "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=65",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=79",
           "changed_at": "2026-12-29",
           "removed_blocks": 1,
@@ -29025,8 +29115,8 @@
         },
         {
           "url": "https://lesecologistes.fr/document/3N4JsAEmq6vsx42IITGNZa/vdef-programme-1.pdf#page=86",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 2,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 3,
           "added": []
         },
         {
@@ -29041,6 +29131,18 @@
     "zemmour": {
       "changed_pages": [
         {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/verite-pouvoir-achat.pdf",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/sante.pdf",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": []
+        },
+        {
           "url": "https://assets.ericzemmour.fr/ressources/tracts/mercosur.pdf",
           "changed_at": "2026-12-30",
           "removed_blocks": 1,
@@ -29048,21 +29150,31 @@
         },
         {
           "url": "https://www.parti-reconquete.fr/#actualites",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 4,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 6,
           "added": [
+            "Qui a déjà trouvé un emploi grâce à France Travail ? Si vous répondez « moi », vous faites partie de la toute petite minorité. Pourtant, vous financez ce service chaque mois. Je propose de supprimer France Travail pour vous rendre votre argent ! ⤵️",
             "Jérôme Guedj et moi avons débattu sur BFMTV le 7 décembre. Je vous en remets les moments forts, pour ceux qui l’ont manqué. 👉 L’émission complète : https://www.youtube.com/watch?v=KgDiRTbE-Zs ⤵️",
-            "Jérôme Guedj et moi avons débattu sur BFMTV le 7 décembre. Je vous en remets les moments forts, pou…"
+            "Jérôme Guedj et moi avons débattu sur BFMTV le 7 décembre. Je vous en remets les moments forts, pou…",
+            "Qui a déjà trouvé un emploi grâce à France Travail ?"
           ]
         },
         {
           "url": "https://www.parti-reconquete.fr/",
-          "changed_at": "2026-12-30",
-          "removed_blocks": 4,
+          "changed_at": "2026-12-31",
+          "removed_blocks": 6,
           "added": [
+            "Qui a déjà trouvé un emploi grâce à France Travail ? Si vous répondez « moi », vous faites partie de la toute petite minorité. Pourtant, vous financez ce service chaque mois. Je propose de supprimer France Travail pour vous rendre votre argent ! ⤵️",
             "Jérôme Guedj et moi avons débattu sur BFMTV le 7 décembre. Je vous en remets les moments forts, pour ceux qui l’ont manqué. 👉 L’émission complète : https://www.youtube.com/watch?v=KgDiRTbE-Zs ⤵️",
-            "Jérôme Guedj et moi avons débattu sur BFMTV le 7 décembre. Je vous en remets les moments forts, pou…"
+            "Jérôme Guedj et moi avons débattu sur BFMTV le 7 décembre. Je vous en remets les moments forts, pou…",
+            "Qui a déjà trouvé un emploi grâce à France Travail ?"
           ]
+        },
+        {
+          "url": "https://assets.ericzemmour.fr/ressources/tracts/programme-pour-la-france.pdf",
+          "changed_at": "2026-12-31",
+          "removed_blocks": 1,
+          "added": []
         }
       ],
       "new_pages": []
