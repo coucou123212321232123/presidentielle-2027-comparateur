@@ -1,0 +1,13 @@
+{
+  "date": "2027-01-01",
+  "routine": "election-contexte-chiffrages",
+  "polls": "Commission des sondages, thème 2027-Présidentielle : notices add/2471 à 2478 publiées depuis le 25/12 ; aucune « Pres IV » (baromètres, popularité, classements). Dernière Pres IV : add/2470 (Toluna Harris Interactive), déjà dans polls.json. Aucun ajout.",
+  "context": "Aucune valeur plus récente : SMIC inchangé au 1er janvier 2027 hors Mayotte (revalorisation anticipée au 1er décembre 2026) ; inflation définitive de décembre pas encore publiée ; statistiques pénitentiaires au 1er décembre 2026 pas encore en ligne (404).",
+  "hatvp": "liste.csv relue : aucun changement pour les 15 candidats (9 pages, mêmes identifiants et mandats ; arthaud, melenchon, roussel, tondelier, villepin, zemmour sans page).",
+  "results": "Étape R non applicable ; dates des tours déjà à jour (11 et 25 avril 2027).",
+  "changes": [],
+  "calendar": "Décret de convocation non trouvé au JO. Page info.gouv.fr « presidentielle-2027-les-dates-officielles » vue seulement dans un résultat de recherche (parrainages jusqu'au 5 mars, liste le 19 mars, campagne à partir du 29 mars) : 403 à l'ouverture (WebFetch et curl), non vérifiable (critère 9), non publiée.",
+  "debates": "Aucun débat ni grand entretien depuis le 25/12 confirmé par la chaîne ou deux médias. À surveiller : débat droite-centre évoqué pour le 12/01 (sans diffuseur) ; débat BFMTV/La Tribune Dimanche le 07/01 (vu seulement sur un blog).",
+  "parrainages": "Pas de page ni de CSV 2027 du Conseil constitutionnel trouvés ; source.json inchangé.",
+  "evaluations": "Rien de nouveau (Institut Montaigne : annonce 1er trimestre 2027, déjà présente)."
+}
